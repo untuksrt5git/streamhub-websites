@@ -50,20 +50,29 @@ button:disabled{opacity:.5;cursor:wait}.hint,.status{color:var(--muted);font-siz
 <section class="panel">
 <div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap">
 <div><h3 style="margin:0 0 4px">3. Daftar website</h3><div id="count" class="count">Belum ada daftar dimuat.</div></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><select id="adultFilter" aria-label="Filter Adult" style="width:auto"><option value="all">Semua website</option><option value="adult">Adult saja</option><option value="nonadult">Non-Adult saja</option></select><select id="siteSort" aria-label="Urutkan website" style="width:auto"><option value="manual">Urutan tersimpan</option><option value="adult-first">Adult dahulu</option><option value="nonadult-first">Non-Adult dahulu</option><option value="az">Nama A–Z</option><option value="za">Nama Z–A</option></select></div>
 <div class="actions" style="margin:0"><button id="save">Simpan perubahan ke GitHub</button></div>
 </div>
 <div class="tablewrap" style="margin-top:12px">
 <table><thead><tr><th>Urutan</th><th>Nama</th><th>Alamat website</th><th>Kategori</th><th>Adult</th><th>Aksi</th></tr></thead><tbody id="sites"><tr><td colspan="6" class="hint">Muat daftar dari GitHub terlebih dahulu.</td></tr></tbody></table>
 </div>
 </section>
+<section class="panel">
+<h3 style="margin:0 0 4px">4. Kelola CloudstreamRepo</h3>
+<p class="hint">Daftar repository disimpan terpisah di cloudstream-repos.json. Aktif/nonaktif disiapkan untuk sinkronisasi StreamHub.</p>
+<div class="row" style="margin-top:10px"><div><label>Nama repository</label><input id="repoName" placeholder="Contoh: Cloudstream Extensions"></div><div><label>URL manifest / plugins.json</label><input id="repoUrl" type="url" placeholder="https://.../plugins.json"></div></div>
+<div class="actions"><button id="repoAdd">Tambah repository</button><button id="repoLoad" class="secondary">Muat daftar repo</button><button id="repoSave" class="secondary">Simpan repo ke GitHub</button></div>
+<div id="repoCount" class="count" style="margin-top:10px">Daftar CloudstreamRepo belum dimuat.</div>
+<div class="tablewrap" style="margin-top:8px"><table style="min-width:520px"><thead><tr><th>Nama</th><th>URL manifest</th><th>Aktif</th><th>Aksi</th></tr></thead><tbody id="repos"><tr><td colspan="4" class="hint">Muat daftar repo terlebih dahulu.</td></tr></tbody></table></div>
+</section>
 <p class="hint">Tips urutan: seret tombol ☰ pada kolom Urutan ke baris lain, atau gunakan tombol ↑ dan ↓. Urutan baru tersimpan setelah menekan “Simpan perubahan ke GitHub”. Catatan: Menambah, mengganti alamat/nama/kategori, atau menghapus website di sini baru berlaku di GitHub setelah menekan “Simpan perubahan ke GitHub”. Setelah itu, di HP StreamHub pilih Backup website ke GitHub → Pulihkan GitHub → HP. Indeks halaman tetap dibuat lokal oleh masing-masing perangkat.</p>
 </main>
 <script>
 (function(){
 'use strict';
-const OWNER='untuksrt5git', REPO='streamhub-websites', PATH='websites.json';
+const OWNER='untuksrt5git', REPO='streamhub-websites', PATH='websites.json', REPO_PATH='cloudstream-repos.json';
 const $=id=>document.getElementById(id);
-let sites=[], fileSha='', loaded=false;
+let sites=[], fileSha='', loaded=false, repos=[], repoSha='', reposLoaded=false;
 function status(msg){$('status').textContent=msg}
 function token(){return $('token').value.trim()}
 function apiHeaders(){return {'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','Authorization':'Bearer '+token(),'Content-Type':'application/json'}}
@@ -81,7 +90,14 @@ function render(){
  const body=$('sites');body.innerHTML='';
  $('count').textContent=sites.length+' website dalam daftar'+(loaded?' · siap diedit':'');
  if(!sites.length){body.innerHTML='<tr><td colspan="6" class="hint">Daftar kosong. Tambahkan alamat website di atas.</td></tr>';return}
- sites.forEach((s,i)=>{
+ let visibleSites=sites.filter(s=>{const f=$('adultFilter').value;return f==='all'||(f==='adult'?!!s.adult:!s.adult)});
+ const sort=$('siteSort').value;
+ if(sort==='az'||sort==='za')visibleSites.sort((a,b)=>(a.name||safeName(a.url||'')).localeCompare(b.name||safeName(b.url||''),'id',{sensitivity:'base'})*(sort==='az'?1:-1));
+ else if(sort==='adult-first'||sort==='nonadult-first')visibleSites.sort((a,b)=>((!!b.adult?1:0)-(!!a.adult?1:0))*(sort==='adult-first'?1:-1)||((a.name||'').localeCompare(b.name||'','id',{sensitivity:'base'})));
+ $('count').textContent=visibleSites.length+' dari '+sites.length+' website'+(loaded?' · siap diedit':'');
+ if(!visibleSites.length){body.innerHTML='<tr><td colspan="6" class="hint">Tidak ada website yang cocok dengan filter.</td></tr>';return}
+ visibleSites.forEach((s,displayIndex)=>{
+  const i=sites.indexOf(s);
   const tr=document.createElement('tr');
   tr.addEventListener('dragover',e=>{e.preventDefault();tr.style.background='#26364d'});
   tr.addEventListener('dragleave',()=>{tr.style.background=''});
@@ -89,8 +105,8 @@ function render(){
   const orderCell=document.createElement('td');
   const orderBox=document.createElement('div');orderBox.style.cssText='display:flex;align-items:center;gap:5px;white-space:nowrap';
   const grip=document.createElement('button');grip.type='button';grip.textContent='☰';grip.title='Seret untuk memindahkan';grip.className='secondary';grip.style.cssText='padding:7px 10px;cursor:grab';grip.draggable=true;
-  grip.addEventListener('dragstart',e=>{e.dataTransfer.setData('text/plain',String(i));e.dataTransfer.effectAllowed='move'});
-  const position=document.createElement('span');position.textContent=String(i+1);position.style.cssText='min-width:22px;text-align:center;color:var(--muted)';
+  grip.addEventListener('dragstart',e=>{if($('siteSort').value!=='manual'||$('adultFilter').value!=='all'){e.preventDefault();return}e.dataTransfer.setData('text/plain',String(i));e.dataTransfer.effectAllowed='move'});
+  const position=document.createElement('span');position.textContent=String(displayIndex+1);position.style.cssText='min-width:22px;text-align:center;color:var(--muted)';
   const up=document.createElement('button');up.type='button';up.textContent='↑';up.title='Naik';up.className='secondary';up.style.padding='7px 10px';up.disabled=i===0;up.addEventListener('click',()=>moveSite(i,i-1));
   const down=document.createElement('button');down.type='button';down.textContent='↓';down.title='Turun';down.className='secondary';down.style.padding='7px 10px';down.disabled=i===sites.length-1;down.addEventListener('click',()=>moveSite(i,i+1));
   orderBox.append(grip,position,up,down);orderCell.append(orderBox);
@@ -132,6 +148,46 @@ function add(){
  sites.push({id:makeId(),name,url:normalized,currentUrl:normalized,canonicalUrl:'',domainChanged:false,icon:new URL('/favicon.ico',normalized).href,description:'',category:$('category').value,adult:$('adult').checked,tags:['custom'],aliases:[],autoUpdate:true,metadataFetched:false,updatedAt:Date.now(),indexedPages:0,indexedMedia:0,indexStatus:'unavailable',lastIndexedAt:0,visible:true,order:sites.length});
  $('url').value='';$('name').value='';$('adult').checked=false;render();status('Website ditambahkan ke daftar lokal halaman ini. Tekan Simpan perubahan ke GitHub untuk menyimpannya.');
 }
+
+async function loadRepos(){
+ $('repoLoad').disabled=true;
+ try{const r=await fetch('https://raw.githubusercontent.com/'+OWNER+'/'+REPO+'/main/'+REPO_PATH+'?t='+Date.now());if(!r.ok)throw new Error('HTTP '+r.status);const data=await r.json();repos=Array.isArray(data.repos)?data.repos.map(x=>({...x})):[];reposLoaded=true;repoSha='';renderRepos();}
+ catch(e){if(e.message.includes('404')){repos=[];reposLoaded=true;renderRepos();}else $('repoCount').textContent='Gagal memuat repo: '+e.message}
+ finally{$('repoLoad').disabled=false}
+}
+function renderRepos(){
+ const body=$('repos');body.innerHTML='';$('repoCount').textContent=repos.length+' CloudstreamRepo dalam daftar';
+ if(!repos.length){body.innerHTML='<tr><td colspan="4" class="hint">Belum ada repository. Tambahkan di atas.</td></tr>';return}
+ repos.forEach((repo,i)=>{
+  const tr=document.createElement('tr'),name=document.createElement('td'),ni=document.createElement('input');ni.value=repo.name||'';ni.addEventListener('change',()=>repo.name=ni.value.trim());name.append(ni);
+  const url=document.createElement('td'),ui=document.createElement('input');ui.value=repo.url||'';ui.addEventListener('change',()=>{if(!validUrl(ui.value.trim())){alert('URL manifest tidak valid');ui.value=repo.url||'';return}repo.url=ui.value.trim()});url.append(ui);
+  const active=document.createElement('td'),ck=document.createElement('input');ck.type='checkbox';ck.checked=repo.enabled!==false;ck.style.width='18px';ck.addEventListener('change',()=>repo.enabled=ck.checked);active.append(ck);
+  const action=document.createElement('td'),del=document.createElement('button');del.className='danger';del.textContent='Hapus';del.addEventListener('click',()=>{if(confirm('Hapus repository ini?')){repos.splice(i,1);renderRepos()}});action.append(del);
+  tr.append(name,url,active,action);body.append(tr);
+ });
+}
+function addRepo(){
+ const name=$('repoName').value.trim(),url=$('repoUrl').value.trim();
+ if(!validUrl(url)){alert('Masukkan URL manifest HTTP/HTTPS yang valid.');return}
+ if(!reposLoaded){alert('Muat daftar repo terlebih dahulu.');return}
+ if(repos.some(x=>(x.url||'').replace(/\/$/,'')===url.replace(/\/$/,''))){alert('URL repository sudah ada.');return}
+ repos.push({id:'repo-'+Date.now().toString(36),name:name||safeName(url),url,enabled:true,addedAt:Date.now()});$('repoName').value='';$('repoUrl').value='';renderRepos();
+}
+async function saveRepos(){
+ if(!token()){alert('Masukkan token GitHub untuk menyimpan.');return}
+ if(!reposLoaded){alert('Muat daftar repo terlebih dahulu.');return}
+ $('repoSave').disabled=true;
+ try{
+  const ep='https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/'+REPO_PATH;let sha=repoSha;
+  if(!sha){const check=await fetch(ep,{headers:apiHeaders()});if(check.status===404)sha='';else{const meta=await check.json();if(!check.ok)throw new Error(meta.message||'Gagal membaca metadata');sha=meta.sha}}
+  const data={version:1,updatedAt:Date.now(),app:'StreamHub',repos};const bytes=new TextEncoder().encode(JSON.stringify(data,null,2));let binary='';bytes.forEach(b=>binary+=String.fromCharCode(b));
+  const payload={message:'Update CloudstreamRepo via Website Manager',content:btoa(binary)};if(sha)payload.sha=sha;
+  const r=await fetch(ep,{method:'PUT',headers:apiHeaders(),body:JSON.stringify(payload)});const out=await r.json();if(!r.ok)throw new Error(out.message||'GitHub HTTP '+r.status);
+  repoSha=out.content.sha;$('repoCount').textContent='Berhasil menyimpan '+repos.length+' CloudstreamRepo ke GitHub.';
+ }catch(e){$('repoCount').textContent='Gagal menyimpan repo: '+e.message}
+ finally{$('repoSave').disabled=false}
+}
+
 async function save(){
  if(!token()){status('Untuk menyimpan perubahan, masukkan token GitHub dengan izin Contents: Read and write. Daftar tetap bisa dimuat tanpa token.');return}
  if(!loaded){status('Muat daftar publik terlebih dahulu sebelum menyimpan.');return}
@@ -152,6 +208,9 @@ async function save(){
  finally{$('save').disabled=false}
 }
 $('load').addEventListener('click',load);$('add').addEventListener('click',add);$('save').addEventListener('click',save);
+$('adultFilter').addEventListener('change',render);$('siteSort').addEventListener('change',render);
+$('repoLoad').addEventListener('click',loadRepos);$('repoAdd').addEventListener('click',addRepo);$('repoSave').addEventListener('click',saveRepos);
+loadRepos();
 $('url').addEventListener('keydown',e=>{if(e.key==='Enter')add()});
 })();
 </script>
