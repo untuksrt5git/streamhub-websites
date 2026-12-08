@@ -133,7 +133,7 @@ async function load(){
   if(!r.ok)throw new Error('HTTP '+r.status+' saat membaca daftar publik');
   const parsed=await r.json();
   if(!Array.isArray(parsed.sites))throw new Error('Format file tidak memiliki daftar sites.');
-  fileSha='';sites=parsed.sites.map(x=>{const site={...x};site.categories=normalizeCategories(site.categories&&site.categories.length?site.categories:cloudstreamCategories(site.tvTypes),site.category);site.category=site.categories[0];if(site.categories.includes('adult'))site.adult=true;return site});loaded=true;render();
+  fileSha='';sites=parsed.sites.map(x=>{const site={...x};site.categories=normalizeCategories(site.categories&&site.categories.length?site.categories:cloudstreamCategories(site.tvTypes),site.category);if(site.adult&&!site.categories.includes('adult'))site.categories.push('adult');site.category=site.categories[0];if(site.categories.includes('adult'))site.adult=true;return site});loaded=true;render();
   status('Berhasil memuat '+sites.length+' website dari GitHub tanpa token. Token hanya dibutuhkan saat menyimpan perubahan.');
  }catch(e){status('Gagal memuat: '+e.message+'\nPastikan repository public dan websites.json tersedia.')}
  finally{$('load').disabled=false}
