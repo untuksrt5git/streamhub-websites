@@ -42,6 +42,7 @@ button:disabled{opacity:.5;cursor:wait}.hint,.status{color:var(--muted);font-siz
 <div style="grid-column:1/-1"><label>Alamat website (wajib)</label><input id="url" type="url" placeholder="https://contoh.com"></div>
 <div><label>Nama tampilan (boleh kosong, otomatis dari domain)</label><input id="name" placeholder="Contoh Website"></div>
 <div><label>Kategori</label><select id="category"><option value="website">Website</option><option value="movie">Movie</option><option value="anime">Anime</option><option value="drama">Drama</option><option value="live">Live TV</option><option value="other">Lainnya</option></select></div>
+<div style="grid-column:1/-1;display:flex;align-items:center;gap:10px;background:#0f1520;border:1px solid var(--line);border-radius:9px;padding:10px 12px"><input id="adult" type="checkbox" style="width:18px;height:18px;margin:0;accent-color:#ff9b70"><label for="adult" style="margin:0;color:var(--text);font-size:14px">Tandai sebagai kategori Adult (konten dewasa)</label></div>
 </div>
 <div class="actions"><button id="add">Tambah ke daftar</button></div>
 </section>
@@ -52,7 +53,7 @@ button:disabled{opacity:.5;cursor:wait}.hint,.status{color:var(--muted);font-siz
 <div class="actions" style="margin:0"><button id="save">Simpan perubahan ke GitHub</button></div>
 </div>
 <div class="tablewrap" style="margin-top:12px">
-<table><thead><tr><th>Nama</th><th>Alamat website</th><th>Kategori</th><th>Aksi</th></tr></thead><tbody id="sites"><tr><td colspan="4" class="hint">Muat daftar dari GitHub terlebih dahulu.</td></tr></tbody></table>
+<table><thead><tr><th>Nama</th><th>Alamat website</th><th>Kategori</th><th>Adult</th><th>Aksi</th></tr></thead><tbody id="sites"><tr><td colspan="5" class="hint">Muat daftar dari GitHub terlebih dahulu.</td></tr></tbody></table>
 </div>
 </section>
 <p class="hint">Catatan: Menambah, mengganti alamat/nama/kategori, atau menghapus website di sini baru berlaku di GitHub setelah menekan “Simpan perubahan ke GitHub”. Setelah itu, di HP StreamHub pilih Backup website ke GitHub → Pulihkan GitHub → HP. Indeks halaman tetap dibuat lokal oleh masing-masing perangkat.</p>
@@ -86,8 +87,9 @@ function render(){
   [['website','Website'],['movie','Movie'],['anime','Anime'],['drama','Drama'],['live','Live TV'],['other','Lainnya']].forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;select.append(o)});
   select.value=['website','movie','anime','drama','live','other'].includes(s.category)?s.category:'website';
   select.addEventListener('change',()=>s.category=select.value);cat.append(select);
+  const adultCell=document.createElement('td');const adultLabel=document.createElement('label');adultLabel.style.cssText='display:flex;align-items:center;gap:7px;margin:0;color:var(--text);white-space:nowrap';const adultCheck=document.createElement('input');adultCheck.type='checkbox';adultCheck.checked=!!s.adult;adultCheck.style.cssText='width:18px;height:18px;margin:0;accent-color:#ff9b70';adultCheck.setAttribute('aria-label','Tandai '+(s.name||s.url)+' sebagai Adult');adultCheck.addEventListener('change',()=>{s.adult=adultCheck.checked;status((s.name||s.url)+' '+(s.adult?'ditandai sebagai Adult':'tidak lagi ditandai sebagai Adult')+'. Tekan Simpan perubahan ke GitHub.');});adultLabel.append(adultCheck,document.createTextNode('Adult'));adultCell.append(adultLabel);
   const action=document.createElement('td');const del=document.createElement('button');del.className='danger';del.textContent='Hapus';del.addEventListener('click',()=>{if(confirm('Hapus '+(s.name||s.url)+' dari daftar?')){sites.splice(i,1);render()}});action.append(del);
-  tr.append(name,url,cat,action);body.append(tr);
+  tr.append(name,url,cat,adultCell,action);body.append(tr);
  });
 }
 async function load(){
@@ -111,8 +113,8 @@ function add(){
  const normalized=new URL(value).href;
  if(sites.some(s=>(s.url||'').replace(/\/$/,'')===normalized.replace(/\/$/,''))){status('Website tersebut sudah ada dalam daftar.');return}
  const name=$('name').value.trim()||safeName(normalized);
- sites.push({id:makeId(),name,url:normalized,currentUrl:normalized,canonicalUrl:'',domainChanged:false,icon:new URL('/favicon.ico',normalized).href,description:'',category:$('category').value,tags:['custom'],aliases:[],autoUpdate:true,metadataFetched:false,updatedAt:Date.now(),indexedPages:0,indexedMedia:0,indexStatus:'unavailable',lastIndexedAt:0,visible:true,adult:false,order:sites.length});
- $('url').value='';$('name').value='';render();status('Website ditambahkan ke daftar lokal halaman ini. Tekan Simpan perubahan ke GitHub untuk menyimpannya.');
+ sites.push({id:makeId(),name,url:normalized,currentUrl:normalized,canonicalUrl:'',domainChanged:false,icon:new URL('/favicon.ico',normalized).href,description:'',category:$('category').value,adult:$('adult').checked,tags:['custom'],aliases:[],autoUpdate:true,metadataFetched:false,updatedAt:Date.now(),indexedPages:0,indexedMedia:0,indexStatus:'unavailable',lastIndexedAt:0,visible:true,adult:false,order:sites.length});
+ $('url').value='';$('name').value='';$('adult').checked=false;render();status('Website ditambahkan ke daftar lokal halaman ini. Tekan Simpan perubahan ke GitHub untuk menyimpannya.');
 }
 async function save(){
  if(!token()){status('Untuk menyimpan perubahan, masukkan token GitHub dengan izin Contents: Read and write. Daftar tetap bisa dimuat tanpa token.');return}
