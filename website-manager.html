@@ -117,10 +117,12 @@ function render(){
   const urlInput=document.createElement('input');urlInput.type='text';urlInput.value=s.url||'';urlInput.setAttribute('aria-label','Alamat website');
   urlInput.addEventListener('change',()=>{const value=urlInput.value.trim();if(!validUrl(value)){alert('Alamat tidak valid. Gunakan http:// atau https://');urlInput.value=s.url||'';return}const normalized=new URL(value).href;if(sites.some((other,j)=>j!==i&&(other.url||'').replace(/\/$/,'')===normalized.replace(/\/$/,''))){alert('Alamat tersebut sudah ada di daftar.');urlInput.value=s.url||'';return}s.url=normalized;s.currentUrl=normalized;s.icon=new URL('/favicon.ico',normalized).href;status('Alamat website diubah. Tekan Simpan perubahan ke GitHub.');});
   url.append(urlInput);
-  const cat=document.createElement('td');const select=document.createElement('select');
-  [['website','Website'],['movie','Film'],['series','Serial TV'],['anime','Anime'],['drama','Drama Asia'],['live','Live TV'],['cartoon','Kartun'],['adult','Adult'],['other','Lainnya']].forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;select.append(o)});
-  select.value=['website','movie','series','anime','drama','live','cartoon','adult','other'].includes(s.category)?s.category:'website';
-  select.addEventListener('change',()=>{s.category=select.value;s.categories=[select.value]});cat.append(select);
+  const cat=document.createElement('td');const select=document.createElement('select');select.multiple=true;select.size=3;select.style.cssText='min-width:135px;max-width:170px';
+  const categoryOptions=[['website','Website'],['movie','Film'],['series','Serial TV'],['anime','Anime'],['drama','Drama Asia'],['live','Live TV'],['cartoon','Kartun'],['adult','Adult'],['other','Lainnya']];
+  categoryOptions.forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;o.selected=(Array.isArray(s.categories)&&s.categories.includes(v))||(!Array.isArray(s.categories)&&s.category===v);select.append(o)});
+  if(!Array.isArray(s.categories)||!s.categories.length){s.categories=s.category?[s.category]:['website'];}
+  select.addEventListener('change',()=>{s.categories=Array.from(select.selectedOptions).map(o=>o.value);s.category=s.categories[0]||'website';status('Kategori '+(s.name||s.url)+' diperbarui. Tekan Simpan perubahan ke GitHub.')});cat.append(select);
+  const catHint=document.createElement('div');catHint.textContent='Pilih beberapa dengan Ctrl (PC)';catHint.style.cssText='font-size:11px;color:var(--muted);margin-top:4px';cat.append(catHint);
   const adultCell=document.createElement('td');const adultLabel=document.createElement('label');adultLabel.style.cssText='display:flex;align-items:center;gap:7px;margin:0;color:var(--text);white-space:nowrap';const adultCheck=document.createElement('input');adultCheck.type='checkbox';adultCheck.checked=!!s.adult;adultCheck.style.cssText='width:18px;height:18px;margin:0;accent-color:#ff9b70';adultCheck.setAttribute('aria-label','Tandai '+(s.name||s.url)+' sebagai Adult');adultCheck.addEventListener('change',()=>{s.adult=adultCheck.checked;status((s.name||s.url)+' '+(s.adult?'ditandai sebagai Adult':'tidak lagi ditandai sebagai Adult')+'. Tekan Simpan perubahan ke GitHub.');});adultLabel.append(adultCheck,document.createTextNode('Adult'));adultCell.append(adultLabel);
   const action=document.createElement('td');const del=document.createElement('button');del.className='danger';del.textContent='Hapus';del.addEventListener('click',()=>{if(confirm('Hapus '+(s.name||s.url)+' dari daftar?')){sites.splice(i,1);render()}});action.append(del);
   tr.append(orderCell,name,url,cat,adultCell,action);body.append(tr);
@@ -133,7 +135,7 @@ async function load(){
   if(!r.ok)throw new Error('HTTP '+r.status+' saat membaca daftar publik');
   const parsed=await r.json();
   if(!Array.isArray(parsed.sites))throw new Error('Format file tidak memiliki daftar sites.');
-  fileSha='';sites=parsed.sites.map(x=>({...x}));loaded=true;render();
+  fileSha='';sites=parsed.sites.map(x=>{const site={...x};if(!Array.isArray(site.categories)||!site.categories.length){site.categories=cloudstreamCategories(site.tvTypes);if(!site.categories.length&&site.category)site.categories=[site.category];}if(!site.category&&site.categories.length)site.category=site.categories[0];if(site.categories.includes('adult'))site.adult=true;return site});loaded=true;render();
   status('Berhasil memuat '+sites.length+' website dari GitHub tanpa token. Token hanya dibutuhkan saat menyimpan perubahan.');
  }catch(e){status('Gagal memuat: '+e.message+'\nPastikan repository public dan websites.json tersedia.')}
  finally{$('load').disabled=false}
@@ -317,7 +319,7 @@ async function save(){
    if(!check.ok)throw new Error(meta.message||('GitHub HTTP '+check.status));
    fileSha=meta.sha;
   }
-  sites.forEach((s,i)=>{s.order=i;s.updatedAt=Date.now();if(!s.currentUrl)s.currentUrl=s.url;if(!s.tags)s.tags=['custom'];if(typeof s.visible!=='boolean')s.visible=true;if(typeof s.adult!=='boolean')s.adult=false});
+  sites.forEach((s,i)=>{s.order=i;s.updatedAt=Date.now();if(!s.currentUrl)s.currentUrl=s.url;if(!s.tags)s.tags=['custom'];if(typeof s.visible!=='boolean')s.visible=true;if(typeof s.adult!=='boolean')s.adult=false;if(!Array.isArray(s.categories)||!s.categories.length){s.categories=cloudstreamCategories(s.tvTypes);if(!s.categories.length&&s.category)s.categories=[s.category];}if(!s.category&&s.categories.length)s.category=s.categories[0]});
   const content={version:1,updatedAt:Date.now(),app:'StreamHub',sites};
   const bytes=new TextEncoder().encode(JSON.stringify(content,null,2));let binary='';bytes.forEach(b=>binary+=String.fromCharCode(b));
   const r=await fetch(endpoint(),{method:'PUT',headers:apiHeaders(),body:JSON.stringify({message:'Update website list via StreamHub Website Manager',content:btoa(binary),sha:fileSha})});
