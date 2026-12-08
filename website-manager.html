@@ -107,8 +107,9 @@ function render(){
   const grip=document.createElement('button');grip.type='button';grip.textContent='☰';grip.title='Seret untuk memindahkan';grip.className='secondary';grip.style.cssText='padding:7px 10px;cursor:grab';grip.draggable=true;
   grip.addEventListener('dragstart',e=>{if($('siteSort').value!=='manual'||$('adultFilter').value!=='all'){e.preventDefault();return}e.dataTransfer.setData('text/plain',String(i));e.dataTransfer.effectAllowed='move'});
   const position=document.createElement('span');position.textContent=String(displayIndex+1);position.style.cssText='min-width:22px;text-align:center;color:var(--muted)';
-  const up=document.createElement('button');up.type='button';up.textContent='↑';up.title='Naik';up.className='secondary';up.style.padding='7px 10px';up.disabled=i===0;up.addEventListener('click',()=>moveSite(i,i-1));
-  const down=document.createElement('button');down.type='button';down.textContent='↓';down.title='Turun';down.className='secondary';down.style.padding='7px 10px';down.disabled=i===sites.length-1;down.addEventListener('click',()=>moveSite(i,i+1));
+  const canReorder=$('siteSort').value==='manual'&&$('adultFilter').value==='all';
+  const up=document.createElement('button');up.type='button';up.textContent='↑';up.title='Naik';up.className='secondary';up.style.padding='7px 10px';up.disabled=!canReorder||i===0;up.addEventListener('click',()=>moveSite(i,i-1));
+  const down=document.createElement('button');down.type='button';down.textContent='↓';down.title='Turun';down.className='secondary';down.style.padding='7px 10px';down.disabled=!canReorder||i===sites.length-1;down.addEventListener('click',()=>moveSite(i,i+1));
   orderBox.append(grip,position,up,down);orderCell.append(orderBox);
   const name=document.createElement('td');const nameInput=document.createElement('input');nameInput.value=s.name||safeName(s.url||'');nameInput.setAttribute('aria-label','Nama website');nameInput.addEventListener('change',()=>{s.name=nameInput.value.trim()||safeName(s.url)});name.append(nameInput);
   const url=document.createElement('td');url.className='url';
