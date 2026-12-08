@@ -75,7 +75,7 @@ function makeId(){return 'site-'+Array.from(crypto.getRandomValues(new Uint8Arra
 function render(){
  const body=$('sites');body.innerHTML='';
  $('count').textContent=sites.length+' website dalam daftar'+(loaded?' · siap diedit':'');
- if(!sites.length){body.innerHTML='<tr><td colspan="4" class="hint">Daftar kosong. Tambahkan alamat website di atas.</td></tr>';return}
+ if(!sites.length){body.innerHTML='<tr><td colspan="5" class="hint">Daftar kosong. Tambahkan alamat website di atas.</td></tr>';return}
  sites.forEach((s,i)=>{
   const tr=document.createElement('tr');
   const name=document.createElement('td');const nameInput=document.createElement('input');nameInput.value=s.name||safeName(s.url||'');nameInput.setAttribute('aria-label','Nama website');nameInput.addEventListener('change',()=>{s.name=nameInput.value.trim()||safeName(s.url)});name.append(nameInput);
@@ -113,7 +113,7 @@ function add(){
  const normalized=new URL(value).href;
  if(sites.some(s=>(s.url||'').replace(/\/$/,'')===normalized.replace(/\/$/,''))){status('Website tersebut sudah ada dalam daftar.');return}
  const name=$('name').value.trim()||safeName(normalized);
- sites.push({id:makeId(),name,url:normalized,currentUrl:normalized,canonicalUrl:'',domainChanged:false,icon:new URL('/favicon.ico',normalized).href,description:'',category:$('category').value,adult:$('adult').checked,tags:['custom'],aliases:[],autoUpdate:true,metadataFetched:false,updatedAt:Date.now(),indexedPages:0,indexedMedia:0,indexStatus:'unavailable',lastIndexedAt:0,visible:true,adult:false,order:sites.length});
+ sites.push({id:makeId(),name,url:normalized,currentUrl:normalized,canonicalUrl:'',domainChanged:false,icon:new URL('/favicon.ico',normalized).href,description:'',category:$('category').value,adult:$('adult').checked,tags:['custom'],aliases:[],autoUpdate:true,metadataFetched:false,updatedAt:Date.now(),indexedPages:0,indexedMedia:0,indexStatus:'unavailable',lastIndexedAt:0,visible:true,order:sites.length});
  $('url').value='';$('name').value='';$('adult').checked=false;render();status('Website ditambahkan ke daftar lokal halaman ini. Tekan Simpan perubahan ke GitHub untuk menyimpannya.');
 }
 async function save(){
