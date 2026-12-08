@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "updatedAt": 1796722748165,
+  "updatedAt": 1796722796026,
   "app": "StreamHub",
   "repos": [
     {
-      "id": "repo-mxeibz8l",
+      "id": "repo-mxeicvf8",
       "name": "IndoStream",
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/plugins.json",
       "enabled": true,
-      "addedAt": 1796722745637
+      "addedAt": 1796722787348
     }
   ]
 }
