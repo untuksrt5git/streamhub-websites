@@ -53,10 +53,10 @@ button:disabled{opacity:.5;cursor:wait}.hint,.status{color:var(--muted);font-siz
 <div class="actions" style="margin:0"><button id="save">Simpan perubahan ke GitHub</button></div>
 </div>
 <div class="tablewrap" style="margin-top:12px">
-<table><thead><tr><th>Nama</th><th>Alamat website</th><th>Kategori</th><th>Adult</th><th>Aksi</th></tr></thead><tbody id="sites"><tr><td colspan="5" class="hint">Muat daftar dari GitHub terlebih dahulu.</td></tr></tbody></table>
+<table><thead><tr><th>Urutan</th><th>Nama</th><th>Alamat website</th><th>Kategori</th><th>Adult</th><th>Aksi</th></tr></thead><tbody id="sites"><tr><td colspan="5" class="hint">Muat daftar dari GitHub terlebih dahulu.</td></tr></tbody></table>
 </div>
 </section>
-<p class="hint">Catatan: Menambah, mengganti alamat/nama/kategori, atau menghapus website di sini baru berlaku di GitHub setelah menekan “Simpan perubahan ke GitHub”. Setelah itu, di HP StreamHub pilih Backup website ke GitHub → Pulihkan GitHub → HP. Indeks halaman tetap dibuat lokal oleh masing-masing perangkat.</p>
+<p class="hint">Tips urutan: seret tombol ☰ pada kolom Urutan ke baris lain, atau gunakan tombol ↑ dan ↓. Urutan baru tersimpan setelah menekan “Simpan perubahan ke GitHub”. Catatan: Menambah, mengganti alamat/nama/kategori, atau menghapus website di sini baru berlaku di GitHub setelah menekan “Simpan perubahan ke GitHub”. Setelah itu, di HP StreamHub pilih Backup website ke GitHub → Pulihkan GitHub → HP. Indeks halaman tetap dibuat lokal oleh masing-masing perangkat.</p>
 </main>
 <script>
 (function(){
@@ -72,12 +72,28 @@ function rawEndpoint(){return 'https://raw.githubusercontent.com/'+OWNER+'/'+REP
 function safeName(url){try{return new URL(url).hostname.replace(/^www\./,'')}catch(e){return 'Website baru'}}
 function validUrl(value){try{const u=new URL(value);return (u.protocol==='http:'||u.protocol==='https:')&&!!u.hostname&&!u.username&&!u.password}catch(e){return false}}
 function makeId(){return 'site-'+Array.from(crypto.getRandomValues(new Uint8Array(8))).map(x=>x.toString(16).padStart(2,'0')).join('')}
+function moveSite(from,to){
+ if(from<0||to<0||from>=sites.length||to>=sites.length||from===to)return;
+ const moved=sites.splice(from,1)[0];sites.splice(to,0,moved);
+ render();status('Urutan website diubah. Tekan Simpan perubahan ke GitHub agar urutan tersimpan.');
+}
 function render(){
  const body=$('sites');body.innerHTML='';
  $('count').textContent=sites.length+' website dalam daftar'+(loaded?' · siap diedit':'');
  if(!sites.length){body.innerHTML='<tr><td colspan="5" class="hint">Daftar kosong. Tambahkan alamat website di atas.</td></tr>';return}
  sites.forEach((s,i)=>{
   const tr=document.createElement('tr');
+  tr.addEventListener('dragover',e=>{e.preventDefault();tr.style.background='#26364d'});
+  tr.addEventListener('dragleave',()=>{tr.style.background=''});
+  tr.addEventListener('drop',e=>{e.preventDefault();tr.style.background='';const from=Number(e.dataTransfer.getData('text/plain'));if(Number.isInteger(from))moveSite(from,i)});
+  const orderCell=document.createElement('td');
+  const orderBox=document.createElement('div');orderBox.style.cssText='display:flex;align-items:center;gap:5px;white-space:nowrap';
+  const grip=document.createElement('button');grip.type='button';grip.textContent='☰';grip.title='Seret untuk memindahkan';grip.className='secondary';grip.style.cssText='padding:7px 10px;cursor:grab';grip.draggable=true;
+  grip.addEventListener('dragstart',e=>{e.dataTransfer.setData('text/plain',String(i));e.dataTransfer.effectAllowed='move'});
+  const position=document.createElement('span');position.textContent=String(i+1);position.style.cssText='min-width:22px;text-align:center;color:var(--muted)';
+  const up=document.createElement('button');up.type='button';up.textContent='↑';up.title='Naik';up.className='secondary';up.style.padding='7px 10px';up.disabled=i===0;up.addEventListener('click',()=>moveSite(i,i-1));
+  const down=document.createElement('button');down.type='button';down.textContent='↓';down.title='Turun';down.className='secondary';down.style.padding='7px 10px';down.disabled=i===sites.length-1;down.addEventListener('click',()=>moveSite(i,i+1));
+  orderBox.append(grip,position,up,down);orderCell.append(orderBox);
   const name=document.createElement('td');const nameInput=document.createElement('input');nameInput.value=s.name||safeName(s.url||'');nameInput.setAttribute('aria-label','Nama website');nameInput.addEventListener('change',()=>{s.name=nameInput.value.trim()||safeName(s.url)});name.append(nameInput);
   const url=document.createElement('td');url.className='url';
   const urlInput=document.createElement('input');urlInput.type='text';urlInput.value=s.url||'';urlInput.setAttribute('aria-label','Alamat website');
@@ -89,7 +105,7 @@ function render(){
   select.addEventListener('change',()=>s.category=select.value);cat.append(select);
   const adultCell=document.createElement('td');const adultLabel=document.createElement('label');adultLabel.style.cssText='display:flex;align-items:center;gap:7px;margin:0;color:var(--text);white-space:nowrap';const adultCheck=document.createElement('input');adultCheck.type='checkbox';adultCheck.checked=!!s.adult;adultCheck.style.cssText='width:18px;height:18px;margin:0;accent-color:#ff9b70';adultCheck.setAttribute('aria-label','Tandai '+(s.name||s.url)+' sebagai Adult');adultCheck.addEventListener('change',()=>{s.adult=adultCheck.checked;status((s.name||s.url)+' '+(s.adult?'ditandai sebagai Adult':'tidak lagi ditandai sebagai Adult')+'. Tekan Simpan perubahan ke GitHub.');});adultLabel.append(adultCheck,document.createTextNode('Adult'));adultCell.append(adultLabel);
   const action=document.createElement('td');const del=document.createElement('button');del.className='danger';del.textContent='Hapus';del.addEventListener('click',()=>{if(confirm('Hapus '+(s.name||s.url)+' dari daftar?')){sites.splice(i,1);render()}});action.append(del);
-  tr.append(name,url,cat,adultCell,action);body.append(tr);
+  tr.append(orderCell,name,url,cat,adultCell,action);body.append(tr);
  });
 }
 async function load(){
