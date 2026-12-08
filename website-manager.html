@@ -55,7 +55,7 @@ button:disabled{opacity:.5;cursor:wait}.hint,.status{color:var(--muted);font-siz
 <table><thead><tr><th>Nama</th><th>Alamat website</th><th>Kategori</th><th>Aksi</th></tr></thead><tbody id="sites"><tr><td colspan="4" class="hint">Muat daftar dari GitHub terlebih dahulu.</td></tr></tbody></table>
 </div>
 </section>
-<p class="hint">Catatan: Menghapus website di sini baru berlaku di GitHub setelah menekan “Simpan perubahan ke GitHub”. Setelah itu, di HP StreamHub pilih Backup website ke GitHub → Pulihkan GitHub → HP. Indeks halaman tetap dibuat lokal oleh masing-masing perangkat.</p>
+<p class="hint">Catatan: Menambah, mengganti alamat/nama/kategori, atau menghapus website di sini baru berlaku di GitHub setelah menekan “Simpan perubahan ke GitHub”. Setelah itu, di HP StreamHub pilih Backup website ke GitHub → Pulihkan GitHub → HP. Indeks halaman tetap dibuat lokal oleh masing-masing perangkat.</p>
 </main>
 <script>
 (function(){
@@ -77,7 +77,10 @@ function render(){
  sites.forEach((s,i)=>{
   const tr=document.createElement('tr');
   const name=document.createElement('td');const nameInput=document.createElement('input');nameInput.value=s.name||safeName(s.url||'');nameInput.setAttribute('aria-label','Nama website');nameInput.addEventListener('change',()=>{s.name=nameInput.value.trim()||safeName(s.url)});name.append(nameInput);
-  const url=document.createElement('td');url.className='url';url.textContent=s.url||'';
+  const url=document.createElement('td');url.className='url';
+  const urlInput=document.createElement('input');urlInput.type='text';urlInput.value=s.url||'';urlInput.setAttribute('aria-label','Alamat website');
+  urlInput.addEventListener('change',()=>{const value=urlInput.value.trim();if(!validUrl(value)){alert('Alamat tidak valid. Gunakan http:// atau https://');urlInput.value=s.url||'';return}const normalized=new URL(value).href;if(sites.some((other,j)=>j!==i&&(other.url||'').replace(/\/$/,'')===normalized.replace(/\/$/,''))){alert('Alamat tersebut sudah ada di daftar.');urlInput.value=s.url||'';return}s.url=normalized;s.currentUrl=normalized;s.icon=new URL('/favicon.ico',normalized).href;status('Alamat website diubah. Tekan Simpan perubahan ke GitHub.');});
+  url.append(urlInput);
   const cat=document.createElement('td');const select=document.createElement('select');
   [['website','Website'],['movie','Movie'],['anime','Anime'],['drama','Drama'],['live','Live TV'],['other','Lainnya']].forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;select.append(o)});
   select.value=['website','movie','anime','drama','live','other'].includes(s.category)?s.category:'website';
@@ -95,12 +98,15 @@ async function load(){
   fileSha=data.sha;
   const raw=atob(data.content.replace(/\s/g,''));const bytes=Uint8Array.from(raw,c=>c.charCodeAt(0));const parsed=JSON.parse(new TextDecoder().decode(bytes));
   if(!Array.isArray(parsed.sites))throw new Error('Format file tidak memiliki daftar sites.');
-  sites=parsed.sites.map(x=>({...x}));loaded=true;render();status('Berhasil memuat '+sites.length+' website dari GitHub. Silakan tambah, edit nama/kategori, atau hapus.');
+  sites=parsed.sites.map(x=>({...x}));loaded=true;render();status('Berhasil memuat '+sites.length+' website dari GitHub. Anda bisa menambah, mengubah nama/alamat/kategori, atau menghapus website.');
  }catch(e){status('Gagal memuat: '+e.message+'\nPeriksa token, izin Contents Read and write, dan akses repo Private.')}
  finally{$('load').disabled=false}
 }
 function add(){
- const value=$('url').value.trim();if(!validUrl(value)){status('Alamat tidak valid. Gunakan alamat lengkap yang diawali http:// atau https://');return}
+ let value=$('url').value.trim();if(!value){status('Masukkan alamat website terlebih dahulu.');return}
+ // Accept both full URLs and bare domains; preserve explicit http:// URLs.
+ if(!/^https?:\/\//i.test(value))value='https://'+value;
+ if(!validUrl(value)){status('Alamat tidak valid. Gunakan domain atau alamat yang diawali http:// atau https://');return}
  if(!loaded){status('Muat daftar dari GitHub terlebih dahulu agar data lama tidak tertimpa.');return}
  const normalized=new URL(value).href;
  if(sites.some(s=>(s.url||'').replace(/\/$/,'')===normalized.replace(/\/$/,''))){status('Website tersebut sudah ada dalam daftar.');return}
