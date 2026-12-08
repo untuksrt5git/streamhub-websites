@@ -205,11 +205,11 @@ function cloudstreamCategories(tvTypes){
 function extractWebsiteCandidates(data,repoName){
  const out=new Map();
  const blocked=['github.com','raw.githubusercontent.com','api.github.com','gitlab.com','bitbucket.org','google.com','gstatic.com','cloudstream.ws'];
- const assetExt=/\\.(?:cs3|zip|apk|json|xml|png|jpe?g|gif|webp|svg|ico|css|js|m3u8?key|mpd|srt|vtt|ttf|woff2?)(?:$|\\?)/i;
+ const assetExt=/\.(?:cs3|zip|apk|json|xml|png|jpe?g|gif|webp|svg|ico|css|js|m3u8?|key|mpd|srt|vtt|ttf|woff2?)(?:$|\?)/i;
  function blockedHost(host){return blocked.some(x=>host===x||host.endsWith('.'+x))}
  function normalizeUrl(raw,key){
   if(typeof raw!=='string')return null;
-  let value=raw.trim().replace(/[),.;\\]}]+$/,'');
+  let value=raw.trim().replace(/[),.;\]}]+$/,'');
   if(!value)return null;
   try{
    let u=new URL(value);
@@ -218,7 +218,7 @@ function extractWebsiteCandidates(data,repoName){
    if(host.includes('google.')||host.includes('gstatic.')){
     const domain=u.searchParams.get('domain')||u.searchParams.get('host');
     const target=u.searchParams.get('url');
-    if(domain){const clean=domain.replace(/^https?:\\/\\//i,'').split('/')[0].replace(/:\\d+$/,'');if(!clean)return null;u=new URL('https://'+clean+'/');}
+    if(domain){const clean=domain.replace(/^https?:\/\//i,'').split('/')[0].replace(/:\d+$/,'');if(!clean)return null;u=new URL('https://'+clean+'/');}
     else if(target){u=new URL(target);}
     else return null;
    }
@@ -226,12 +226,12 @@ function extractWebsiteCandidates(data,repoName){
    if(blockedHost(u.hostname.toLowerCase()))return null;
    if(assetExt.test(u.pathname))return null;
    // Exclude obvious repository/plugin download endpoints while retaining real site paths.
-   if(/\\/(?:manifest|plugin|repository)(?:\\.json)?$/i.test(u.pathname))return null;
+   if(/\/(?:manifest|plugin|repository)(?:\.json)?$/i.test(u.pathname))return null;
    u.hash='';
-   if(u.pathname.length>1)u.pathname=u.pathname.replace(/\\/+$/,'');
+   if(u.pathname.length>1)u.pathname=u.pathname.replace(/\/+$/,'');
    // Preserve meaningful paths and subdomains; only remove common tracking parameters.
    ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','fbclid','gclid'].forEach(k=>u.searchParams.delete(k));
-   return u.href.replace(/\\/$/,'');
+   return u.href.replace(/\/$/,'');
   }catch(e){return null}
  }
  function merge(raw,name,adultFlag,categories,tvTypes){
@@ -247,14 +247,14 @@ function extractWebsiteCandidates(data,repoName){
    if(repoName&&!old.sources.includes(repoName))old.sources.push(repoName);
    return;
   }
-  let host='';try{host=new URL(url).hostname.replace(/^www\\./,'')}catch(e){}
+  let host='';try{host=new URL(url).hostname.replace(/^www\./,'')}catch(e){}
   out.set(key,{name:name||host,url,host,adult:!!adultFlag,categories:cats,tvTypes:Array.isArray(tvTypes)?tvTypes.map(String):[],source:'Cloudstream',sources:repoName?[repoName]:[]});
  }
  function walk(value,contextName,contextTypes,contextAdult,depth){
   if(depth>18||value==null)return;
   if(Array.isArray(value)){value.forEach(v=>walk(v,contextName,contextTypes,contextAdult,depth+1));return}
   if(typeof value==='string'){
-   const matches=value.match(/https?:\\/\\/[^\\s"'<>\\]}]+/g)||[];
+   const matches=value.match(/https?:\/\/[^\s"'<>\]}]+/g)||[];
    matches.forEach(v=>merge(v,contextName,contextAdult,cloudstreamCategories(contextTypes),contextTypes));
    return;
   }
@@ -262,7 +262,7 @@ function extractWebsiteCandidates(data,repoName){
   const name=value.name||value.internalName||value.pluginName||value.title||value.siteName||contextName||'';
   const types=Array.isArray(value.tvTypes)?value.tvTypes:(Array.isArray(value.types)?value.types:contextTypes);
   const typeNames=Array.isArray(types)?types.map(x=>String(x)):[];
-  const adult=!!contextAdult||typeNames.some(x=>x.toLowerCase()==='nsfw')||/\\b(adult|dewasa|18\\+|nsfw)\\b/i.test(name+' '+String(value.description||''));
+  const adult=!!contextAdult||typeNames.some(x=>x.toLowerCase()==='nsfw')||/\b(adult|dewasa|18\+|nsfw)\b/i.test(name+' '+String(value.description||''));
   const categories=cloudstreamCategories(typeNames);
   if(adult&&!categories.includes('adult'))categories.push('adult');
   // Read all URL-bearing properties, including nested and less-common metadata keys.
@@ -270,11 +270,11 @@ function extractWebsiteCandidates(data,repoName){
    const v=value[k];
    if(typeof v==='string'){
     const key=k.toLowerCase();
-    if(/^https?:\\/\\//i.test(v)){
+    if(/^https?:\/\//i.test(v)){
      if(key==='iconurl'||key==='icon_url'||key==='favicon'||key==='logo'||key==='poster')merge(v,name,adult,categories,typeNames);
      else merge(v,name,adult,categories,typeNames);
     }else if(/description|about|url|link|website|home|source/i.test(key)){
-     const matches=v.match(/https?:\\/\\/[^\\s"'<>\\]}]+/g)||[];
+     const matches=v.match(/https?:\/\/[^\s"'<>\]}]+/g)||[];
      matches.forEach(x=>merge(x,name,adult,categories,typeNames));
     }
    }else if(v&&typeof v==='object')walk(v,name,typeNames,adult,depth+1);
