@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StreamHub Website Manager</title>
+<style>
+:root{color-scheme:dark;--bg:#10141c;--panel:#1a2230;--line:#303b4d;--text:#eef3fb;--muted:#aab6c8;--accent:#65a9ff;--danger:#ff7474}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px system-ui,Arial,sans-serif}
+main{max-width:900px;margin:28px auto;padding:0 16px 40px}h1{font-size:25px;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 22px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin:14px 0}
+label{display:block;color:var(--muted);font-size:13px;margin:0 0 6px}
+input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:9px;background:#0f1520;color:var(--text);font:inherit}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:12px}
+button{border:0;border-radius:9px;padding:11px 15px;background:var(--accent);color:#071322;font-weight:700;font:inherit;cursor:pointer}
+button.secondary{background:#344256;color:var(--text)}button.danger{background:#542c35;color:#ffdce0}
+button:disabled{opacity:.5;cursor:wait}.hint,.status{color:var(--muted);font-size:13px;line-height:1.5}.status{margin-top:10px;white-space:pre-wrap}
+.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:580px}th,td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:middle}th{font-size:12px;color:var(--muted)}td.url{max-width:360px;overflow-wrap:anywhere;font-size:13px;color:#c8d8ed}.count{color:var(--muted);font-size:13px}
+.tokenrow{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end}
+@media(max-width:600px){main{margin:18px auto}.row{grid-template-columns:1fr}.panel{padding:14px}.tokenrow{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<h1>StreamHub Website Manager</h1>
+<p class="sub">Tambah dan kelola daftar website StreamHub tanpa mengedit JSON.</p>
+
+<section class="panel">
+<h3 style="margin:0 0 12px">1. Hubungkan repository</h3>
+<div class="row">
+<div><label>GitHub Personal Access Token</label><input id="token" type="password" autocomplete="off" placeholder="Tempel token GitHub di sini"></div>
+<div><label>Repository tujuan</label><input value="untuksrt5git/streamhub-websites" disabled></div>
+</div>
+<p class="hint">Token hanya dipakai selama tab ini terbuka dan tidak disimpan ke file. Gunakan Fine-grained token dengan akses repo ini saja dan izin Contents: Read and write. Jangan bagikan token.</p>
+<div class="actions"><button id="load">Muat daftar dari GitHub</button></div>
+<div id="status" class="status">Belum terhubung. Masukkan token lalu muat daftar.</div>
+</section>
+
+<section class="panel">
+<h3 style="margin:0 0 12px">2. Tambah website</h3>
+<div class="row">
+<div style="grid-column:1/-1"><label>Alamat website (wajib)</label><input id="url" type="url" placeholder="https://contoh.com"></div>
+<div><label>Nama tampilan (boleh kosong, otomatis dari domain)</label><input id="name" placeholder="Contoh Website"></div>
+<div><label>Kategori</label><select id="category"><option value="website">Website</option><option value="movie">Movie</option><option value="anime">Anime</option><option value="drama">Drama</option><option value="live">Live TV</option><option value="other">Lainnya</option></select></div>
+</div>
+<div class="actions"><button id="add">Tambah ke daftar</button></div>
+</section>
+
+<section class="panel">
+<div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap">
+<div><h3 style="margin:0 0 4px">3. Daftar website</h3><div id="count" class="count">Belum ada daftar dimuat.</div></div>
+<div class="actions" style="margin:0"><button id="save">Simpan perubahan ke GitHub</button></div>
+</div>
+<div class="tablewrap" style="margin-top:12px">
+<table><thead><tr><th>Nama</th><th>Alamat website</th><th>Kategori</th><th>Aksi</th></tr></thead><tbody id="sites"><tr><td colspan="4" class="hint">Muat daftar dari GitHub terlebih dahulu.</td></tr></tbody></table>
+</div>
+</section>
+<p class="hint">Catatan: Menghapus website di sini baru berlaku di GitHub setelah menekan “Simpan perubahan ke GitHub”. Setelah itu, di HP StreamHub pilih Backup website ke GitHub → Pulihkan GitHub → HP. Indeks halaman tetap dibuat lokal oleh masing-masing perangkat.</p>
+</main>
+<script>
+(function(){
+'use strict';
+const OWNER='untuksrt5git', REPO='streamhub-websites', PATH='websites.json';
+const $=id=>document.getElementById(id);
+let sites=[], fileSha='', loaded=false;
+function status(msg){$('status').textContent=msg}
+function token(){return $('token').value.trim()}
+function apiHeaders(){return {'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','Authorization':'Bearer '+token(),'Content-Type':'application/json'}}
+function endpoint(){return 'https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/'+PATH}
+function safeName(url){try{return new URL(url).hostname.replace(/^www\./,'')}catch(e){return 'Website baru'}}
+function validUrl(value){try{const u=new URL(value);return (u.protocol==='http:'||u.protocol==='https:')&&!!u.hostname&&!u.username&&!u.password}catch(e){return false}}
+function makeId(){return 'site-'+Array.from(crypto.getRandomValues(new Uint8Array(8))).map(x=>x.toString(16).padStart(2,'0')).join('')}
+function render(){
+ const body=$('sites');body.innerHTML='';
+ $('count').textContent=sites.length+' website dalam daftar'+(loaded?' · siap diedit':'');
+ if(!sites.length){body.innerHTML='<tr><td colspan="4" class="hint">Daftar kosong. Tambahkan alamat website di atas.</td></tr>';return}
+ sites.forEach((s,i)=>{
+  const tr=document.createElement('tr');
+  const name=document.createElement('td');const nameInput=document.createElement('input');nameInput.value=s.name||safeName(s.url||'');nameInput.setAttribute('aria-label','Nama website');nameInput.addEventListener('change',()=>{s.name=nameInput.value.trim()||safeName(s.url)});name.append(nameInput);
+  const url=document.createElement('td');url.className='url';url.textContent=s.url||'';
+  const cat=document.createElement('td');const select=document.createElement('select');
+  [['website','Website'],['movie','Movie'],['anime','Anime'],['drama','Drama'],['live','Live TV'],['other','Lainnya']].forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;select.append(o)});
+  select.value=['website','movie','anime','drama','live','other'].includes(s.category)?s.category:'website';
+  select.addEventListener('change',()=>s.category=select.value);cat.append(select);
+  const action=document.createElement('td');const del=document.createElement('button');del.className='danger';del.textContent='Hapus';del.addEventListener('click',()=>{if(confirm('Hapus '+(s.name||s.url)+' dari daftar?')){sites.splice(i,1);render()}});action.append(del);
+  tr.append(name,url,cat,action);body.append(tr);
+ });
+}
+async function load(){
+ if(!token()){status('Masukkan token GitHub terlebih dahulu.');return}
+ $('load').disabled=true;status('Mengambil websites.json dari GitHub…');
+ try{
+  const r=await fetch(endpoint(),{headers:apiHeaders()});const data=await r.json();
+  if(!r.ok)throw new Error(data.message||('GitHub HTTP '+r.status));
+  fileSha=data.sha;
+  const raw=atob(data.content.replace(/\s/g,''));const bytes=Uint8Array.from(raw,c=>c.charCodeAt(0));const parsed=JSON.parse(new TextDecoder().decode(bytes));
+  if(!Array.isArray(parsed.sites))throw new Error('Format file tidak memiliki daftar sites.');
+  sites=parsed.sites.map(x=>({...x}));loaded=true;render();status('Berhasil memuat '+sites.length+' website dari GitHub. Silakan tambah, edit nama/kategori, atau hapus.');
+ }catch(e){status('Gagal memuat: '+e.message+'\nPeriksa token, izin Contents Read and write, dan akses repo Private.')}
+ finally{$('load').disabled=false}
+}
+function add(){
+ const value=$('url').value.trim();if(!validUrl(value)){status('Alamat tidak valid. Gunakan alamat lengkap yang diawali http:// atau https://');return}
+ if(!loaded){status('Muat daftar dari GitHub terlebih dahulu agar data lama tidak tertimpa.');return}
+ const normalized=new URL(value).href;
+ if(sites.some(s=>(s.url||'').replace(/\/$/,'')===normalized.replace(/\/$/,''))){status('Website tersebut sudah ada dalam daftar.');return}
+ const name=$('name').value.trim()||safeName(normalized);
+ sites.push({id:makeId(),name,url:normalized,currentUrl:normalized,canonicalUrl:'',domainChanged:false,icon:new URL('/favicon.ico',normalized).href,description:'',category:$('category').value,tags:['custom'],aliases:[],autoUpdate:true,metadataFetched:false,updatedAt:Date.now(),indexedPages:0,indexedMedia:0,indexStatus:'unavailable',lastIndexedAt:0,visible:true,adult:false,order:sites.length});
+ $('url').value='';$('name').value='';render();status('Website ditambahkan ke daftar lokal halaman ini. Tekan Simpan perubahan ke GitHub untuk menyimpannya.');
+}
+async function save(){
+ if(!token()){status('Masukkan token GitHub terlebih dahulu.');return}
+ if(!loaded||!fileSha){status('Muat daftar dari GitHub terlebih dahulu sebelum menyimpan.');return}
+ $('save').disabled=true;status('Menyimpan daftar ke GitHub…');
+ try{
+  sites.forEach((s,i)=>{s.order=i;s.updatedAt=Date.now();if(!s.currentUrl)s.currentUrl=s.url;if(!s.tags)s.tags=['custom'];if(typeof s.visible!=='boolean')s.visible=true;if(typeof s.adult!=='boolean')s.adult=false});
+  const content={version:1,updatedAt:Date.now(),app:'StreamHub',sites};
+  const bytes=new TextEncoder().encode(JSON.stringify(content,null,2));let binary='';bytes.forEach(b=>binary+=String.fromCharCode(b));
+  const r=await fetch(endpoint(),{method:'PUT',headers:apiHeaders(),body:JSON.stringify({message:'Update website list via StreamHub Website Manager',content:btoa(binary),sha:fileSha})});
+  const data=await r.json();if(!r.ok)throw new Error(data.message||('GitHub HTTP '+r.status));
+  fileSha=data.content.sha;status('Berhasil! '+sites.length+' website tersimpan di GitHub. Sekarang buka StreamHub di HP dan pilih Pulihkan GitHub → HP.');
+ }catch(e){status('Gagal menyimpan: '+e.message+'\nMuat ulang daftar sebelum mencoba lagi jika ada perubahan dari perangkat lain.')}
+ finally{$('save').disabled=false}
+}
+$('load').addEventListener('click',load);$('add').addEventListener('click',add);$('save').addEventListener('click',save);
+$('url').addEventListener('keydown',e=>{if(e.key==='Enter')add()});
+})();
+</script>
+</body>
+</html>
