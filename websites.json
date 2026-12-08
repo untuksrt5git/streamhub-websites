@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 1796725611777,
+  "updatedAt": 1796725942083,
   "app": "StreamHub",
   "sites": [
     {
@@ -19,7 +19,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -47,7 +47,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -75,7 +75,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": true,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 18,
       "indexedMedia": 0,
       "indexStatus": "indexed",
@@ -103,7 +103,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -131,7 +131,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -159,7 +159,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": true,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -187,7 +187,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": true,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 2,
       "indexedMedia": 0,
       "indexStatus": "indexed",
@@ -215,7 +215,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": true,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 18,
       "indexedMedia": 0,
       "indexStatus": "indexed",
@@ -243,7 +243,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": true,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 17,
       "indexedMedia": 0,
       "indexStatus": "indexed",
@@ -271,7 +271,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": true,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 6,
       "indexedMedia": 0,
       "indexStatus": "indexed",
@@ -299,7 +299,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": true,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 1,
       "indexedMedia": 0,
       "indexStatus": "indexed",
@@ -327,7 +327,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": true,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 18,
       "indexedMedia": 2,
       "indexStatus": "indexed",
@@ -355,7 +355,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": true,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 1,
       "indexedMedia": 0,
       "indexStatus": "indexed",
@@ -383,7 +383,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": true,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 1,
       "indexedMedia": 0,
       "indexStatus": "indexed",
@@ -411,7 +411,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": true,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 1,
       "indexedMedia": 0,
       "indexStatus": "indexed",
@@ -430,7 +430,7 @@
       "visible": true,
       "adult": false,
       "order": 15,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "currentUrl": "https://cinepal.app",
       "tags": [
         "custom"
@@ -447,15 +447,16 @@
       "visible": true,
       "adult": false,
       "order": 16,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "currentUrl": "https://lk21-layarkaca21.fit/",
       "tags": [
         "custom"
       ],
       "categories": [
-        "website"
+        "movie",
+        "drama"
       ],
-      "category": "website"
+      "category": "movie"
     },
     {
       "id": "site-369058cdb4c23471",
@@ -466,14 +467,14 @@
       "domainChanged": false,
       "icon": "https://moviesnipipay.me/favicon.ico",
       "description": "",
-      "category": "website",
+      "category": "movie",
       "tags": [
         "custom"
       ],
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -482,7 +483,8 @@
       "adult": false,
       "order": 17,
       "categories": [
-        "website"
+        "movie",
+        "adult"
       ]
     },
     {
@@ -494,14 +496,14 @@
       "domainChanged": false,
       "icon": "https://www.film1k.com/favicon.ico",
       "description": "",
-      "category": "website",
+      "category": "adult",
       "tags": [
         "custom"
       ],
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -510,7 +512,7 @@
       "adult": false,
       "order": 18,
       "categories": [
-        "website"
+        "adult"
       ]
     },
     {
@@ -522,14 +524,14 @@
       "domainChanged": false,
       "icon": "https://pinayjuicy.com/favicon.ico",
       "description": "",
-      "category": "website",
+      "category": "adult",
       "tags": [
         "custom"
       ],
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -538,7 +540,7 @@
       "adult": false,
       "order": 19,
       "categories": [
-        "website"
+        "adult"
       ]
     },
     {
@@ -550,14 +552,14 @@
       "domainChanged": false,
       "icon": "https://hollymoviehd.cc/favicon.ico",
       "description": "",
-      "category": "website",
+      "category": "movie",
       "tags": [
         "custom"
       ],
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -566,7 +568,7 @@
       "adult": false,
       "order": 20,
       "categories": [
-        "website"
+        "movie"
       ]
     },
     {
@@ -578,14 +580,14 @@
       "domainChanged": false,
       "icon": "https://89.124.100.143/favicon.ico",
       "description": "",
-      "category": "website",
+      "category": "movie",
       "tags": [
         "custom"
       ],
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -594,7 +596,9 @@
       "adult": false,
       "order": 21,
       "categories": [
-        "website"
+        "movie",
+        "drama",
+        "adult"
       ]
     },
     {
@@ -606,14 +610,14 @@
       "domainChanged": false,
       "icon": "https://indoxxidlix.site/favicon.ico",
       "description": "",
-      "category": "website",
+      "category": "movie",
       "tags": [
         "custom"
       ],
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -622,7 +626,9 @@
       "adult": false,
       "order": 22,
       "categories": [
-        "website"
+        "movie",
+        "drama",
+        "adult"
       ]
     },
     {
@@ -634,7 +640,7 @@
       "domainChanged": false,
       "icon": "https://xmovies8.to/favicon.ico",
       "description": "",
-      "category": "website",
+      "category": "movie",
       "adult": false,
       "tags": [
         "custom"
@@ -642,7 +648,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -650,7 +656,7 @@
       "visible": true,
       "order": 23,
       "categories": [
-        "website"
+        "movie"
       ]
     },
     {
@@ -662,7 +668,7 @@
       "domainChanged": false,
       "icon": "https://154.203.167.113/favicon.ico",
       "description": "",
-      "category": "website",
+      "category": "movie",
       "adult": false,
       "tags": [
         "custom"
@@ -670,7 +676,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -678,7 +684,7 @@
       "visible": true,
       "order": 24,
       "categories": [
-        "website"
+        "movie"
       ]
     },
     {
@@ -699,7 +705,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -733,7 +739,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -758,7 +764,7 @@
       "domainChanged": false,
       "icon": "https://anime-indo.lol/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
-      "category": "website",
+      "category": "anime",
       "adult": false,
       "tags": [
         "custom",
@@ -767,7 +773,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -775,8 +781,8 @@
       "visible": true,
       "order": 27,
       "categories": [
-        "website",
-        "anime"
+        "anime",
+        "adult"
       ],
       "tvTypes": [
         "AnimeMovie",
@@ -793,7 +799,7 @@
       "domainChanged": false,
       "icon": "https://anisail.com/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
-      "category": "website",
+      "category": "anime",
       "adult": false,
       "tags": [
         "custom",
@@ -802,7 +808,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -810,7 +816,6 @@
       "visible": true,
       "order": 28,
       "categories": [
-        "website",
         "anime"
       ],
       "tvTypes": [
@@ -837,7 +842,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -872,7 +877,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -907,7 +912,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -915,7 +920,8 @@
       "visible": true,
       "order": 31,
       "categories": [
-        "website"
+        "website",
+        "movie"
       ]
     },
     {
@@ -936,7 +942,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -945,9 +951,10 @@
       "order": 32,
       "categories": [
         "website",
-        "drama",
+        "movie",
         "series",
-        "movie"
+        "drama",
+        "adult"
       ],
       "tvTypes": [
         "AsianDrama",
@@ -973,7 +980,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -1008,7 +1015,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -1043,7 +1050,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -1078,7 +1085,7 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
@@ -1096,39 +1103,6 @@
       ]
     },
     {
-      "id": "site-7d8d8f42616ee0ed",
-      "name": "LayarKaca",
-      "url": "https://lk21official.cc",
-      "currentUrl": "https://lk21official.cc",
-      "canonicalUrl": "",
-      "domainChanged": false,
-      "icon": "https://lk21official.cc/favicon.ico",
-      "description": "Diimpor dari metadata Cloudstream",
-      "category": "website",
-      "adult": false,
-      "tags": [
-        "custom",
-        "cloudstream"
-      ],
-      "aliases": [],
-      "autoUpdate": true,
-      "metadataFetched": false,
-      "updatedAt": 1796725611777,
-      "indexedPages": 0,
-      "indexedMedia": 0,
-      "indexStatus": "unavailable",
-      "lastIndexedAt": 0,
-      "visible": true,
-      "order": 37,
-      "categories": [
-        "website",
-        "movie"
-      ],
-      "tvTypes": [
-        "Movie"
-      ]
-    },
-    {
       "id": "site-ef2f7835266e218d",
       "name": "Minioppai",
       "url": "https://minioppai.org",
@@ -1137,7 +1111,7 @@
       "domainChanged": false,
       "icon": "https://minioppai.org/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
-      "category": "website",
+      "category": "adult",
       "adult": true,
       "tags": [
         "custom",
@@ -1146,15 +1120,14 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 38,
+      "order": 37,
       "categories": [
-        "website",
         "adult"
       ],
       "tvTypes": [
@@ -1170,7 +1143,7 @@
       "domainChanged": false,
       "icon": "https://nekopoi.care/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
-      "category": "website",
+      "category": "anime",
       "adult": true,
       "tags": [
         "custom",
@@ -1179,17 +1152,16 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 39,
+      "order": 38,
       "categories": [
-        "website",
-        "adult",
-        "anime"
+        "anime",
+        "adult"
       ],
       "tvTypes": [
         "NSFW",
@@ -1214,13 +1186,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 40,
+      "order": 39,
       "categories": [
         "website",
         "anime"
@@ -1249,13 +1221,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 41,
+      "order": 40,
       "categories": [
         "website",
         "anime"
@@ -1284,13 +1256,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 42,
+      "order": 41,
       "categories": [
         "website",
         "anime"
@@ -1319,13 +1291,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 43,
+      "order": 42,
       "categories": [
         "website",
         "anime"
@@ -1354,13 +1326,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 44,
+      "order": 43,
       "categories": [
         "website",
         "drama",
@@ -1389,13 +1361,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 45,
+      "order": 44,
       "categories": [
         "website",
         "drama",
@@ -1424,13 +1396,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 46,
+      "order": 45,
       "categories": [
         "website",
         "anime"
@@ -1459,13 +1431,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 47,
+      "order": 46,
       "categories": [
         "website",
         "movie",
@@ -1498,13 +1470,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 48,
+      "order": 47,
       "categories": [
         "website",
         "series",
@@ -1537,13 +1509,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 49,
+      "order": 48,
       "categories": [
         "website"
       ]
@@ -1566,15 +1538,16 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 50,
+      "order": 49,
       "categories": [
-        "website"
+        "website",
+        "anime"
       ]
     },
     {
@@ -1595,13 +1568,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 51,
+      "order": 50,
       "categories": [
         "anime"
       ]
@@ -1624,13 +1597,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 52,
+      "order": 51,
       "categories": [
         "anime"
       ]
@@ -1653,13 +1626,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 53,
+      "order": 52,
       "categories": [
         "website",
         "anime",
@@ -1689,13 +1662,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 54,
+      "order": 53,
       "categories": [
         "website",
         "anime"
@@ -1723,13 +1696,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 55,
+      "order": 54,
       "categories": [
         "website",
         "anime",
@@ -1759,13 +1732,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 56,
+      "order": 55,
       "categories": [
         "website",
         "anime",
@@ -1795,13 +1768,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 57,
+      "order": 56,
       "categories": [
         "website"
       ]
@@ -1824,13 +1797,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 58,
+      "order": 57,
       "categories": [
         "website",
         "anime"
@@ -1859,13 +1832,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 59,
+      "order": 58,
       "categories": [
         "website",
         "movie",
@@ -1894,13 +1867,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 60,
+      "order": 59,
       "categories": [
         "website"
       ]
@@ -1923,15 +1896,16 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 61,
+      "order": 60,
       "categories": [
-        "website"
+        "website",
+        "anime"
       ]
     },
     {
@@ -1952,13 +1926,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 62,
+      "order": 61,
       "categories": [
         "website",
         "movie",
@@ -1987,13 +1961,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 63,
+      "order": 62,
       "categories": [
         "website"
       ]
@@ -2016,13 +1990,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 64,
+      "order": 63,
       "categories": [
         "website",
         "drama",
@@ -2053,13 +2027,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 65,
+      "order": 64,
       "categories": [
         "website",
         "movie",
@@ -2088,13 +2062,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 66,
+      "order": 65,
       "categories": [
         "website",
         "anime",
@@ -2124,13 +2098,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 67,
+      "order": 66,
       "categories": [
         "website"
       ]
@@ -2153,13 +2127,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 68,
+      "order": 67,
       "categories": [
         "website"
       ]
@@ -2182,13 +2156,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 69,
+      "order": 68,
       "categories": [
         "website"
       ]
@@ -2211,13 +2185,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 70,
+      "order": 69,
       "categories": [
         "website",
         "movie",
@@ -2246,13 +2220,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 71,
+      "order": 70,
       "categories": [
         "website",
         "anime"
@@ -2281,13 +2255,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 72,
+      "order": 71,
       "categories": [
         "website",
         "anime"
@@ -2315,13 +2289,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 73,
+      "order": 72,
       "categories": [
         "website"
       ]
@@ -2344,13 +2318,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 74,
+      "order": 73,
       "categories": [
         "website"
       ]
@@ -2373,13 +2347,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 75,
+      "order": 74,
       "categories": [
         "website"
       ]
@@ -2402,13 +2376,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 76,
+      "order": 75,
       "categories": [
         "website"
       ]
@@ -2431,13 +2405,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 77,
+      "order": 76,
       "categories": [
         "website"
       ]
@@ -2460,13 +2434,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 78,
+      "order": 77,
       "categories": [
         "website",
         "movie",
@@ -2499,13 +2473,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 79,
+      "order": 78,
       "categories": [
         "website",
         "drama",
@@ -2538,13 +2512,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 80,
+      "order": 79,
       "categories": [
         "website"
       ]
@@ -2567,13 +2541,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 81,
+      "order": 80,
       "categories": [
         "website"
       ]
@@ -2596,13 +2570,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 82,
+      "order": 81,
       "categories": [
         "website",
         "movie",
@@ -2633,13 +2607,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 83,
+      "order": 82,
       "categories": [
         "website"
       ]
@@ -2662,13 +2636,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 84,
+      "order": 83,
       "categories": [
         "website",
         "drama",
@@ -2697,13 +2671,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 85,
+      "order": 84,
       "categories": [
         "website",
         "movie",
@@ -2732,13 +2706,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 86,
+      "order": 85,
       "categories": [
         "website"
       ]
@@ -2761,13 +2735,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 87,
+      "order": 86,
       "categories": [
         "website"
       ]
@@ -2790,13 +2764,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 88,
+      "order": 87,
       "categories": [
         "website"
       ]
@@ -2819,13 +2793,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 89,
+      "order": 88,
       "categories": [
         "website"
       ]
@@ -2848,13 +2822,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 90,
+      "order": 89,
       "categories": [
         "website"
       ]
@@ -2877,13 +2851,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 91,
+      "order": 90,
       "categories": [
         "website"
       ]
@@ -2906,13 +2880,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 92,
+      "order": 91,
       "categories": [
         "website"
       ]
@@ -2935,13 +2909,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 93,
+      "order": 92,
       "categories": [
         "website"
       ]
@@ -2964,13 +2938,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 94,
+      "order": 93,
       "categories": [
         "website"
       ]
@@ -2993,13 +2967,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 95,
+      "order": 94,
       "categories": [
         "website",
         "movie",
@@ -3028,13 +3002,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 96,
+      "order": 95,
       "categories": [
         "website",
         "movie",
@@ -3063,13 +3037,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 97,
+      "order": 96,
       "categories": [
         "website"
       ]
@@ -3091,13 +3065,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 98,
+      "order": 97,
       "categories": [
         "movie"
       ]
@@ -3130,13 +3104,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 99
+      "order": 98
     },
     {
       "id": "site-987be07e9d0bf135",
@@ -3168,13 +3142,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 100
+      "order": 99
     },
     {
       "id": "site-a0fc3ef8d6323a8d",
@@ -3202,13 +3176,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 101
+      "order": 100
     },
     {
       "id": "site-295e49e2cd9e3ff0",
@@ -3236,13 +3210,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 102
+      "order": 101
     },
     {
       "id": "site-c2c1175a91ae0eb9",
@@ -3271,13 +3245,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 103
+      "order": 102
     },
     {
       "id": "site-8272e644b59d542a",
@@ -3305,13 +3279,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 104
+      "order": 103
     },
     {
       "id": "site-6795b79de4aebbc9",
@@ -3337,13 +3311,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 105
+      "order": 104
     },
     {
       "id": "site-963f5ec4c0d543eb",
@@ -3378,13 +3352,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 106
+      "order": 105
     },
     {
       "id": "site-d19fbadf3f85e20d",
@@ -3414,13 +3388,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 107
+      "order": 106
     },
     {
       "id": "site-6ab07905c26ed2f1",
@@ -3455,13 +3429,13 @@
       "aliases": [],
       "autoUpdate": true,
       "metadataFetched": false,
-      "updatedAt": 1796725611777,
+      "updatedAt": 1796725942083,
       "indexedPages": 0,
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
-      "order": 108
+      "order": 107
     }
   ]
 }
