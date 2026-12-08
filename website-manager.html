@@ -202,61 +202,85 @@ function cloudstreamCategories(tvTypes){
  });
  return out;
 }
-function extractWebsiteCandidates(data){
- const plugins=Array.isArray(data)?data:(Array.isArray(data.plugins)?data.plugins:(Array.isArray(data.repositories)?data.repositories:[]));
+function extractWebsiteCandidates(data,repoName){
  const out=new Map();
- const blocked=['github.com','raw.githubusercontent.com','google.com','gstatic.com','cloudstream.ws'];
+ const blocked=['github.com','raw.githubusercontent.com','api.github.com','gitlab.com','bitbucket.org','google.com','gstatic.com','cloudstream.ws'];
+ const assetExt=/\\.(?:cs3|zip|apk|json|xml|png|jpe?g|gif|webp|svg|ico|css|js|m3u8?key|mpd|srt|vtt|ttf|woff2?)(?:$|\\?)/i;
  function blockedHost(host){return blocked.some(x=>host===x||host.endsWith('.'+x))}
- function add(raw,n,source,adultFlag,categories,tvTypes){
-  if(!raw||typeof raw!=='string')return;
+ function normalizeUrl(raw,key){
+  if(typeof raw!=='string')return null;
+  let value=raw.trim().replace(/[),.;\\]}]+$/,'');
+  if(!value)return null;
   try{
-   let candidate=raw.trim(),u=new URL(candidate);
-   // Google / gstatic favicon URLs encode the actual website in ?domain= or ?url=.
-   if(u.hostname.includes('google.')||u.hostname.includes('gstatic.')){
+   let u=new URL(value);
+   const host=u.hostname.toLowerCase();
+   // Google favicon proxy: recover the website address, not the image URL.
+   if(host.includes('google.')||host.includes('gstatic.')){
     const domain=u.searchParams.get('domain')||u.searchParams.get('host');
     const target=u.searchParams.get('url');
-    if(domain){
-     const clean=domain.replace(/^https?:\/\//i,'').split('/')[0].replace(/:\d+$/,'');
-     if(!clean||clean.includes('%'))return;
-     candidate='https://'+clean+'/';
-    }else if(target)candidate=target;
-    else return;
+    if(domain){const clean=domain.replace(/^https?:\\/\\//i,'').split('/')[0].replace(/:\\d+$/,'');if(!clean)return null;u=new URL('https://'+clean+'/');}
+    else if(target){u=new URL(target);}
+    else return null;
    }
-   const site=new URL(candidate);
-   const host=site.hostname.toLowerCase().replace(/^www\./,'');
-   if(!['http:','https:'].includes(site.protocol)||!host||blockedHost(host))return;
-   if(/\.(cs3|json|zip)$/i.test(site.pathname))return;
-   const origin=site.origin.replace('://www.', '://');
-   if(out.has(origin)){const old=out.get(origin);if(adultFlag)old.adult=true;(categories||[]).forEach(c=>{if(!old.categories.includes(c))old.categories.push(c)});(tvTypes||[]).forEach(t=>{if(!old.tvTypes.includes(t))old.tvTypes.push(t)});return}
-   out.set(origin,{name:n||host,url:origin,adult:!!adultFlag,source,categories:[...(categories||[])],tvTypes:[...(tvTypes||[])]});
-  }catch(e){}
+   if(!['http:','https:'].includes(u.protocol)||!u.hostname)return null;
+   if(blockedHost(u.hostname.toLowerCase()))return null;
+   if(assetExt.test(u.pathname))return null;
+   // Exclude obvious repository/plugin download endpoints while retaining real site paths.
+   if(/\\/(?:manifest|plugin|repository)(?:\\.json)?$/i.test(u.pathname))return null;
+   u.hash='';
+   if(u.pathname.length>1)u.pathname=u.pathname.replace(/\\/+$/,'');
+   // Preserve meaningful paths and subdomains; only remove common tracking parameters.
+   ['utm_source','utm_medium','utm_campaign','utm_term','utm_content','fbclid','gclid'].forEach(k=>u.searchParams.delete(k));
+   return u.href.replace(/\\/$/,'');
+  }catch(e){return null}
  }
- plugins.forEach(p=>{
-  if(!p||typeof p!=='object')return;
-  const n=p.name||p.internalName||p.pluginName||'Plugin Cloudstream';
-  const types=Array.isArray(p.tvTypes)?p.tvTypes.map(x=>String(x).toLowerCase()):[];
-  const categories=cloudstreamCategories(p.tvTypes);
-  const adultFlag=types.includes('nsfw')||/\b(adult|dewasa|18\+|nsfw)\b/i.test(n+' '+String(p.description||''));
-  if(adultFlag&&!categories.includes('adult'))categories.push('adult');
-  // Explicit website fields are preferred when available.
-  ['websiteUrl','webUrl','siteUrl','baseUrl','homeUrl','mainUrl','url'].forEach(k=>{
-   if(k!=='url'||!String(p[k]||'').toLowerCase().endsWith('.cs3'))add(p[k],n,k,adultFlag,categories,p.tvTypes||[]);
-  });
-  // iconUrl is often a Google favicon wrapper; reduce image paths to the site's origin.
-  [p.iconUrl,p.icon_url].forEach((value,index)=>{
-   if(!value)return;
-   try{
-    const icon=new URL(String(value));
-    if(icon.hostname.includes('google.')||icon.hostname.includes('gstatic.')){
-     add(String(value),n,index?'icon_url':'iconUrl',adultFlag,categories,p.tvTypes||[]);
-    }else{
-     add(icon.origin+'/',n,index?'icon_url':'iconUrl',adultFlag,categories,p.tvTypes||[]);
+ function merge(raw,name,adultFlag,categories,tvTypes){
+  const url=normalizeUrl(raw,'url');if(!url)return;
+  const key=url.toLowerCase();
+  const cats=Array.isArray(categories)?categories.slice():[];
+  if(out.has(key)){
+   const old=out.get(key);
+   if((!old.name||old.name===old.host)&&name)old.name=name;
+   old.adult=old.adult||!!adultFlag;
+   cats.forEach(c=>{if(c&&!old.categories.includes(c))old.categories.push(c)});
+   (Array.isArray(tvTypes)?tvTypes:[]).forEach(t=>{if(!old.tvTypes.includes(t))old.tvTypes.push(t)});
+   if(repoName&&!old.sources.includes(repoName))old.sources.push(repoName);
+   return;
+  }
+  let host='';try{host=new URL(url).hostname.replace(/^www\\./,'')}catch(e){}
+  out.set(key,{name:name||host,url,host,adult:!!adultFlag,categories:cats,tvTypes:Array.isArray(tvTypes)?tvTypes.map(String):[],source:'Cloudstream',sources:repoName?[repoName]:[]});
+ }
+ function walk(value,contextName,contextTypes,contextAdult,depth){
+  if(depth>18||value==null)return;
+  if(Array.isArray(value)){value.forEach(v=>walk(v,contextName,contextTypes,contextAdult,depth+1));return}
+  if(typeof value==='string'){
+   const matches=value.match(/https?:\\/\\/[^\\s"'<>\\]}]+/g)||[];
+   matches.forEach(v=>merge(v,contextName,contextAdult,cloudstreamCategories(contextTypes),contextTypes));
+   return;
+  }
+  if(typeof value!=='object')return;
+  const name=value.name||value.internalName||value.pluginName||value.title||value.siteName||contextName||'';
+  const types=Array.isArray(value.tvTypes)?value.tvTypes:(Array.isArray(value.types)?value.types:contextTypes);
+  const typeNames=Array.isArray(types)?types.map(x=>String(x)):[];
+  const adult=!!contextAdult||typeNames.some(x=>x.toLowerCase()==='nsfw')||/\\b(adult|dewasa|18\\+|nsfw)\\b/i.test(name+' '+String(value.description||''));
+  const categories=cloudstreamCategories(typeNames);
+  if(adult&&!categories.includes('adult'))categories.push('adult');
+  // Read all URL-bearing properties, including nested and less-common metadata keys.
+  Object.keys(value).forEach(k=>{
+   const v=value[k];
+   if(typeof v==='string'){
+    const key=k.toLowerCase();
+    if(/^https?:\\/\\//i.test(v)){
+     if(key==='iconurl'||key==='icon_url'||key==='favicon'||key==='logo'||key==='poster')merge(v,name,adult,categories,typeNames);
+     else merge(v,name,adult,categories,typeNames);
+    }else if(/description|about|url|link|website|home|source/i.test(key)){
+     const matches=v.match(/https?:\\/\\/[^\\s"'<>\\]}]+/g)||[];
+     matches.forEach(x=>merge(x,name,adult,categories,typeNames));
     }
-   }catch(e){}
+   }else if(v&&typeof v==='object')walk(v,name,typeNames,adult,depth+1);
   });
-  const matches=String(p.description||'').match(/https?:\/\/[^\s"'<>]+/g)||[];
-  matches.forEach(v=>add(v.replace(/[),.;]+$/,''),n,'description',adultFlag,categories,p.tvTypes||[]));
- });
+ }
+ walk(data,repoName||'Plugin Cloudstream',[],false,0);
  return Array.from(out.values()).sort((a,b)=>a.url.localeCompare(b.url));
 }
 async function parseRepo(repo){
@@ -265,8 +289,23 @@ async function parseRepo(repo){
   if(!validUrl(repo.url))throw new Error('URL manifest tidak valid.');
   const r=await fetch(repo.url,{headers:{'Accept':'application/json'}});
   if(!r.ok)throw new Error('HTTP '+r.status+'. Pastikan manifest publik dan mendukung CORS.');
-  parsedCandidates=extractWebsiteCandidates(await r.json());renderParsed();
-  $('parseStatus').textContent='Selesai. Ditemukan '+parsedCandidates.length+' alamat website. Jika 0, format metadata repo mungkin berbeda.';
+  const data=await r.json();
+  const found=extractWebsiteCandidates(data,repo.name||safeName(repo.url));
+  const combined=new Map(parsedCandidates.map(x=>[x.url.toLowerCase(),x]));
+  found.forEach(x=>{
+   const key=x.url.toLowerCase();
+   if(combined.has(key)){
+    const old=combined.get(key);
+    if((!old.name||old.name===old.host)&&x.name)old.name=x.name;
+    old.adult=old.adult||x.adult;
+    x.categories.forEach(c=>{if(!old.categories.includes(c))old.categories.push(c)});
+    x.tvTypes.forEach(t=>{if(!old.tvTypes.includes(t))old.tvTypes.push(t)});
+    (x.sources||[]).forEach(src=>{if(!old.sources.includes(src))old.sources.push(src)});
+   }else combined.set(key,x);
+  });
+  parsedCandidates=Array.from(combined.values()).sort((a,b)=>a.url.localeCompare(b.url));
+  renderParsed();
+  $('parseStatus').textContent='Repo '+(repo.name||safeName(repo.url))+': '+found.length+' alamat ditemukan · total gabungan '+parsedCandidates.length+' alamat dari repo yang sudah diparse.';
  }catch(e){$('parseStatus').textContent='Gagal parse: '+e.message}
 }
 function renderParsed(){
