@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 1796723705790,
+  "updatedAt": 1796723729999,
   "app": "StreamHub",
   "repos": [
     {
@@ -9,6 +9,13 @@
       "url": "https://raw.githubusercontent.com/TeKuma25/IndoStream/builds/plugins.json",
       "enabled": true,
       "addedAt": 1796722787348
+    },
+    {
+      "id": "repo-mxeiwzx3",
+      "name": "phisher98",
+      "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/refs/heads/builds/plugins.json",
+      "enabled": true,
+      "addedAt": 1796723726295
     }
   ]
 }
