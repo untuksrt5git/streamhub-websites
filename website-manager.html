@@ -59,12 +59,13 @@ button:disabled{opacity:.5;cursor:wait}.hint,.status{color:var(--muted);font-siz
 </section>
 <section class="panel">
 <h3 style="margin:0 0 4px">4. Kelola CloudstreamRepo</h3>
-<p class="hint">Daftar repository disimpan terpisah di cloudstream-repos.json. Aktif/nonaktif disiapkan untuk sinkronisasi StreamHub.</p>
+<p class="hint">Tambahkan URL manifest Cloudstream. Tekan Parse untuk membaca metadata plugin dan mengambil alamat website-nya. Yang ditampilkan hanya domain website, bukan file plugin .cs3.</p>
 <div class="row" style="margin-top:10px"><div><label>Nama repository</label><input id="repoName" placeholder="Contoh: Cloudstream Extensions"></div><div><label>URL manifest / plugins.json</label><input id="repoUrl" type="url" placeholder="https://.../plugins.json"></div></div>
 <div class="actions"><button id="repoAdd">Tambah repository</button><button id="repoLoad" class="secondary">Muat daftar repo</button><button id="repoSave" class="secondary">Simpan repo ke GitHub</button></div>
 <div id="repoCount" class="count" style="margin-top:10px">Daftar CloudstreamRepo belum dimuat.</div>
-<div class="tablewrap" style="margin-top:8px"><table style="min-width:520px"><thead><tr><th>Nama</th><th>URL manifest</th><th>Aktif</th><th>Aksi</th></tr></thead><tbody id="repos"><tr><td colspan="4" class="hint">Muat daftar repo terlebih dahulu.</td></tr></tbody></table></div>
+<div class="tablewrap" style="margin-top:8px"><table style="min-width:520px"><thead><tr><th>Nama</th><th>URL manifest</th><th>Aktif</th><th>Parse</th><th>Aksi</th></tr></thead><tbody id="repos"><tr><td colspan="5" class="hint">Muat daftar repo terlebih dahulu.</td></tr></tbody></table></div>
 </section>
+<section class="panel"><h3 style="margin:0 0 4px">5. Hasil parse Cloudstream</h3><p class="hint">Centang alamat website yang ingin dimasukkan. URL manifest/plugin tidak akan dimasukkan sebagai website.</p><div id="parseStatus" class="status">Belum ada repo yang diparse.</div><div class="tablewrap" style="margin-top:8px"><table style="min-width:620px"><thead><tr><th>Pilih</th><th>Nama plugin</th><th>URL website</th><th>Adult</th></tr></thead><tbody id="parsedSites"><tr><td colspan="4" class="hint">Tekan Parse pada salah satu repository.</td></tr></tbody></table></div><div class="actions"><button id="addParsed">Tambahkan pilihan ke daftar website</button></div></section>
 <p class="hint">Tips urutan: seret tombol ☰ pada kolom Urutan ke baris lain, atau gunakan tombol ↑ dan ↓. Urutan baru tersimpan setelah menekan “Simpan perubahan ke GitHub”. Catatan: Menambah, mengganti alamat/nama/kategori, atau menghapus website di sini baru berlaku di GitHub setelah menekan “Simpan perubahan ke GitHub”. Setelah itu, di HP StreamHub pilih Backup website ke GitHub → Pulihkan GitHub → HP. Indeks halaman tetap dibuat lokal oleh masing-masing perangkat.</p>
 </main>
 <script>
@@ -72,7 +73,7 @@ button:disabled{opacity:.5;cursor:wait}.hint,.status{color:var(--muted);font-siz
 'use strict';
 const OWNER='untuksrt5git', REPO='streamhub-websites', PATH='websites.json', REPO_PATH='cloudstream-repos.json';
 const $=id=>document.getElementById(id);
-let sites=[], fileSha='', loaded=false, repos=[], repoSha='', reposLoaded=false, reposDirty=false;
+let sites=[], fileSha='', loaded=false, repos=[], repoSha='', reposLoaded=false, reposDirty=false, parsedCandidates=[];
 function status(msg){$('status').textContent=msg}
 function token(){return $('token').value.trim()}
 function apiHeaders(){return {'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','Authorization':'Bearer '+token(),'Content-Type':'application/json'}}
@@ -167,13 +168,14 @@ async function loadRepos(force){
 }
 function renderRepos(){
  const body=$('repos');body.innerHTML='';$('repoCount').textContent=repos.length+' CloudstreamRepo dalam daftar';
- if(!repos.length){body.innerHTML='<tr><td colspan="4" class="hint">Belum ada repository. Tambahkan di atas.</td></tr>';return}
+ if(!repos.length){body.innerHTML='<tr><td colspan="5" class="hint">Belum ada repository. Tambahkan di atas.</td></tr>';return}
  repos.forEach((repo,i)=>{
   const tr=document.createElement('tr'),name=document.createElement('td'),ni=document.createElement('input');ni.value=repo.name||'';ni.addEventListener('change',()=>{repo.name=ni.value.trim();reposDirty=true;});name.append(ni);
   const url=document.createElement('td'),ui=document.createElement('input');ui.value=repo.url||'';ui.addEventListener('change',()=>{if(!validUrl(ui.value.trim())){alert('URL manifest tidak valid');ui.value=repo.url||'';return}repo.url=ui.value.trim();reposDirty=true;});url.append(ui);
   const active=document.createElement('td'),ck=document.createElement('input');ck.type='checkbox';ck.checked=repo.enabled!==false;ck.style.width='18px';ck.addEventListener('change',()=>repo.enabled=ck.checked);active.append(ck);
+  const parseCell=document.createElement('td'),parseBtn=document.createElement('button');parseBtn.className='secondary';parseBtn.textContent='Parse';parseBtn.addEventListener('click',()=>parseRepo(repo));parseCell.append(parseBtn);
   const action=document.createElement('td'),del=document.createElement('button');del.className='danger';del.textContent='Hapus';del.addEventListener('click',()=>{if(confirm('Hapus repository ini?')){repos.splice(i,1);reposDirty=true;renderRepos()}});action.append(del);
-  tr.append(name,url,active,action);body.append(tr);
+  tr.append(name,url,active,parseCell,action);body.append(tr);
  });
 }
 function addRepo(){
@@ -183,6 +185,64 @@ function addRepo(){
  if(repos.some(x=>(x.url||'').replace(/\/$/,'')===url.replace(/\/$/,''))){alert('URL repository sudah ada.');return}
  repos.push({id:'repo-'+Date.now().toString(36),name:name||safeName(url),url,enabled:true,addedAt:Date.now()});reposDirty=true;$('repoName').value='';$('repoUrl').value='';renderRepos();
 }
+function extractWebsiteCandidates(data){
+ const plugins=Array.isArray(data)?data:(Array.isArray(data.plugins)?data.plugins:(Array.isArray(data.repositories)?data.repositories:[]));
+ const out=new Map();
+ const blocked=['github.com','raw.githubusercontent.com','google.com','gstatic.com','cloudstream.ws'];
+ function add(raw,n,source){
+  if(!raw||typeof raw!=='string')return;
+  try{
+   let u=new URL(raw.trim()), candidate=raw.trim();
+   if((u.hostname.includes('gstatic.com')||u.hostname.includes('google.'))&&u.searchParams.get('url'))candidate=u.searchParams.get('url');
+   else if(u.searchParams.get('url')&&u.pathname.toLowerCase().includes('favicon'))candidate=u.searchParams.get('url');
+   const site=new URL(candidate),host=site.hostname.toLowerCase();
+   if(!['http:','https:'].includes(site.protocol)||blocked.some(x=>host===x||host.endsWith('.'+x)))return;
+   if(/\.(cs3|json|zip)$/i.test(site.pathname))return;
+   if(!out.has(site.origin))out.set(site.origin,{name:n||host,url:site.origin,adult:false,source});
+  }catch(e){}
+ }
+ plugins.forEach(p=>{
+  if(!p||typeof p!=='object')return;
+  const n=p.name||p.internalName||p.pluginName||'Plugin Cloudstream';
+  ['websiteUrl','webUrl','siteUrl','baseUrl','homeUrl','mainUrl'].forEach(k=>add(p[k],n,k));
+  add(p.iconUrl,n,'iconUrl');add(p.icon_url,n,'icon_url');
+  const matches=String(p.description||'').match(/https?:\/\/[^\s"'<>]+/g)||[];
+  matches.forEach(v=>add(v.replace(/[),.;]+$/,''),n,'description'));
+ });
+ return Array.from(out.values()).sort((a,b)=>a.url.localeCompare(b.url));
+}
+async function parseRepo(repo){
+ $('parseStatus').textContent='Membaca manifest '+(repo.name||repo.url)+'…';
+ try{
+  if(!validUrl(repo.url))throw new Error('URL manifest tidak valid.');
+  const r=await fetch(repo.url,{headers:{'Accept':'application/json'}});
+  if(!r.ok)throw new Error('HTTP '+r.status+'. Pastikan manifest publik dan mendukung CORS.');
+  parsedCandidates=extractWebsiteCandidates(await r.json());renderParsed();
+  $('parseStatus').textContent='Selesai. Ditemukan '+parsedCandidates.length+' alamat website. Jika 0, format metadata repo mungkin berbeda.';
+ }catch(e){$('parseStatus').textContent='Gagal parse: '+e.message}
+}
+function renderParsed(){
+ const body=$('parsedSites');body.innerHTML='';
+ if(!parsedCandidates.length){body.innerHTML='<tr><td colspan="4" class="hint">Belum ada URL website yang ditemukan.</td></tr>';return}
+ parsedCandidates.forEach((x,i)=>{
+  const tr=document.createElement('tr'),p=document.createElement('td'),ck=document.createElement('input');ck.type='checkbox';ck.checked=true;ck.dataset.index=String(i);ck.style.width='18px';p.append(ck);
+  const n=document.createElement('td');n.textContent=x.name;
+  const u=document.createElement('td');u.className='url';u.textContent=x.url;
+  const a=document.createElement('td'),lab=document.createElement('label'),adult=document.createElement('input');lab.style.cssText='display:flex;align-items:center;gap:6px;margin:0;color:var(--text)';adult.type='checkbox';adult.checked=!!x.adult;adult.style.width='18px';adult.addEventListener('change',()=>x.adult=adult.checked);lab.append(adult,document.createTextNode('Adult'));a.append(lab);
+  tr.append(p,n,u,a);body.append(tr);
+ });
+}
+function addParsed(){
+ if(!loaded){alert('Muat websites.json terlebih dahulu pada bagian 1.');return}
+ const selected=Array.from($('parsedSites').querySelectorAll('input[data-index]')).filter(x=>x.checked).map(x=>parsedCandidates[Number(x.dataset.index)]).filter(Boolean);
+ let added=0,dupes=0;
+ selected.forEach(x=>{
+  if(sites.some(s=>(s.url||'').replace(/\/$/,'')===x.url.replace(/\/$/,''))){dupes++;return}
+  sites.push({id:makeId(),name:x.name||safeName(x.url),url:x.url,currentUrl:x.url,canonicalUrl:'',domainChanged:false,icon:new URL('/favicon.ico',x.url).href,description:'Diimpor dari metadata Cloudstream',category:'website',adult:!!x.adult,tags:['custom','cloudstream'],aliases:[],autoUpdate:true,metadataFetched:false,updatedAt:Date.now(),indexedPages:0,indexedMedia:0,indexStatus:'unavailable',lastIndexedAt:0,visible:true,order:sites.length});added++;
+ });
+ render();$('parseStatus').textContent=added+' website ditambahkan'+(dupes?' · '+dupes+' duplikat dilewati':'')+'. Tekan Simpan perubahan ke GitHub pada bagian 3.';
+}
+
 async function saveRepos(){
  if(!token()){alert('Masukkan token GitHub untuk menyimpan.');return}
  if(!reposLoaded){alert('Muat daftar repo terlebih dahulu.');return}
@@ -219,7 +279,7 @@ async function save(){
 }
 $('load').addEventListener('click',load);$('add').addEventListener('click',add);$('save').addEventListener('click',save);
 $('adultFilter').addEventListener('change',render);$('siteSort').addEventListener('change',render);
-$('repoLoad').addEventListener('click',loadRepos);$('repoAdd').addEventListener('click',addRepo);$('repoSave').addEventListener('click',saveRepos);
+$('repoLoad').addEventListener('click',loadRepos);$('repoAdd').addEventListener('click',addRepo);$('repoSave').addEventListener('click',saveRepos);$('addParsed').addEventListener('click',addParsed);
 loadRepos();
 $('url').addEventListener('keydown',e=>{if(e.key==='Enter')add()});
 })();
