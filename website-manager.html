@@ -194,7 +194,6 @@ function cloudstreamCategories(tvTypes){
   else if(['tvseries','series'].includes(t))c='series';
   else if(['asiandrama','drama','shortdrama','dramashort','short-drama','drama-short'].includes(t))c='drama';
   else if(t==='nsfw')c='adult';
-  else c='website';
   if(c&&!out.includes(c))out.push(c);
  });
  return out.length?out:['website'];
