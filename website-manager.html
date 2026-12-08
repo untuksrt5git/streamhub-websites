@@ -53,7 +53,7 @@ button:disabled{opacity:.5;cursor:wait}.hint,.status{color:var(--muted);font-siz
 <div class="actions" style="margin:0"><button id="save">Simpan perubahan ke GitHub</button></div>
 </div>
 <div class="tablewrap" style="margin-top:12px">
-<table><thead><tr><th>Urutan</th><th>Nama</th><th>Alamat website</th><th>Kategori</th><th>Adult</th><th>Aksi</th></tr></thead><tbody id="sites"><tr><td colspan="5" class="hint">Muat daftar dari GitHub terlebih dahulu.</td></tr></tbody></table>
+<table><thead><tr><th>Urutan</th><th>Nama</th><th>Alamat website</th><th>Kategori</th><th>Adult</th><th>Aksi</th></tr></thead><tbody id="sites"><tr><td colspan="6" class="hint">Muat daftar dari GitHub terlebih dahulu.</td></tr></tbody></table>
 </div>
 </section>
 <p class="hint">Tips urutan: seret tombol ☰ pada kolom Urutan ke baris lain, atau gunakan tombol ↑ dan ↓. Urutan baru tersimpan setelah menekan “Simpan perubahan ke GitHub”. Catatan: Menambah, mengganti alamat/nama/kategori, atau menghapus website di sini baru berlaku di GitHub setelah menekan “Simpan perubahan ke GitHub”. Setelah itu, di HP StreamHub pilih Backup website ke GitHub → Pulihkan GitHub → HP. Indeks halaman tetap dibuat lokal oleh masing-masing perangkat.</p>
@@ -80,7 +80,7 @@ function moveSite(from,to){
 function render(){
  const body=$('sites');body.innerHTML='';
  $('count').textContent=sites.length+' website dalam daftar'+(loaded?' · siap diedit':'');
- if(!sites.length){body.innerHTML='<tr><td colspan="5" class="hint">Daftar kosong. Tambahkan alamat website di atas.</td></tr>';return}
+ if(!sites.length){body.innerHTML='<tr><td colspan="6" class="hint">Daftar kosong. Tambahkan alamat website di atas.</td></tr>';return}
  sites.forEach((s,i)=>{
   const tr=document.createElement('tr');
   tr.addEventListener('dragover',e=>{e.preventDefault();tr.style.background='#26364d'});
