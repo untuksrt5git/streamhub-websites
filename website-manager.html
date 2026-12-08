@@ -18,7 +18,7 @@ button:disabled{opacity:.5;cursor:wait}.hint,.status{color:var(--muted);font-siz
 .tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:580px}th,td{text-align:left;padding:11px 8px;border-bottom:1px solid var(--line);vertical-align:middle}th{font-size:12px;color:var(--muted)}td.url{max-width:360px;overflow-wrap:anywhere;font-size:13px;color:#c8d8ed}.count{color:var(--muted);font-size:13px}
 .tokenrow{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:end}
 @media(max-width:600px){main{margin:18px auto}.row{grid-template-columns:1fr}.panel{padding:14px}.tokenrow{grid-template-columns:1fr}}
-</style>
+.category-choices{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}.category-check{display:inline-flex;align-items:center;gap:6px;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:#0f1520;color:var(--text);font-size:13px;white-space:nowrap}.category-check input{width:16px;height:16px;margin:0;accent-color:#7c9cff}.category-choices.compact{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:145px;gap:4px}.category-choices.compact .category-check{padding:5px 6px;font-size:11px}</style>
 </head>
 <body>
 <main>
@@ -41,8 +41,8 @@ button:disabled{opacity:.5;cursor:wait}.hint,.status{color:var(--muted);font-siz
 <div class="row">
 <div style="grid-column:1/-1"><label>Alamat website (wajib)</label><input id="url" type="url" placeholder="https://contoh.com"></div>
 <div><label>Nama tampilan (boleh kosong, otomatis dari domain)</label><input id="name" placeholder="Contoh Website"></div>
-<div><label>Kategori</label><select id="category"><option value="website">Website</option><option value="movie">Movie</option><option value="anime">Anime</option><option value="drama">Drama</option><option value="live">Live TV</option><option value="other">Lainnya</option></select></div>
-<div style="grid-column:1/-1;display:flex;align-items:center;gap:10px;background:#0f1520;border:1px solid var(--line);border-radius:9px;padding:10px 12px"><input id="adult" type="checkbox" style="width:18px;height:18px;margin:0;accent-color:#ff9b70"><label for="adult" style="margin:0;color:var(--text);font-size:14px">Tandai sebagai kategori Adult (konten dewasa)</label></div>
+<div style="grid-column:1/-1"><label>Kategori (pilih satu atau beberapa)</label><div id="categoryChoices" class="category-choices"></div></div>
+
 </div>
 <div class="actions"><button id="add">Tambah ke daftar</button></div>
 </section>
@@ -72,6 +72,9 @@ button:disabled{opacity:.5;cursor:wait}.hint,.status{color:var(--muted);font-siz
 (function(){
 'use strict';
 const OWNER='untuksrt5git', REPO='streamhub-websites', PATH='websites.json', REPO_PATH='cloudstream-repos.json';
+const CATEGORY_OPTIONS=[['website','Website'],['movie','Film'],['series','Serial TV'],['drama','Drama'],['anime','Anime'],['adult','Adult']];
+function normalizeCategories(values,fallback){const map={movie:'movie',film:'movie',series:'series',tvseries:'series',anime:'anime',drama:'drama',asiandrama:'drama',shortdrama:'drama',dramashort:'drama','short-drama':'drama','drama-short':'drama',website:'website',live:'website',cartoon:'website',other:'website',adult:'adult',nsfw:'adult'};const out=[];(Array.isArray(values)?values:[]).forEach(v=>{const c=map[String(v||'').toLowerCase()]||'website';if(!out.includes(c))out.push(c)});if(!out.length&&fallback){const c=map[String(fallback).toLowerCase()]||'website';out.push(c)}return out.length?out:['website'];}
+function renderCategoryChecks(container,selected,onChange){container.innerHTML='';const chosen=normalizeCategories(selected);CATEGORY_OPTIONS.forEach(([value,label])=>{const lab=document.createElement('label');lab.className='category-check';const cb=document.createElement('input');cb.type='checkbox';cb.value=value;cb.checked=chosen.includes(value);cb.addEventListener('change',()=>{const values=Array.from(container.querySelectorAll('input:checked')).map(x=>x.value);if(!values.length){cb.checked=true;return}onChange(values)});lab.append(cb,document.createTextNode(label));container.append(lab)});}
 const $=id=>document.getElementById(id);
 let sites=[], fileSha='', loaded=false, repos=[], repoSha='', reposLoaded=false, reposDirty=false, parsedCandidates=[];
 function status(msg){$('status').textContent=msg}
@@ -117,13 +120,8 @@ function render(){
   const urlInput=document.createElement('input');urlInput.type='text';urlInput.value=s.url||'';urlInput.setAttribute('aria-label','Alamat website');
   urlInput.addEventListener('change',()=>{const value=urlInput.value.trim();if(!validUrl(value)){alert('Alamat tidak valid. Gunakan http:// atau https://');urlInput.value=s.url||'';return}const normalized=new URL(value).href;if(sites.some((other,j)=>j!==i&&(other.url||'').replace(/\/$/,'')===normalized.replace(/\/$/,''))){alert('Alamat tersebut sudah ada di daftar.');urlInput.value=s.url||'';return}s.url=normalized;s.currentUrl=normalized;s.icon=new URL('/favicon.ico',normalized).href;status('Alamat website diubah. Tekan Simpan perubahan ke GitHub.');});
   url.append(urlInput);
-  const cat=document.createElement('td');const select=document.createElement('select');select.multiple=true;select.size=3;select.style.cssText='min-width:135px;max-width:170px';
-  const categoryOptions=[['website','Website'],['movie','Film'],['series','Serial TV'],['anime','Anime'],['drama','Drama Asia'],['live','Live TV'],['cartoon','Kartun'],['adult','Adult'],['other','Lainnya']];
-  categoryOptions.forEach(([v,t])=>{const o=document.createElement('option');o.value=v;o.textContent=t;o.selected=(Array.isArray(s.categories)&&s.categories.includes(v))||(!Array.isArray(s.categories)&&s.category===v);select.append(o)});
-  if(!Array.isArray(s.categories)||!s.categories.length){s.categories=s.category?[s.category]:['website'];}
-  select.addEventListener('change',()=>{s.categories=Array.from(select.selectedOptions).map(o=>o.value);s.category=s.categories[0]||'website';status('Kategori '+(s.name||s.url)+' diperbarui. Tekan Simpan perubahan ke GitHub.')});cat.append(select);
-  const catHint=document.createElement('div');catHint.textContent='Pilih beberapa dengan Ctrl (PC)';catHint.style.cssText='font-size:11px;color:var(--muted);margin-top:4px';cat.append(catHint);
-  const adultCell=document.createElement('td');const adultLabel=document.createElement('label');adultLabel.style.cssText='display:flex;align-items:center;gap:7px;margin:0;color:var(--text);white-space:nowrap';const adultCheck=document.createElement('input');adultCheck.type='checkbox';adultCheck.checked=!!s.adult;adultCheck.style.cssText='width:18px;height:18px;margin:0;accent-color:#ff9b70';adultCheck.setAttribute('aria-label','Tandai '+(s.name||s.url)+' sebagai Adult');adultCheck.addEventListener('change',()=>{s.adult=adultCheck.checked;status((s.name||s.url)+' '+(s.adult?'ditandai sebagai Adult':'tidak lagi ditandai sebagai Adult')+'. Tekan Simpan perubahan ke GitHub.');});adultLabel.append(adultCheck,document.createTextNode('Adult'));adultCell.append(adultLabel);
+  const cat=document.createElement('td');s.categories=normalizeCategories(s.categories,s.category);const checks=document.createElement('div');checks.className='category-choices compact';renderCategoryChecks(checks,s.categories,values=>{s.categories=values;s.category=values[0];s.adult=values.includes('adult');status('Kategori '+(s.name||s.url)+' diperbarui. Tekan Simpan perubahan ke GitHub.');render()});cat.append(checks);
+  const adultCell=document.createElement('td');const adultLabel=document.createElement('label');adultLabel.style.cssText='display:flex;align-items:center;gap:7px;margin:0;color:var(--text);white-space:nowrap';const adultCheck=document.createElement('input');adultCheck.type='checkbox';adultCheck.checked=!!s.adult||s.categories.includes('adult');adultCheck.style.cssText='width:18px;height:18px;margin:0;accent-color:#ff9b70';adultCheck.setAttribute('aria-label','Tandai '+(s.name||s.url)+' sebagai Adult');adultCheck.addEventListener('change',()=>{s.adult=adultCheck.checked;s.categories=normalizeCategories(s.categories,s.category).filter(c=>c!=='adult');if(s.adult)s.categories.push('adult');s.category=s.categories[0]||'website';status((s.name||s.url)+' kategori Adult diperbarui. Tekan Simpan perubahan ke GitHub.');render()});adultLabel.append(adultCheck,document.createTextNode('Adult'));adultCell.append(adultLabel);
   const action=document.createElement('td');const del=document.createElement('button');del.className='danger';del.textContent='Hapus';del.addEventListener('click',()=>{if(confirm('Hapus '+(s.name||s.url)+' dari daftar?')){sites.splice(i,1);render()}});action.append(del);
   tr.append(orderCell,name,url,cat,adultCell,action);body.append(tr);
  });
@@ -135,7 +133,7 @@ async function load(){
   if(!r.ok)throw new Error('HTTP '+r.status+' saat membaca daftar publik');
   const parsed=await r.json();
   if(!Array.isArray(parsed.sites))throw new Error('Format file tidak memiliki daftar sites.');
-  fileSha='';sites=parsed.sites.map(x=>{const site={...x};if(!Array.isArray(site.categories)||!site.categories.length){site.categories=cloudstreamCategories(site.tvTypes);if(!site.categories.length&&site.category)site.categories=[site.category];}if(!site.category&&site.categories.length)site.category=site.categories[0];if(site.categories.includes('adult'))site.adult=true;return site});loaded=true;render();
+  fileSha='';sites=parsed.sites.map(x=>{const site={...x};site.categories=normalizeCategories(site.categories&&site.categories.length?site.categories:cloudstreamCategories(site.tvTypes),site.category);site.category=site.categories[0];if(site.categories.includes('adult'))site.adult=true;return site});loaded=true;render();
   status('Berhasil memuat '+sites.length+' website dari GitHub tanpa token. Token hanya dibutuhkan saat menyimpan perubahan.');
  }catch(e){status('Gagal memuat: '+e.message+'\nPastikan repository public dan websites.json tersedia.')}
  finally{$('load').disabled=false}
@@ -149,8 +147,8 @@ function add(){
  const normalized=new URL(value).href;
  if(sites.some(s=>(s.url||'').replace(/\/$/,'')===normalized.replace(/\/$/,''))){status('Website tersebut sudah ada dalam daftar.');return}
  const name=$('name').value.trim()||safeName(normalized);
- sites.push({id:makeId(),name,url:normalized,currentUrl:normalized,canonicalUrl:'',domainChanged:false,icon:new URL('/favicon.ico',normalized).href,description:'',category:$('category').value,categories:[$('category').value],adult:$('adult').checked,tags:['custom'],aliases:[],autoUpdate:true,metadataFetched:false,updatedAt:Date.now(),indexedPages:0,indexedMedia:0,indexStatus:'unavailable',lastIndexedAt:0,visible:true,order:sites.length});
- $('url').value='';$('name').value='';$('adult').checked=false;render();status('Website ditambahkan ke daftar lokal halaman ini. Tekan Simpan perubahan ke GitHub untuk menyimpannya.');
+ sites.push({id:makeId(),name,url:normalized,currentUrl:normalized,canonicalUrl:'',domainChanged:false,icon:new URL('/favicon.ico',normalized).href,description:'',category:(Array.from($('categoryChoices').querySelectorAll('input:checked')).map(x=>x.value)[0]||'website'),categories:Array.from($('categoryChoices').querySelectorAll('input:checked')).map(x=>x.value),adult:Array.from($('categoryChoices').querySelectorAll('input:checked')).includes('adult'),tags:['custom'],aliases:[],autoUpdate:true,metadataFetched:false,updatedAt:Date.now(),indexedPages:0,indexedMedia:0,indexStatus:'unavailable',lastIndexedAt:0,visible:true,order:sites.length});
+ $('url').value='';$('name').value='';renderCategoryChecks($('categoryChoices'),['website'],()=>{});render();status('Website ditambahkan ke daftar lokal halaman ini. Tekan Simpan perubahan ke GitHub untuk menyimpannya.');
 }
 
 async function loadRepos(force){
@@ -195,12 +193,11 @@ function cloudstreamCategories(tvTypes){
   else if(t==='movie')c='movie';
   else if(['tvseries','series'].includes(t))c='series';
   else if(['asiandrama','drama','shortdrama','dramashort','short-drama','drama-short'].includes(t))c='drama';
-  else if(t==='live')c='live';
-  else if(t==='cartoon')c='cartoon';
   else if(t==='nsfw')c='adult';
+  else c='website';
   if(c&&!out.includes(c))out.push(c);
  });
- return out;
+ return out.length?out:['website'];
 }
 function extractWebsiteCandidates(data,repoName){
  const out=new Map();
@@ -315,7 +312,7 @@ function renderParsed(){
   const tr=document.createElement('tr'),p=document.createElement('td'),ck=document.createElement('input');ck.type='checkbox';ck.checked=true;ck.dataset.index=String(i);ck.style.width='18px';p.append(ck);
   const n=document.createElement('td');n.textContent=x.name;
   const u=document.createElement('td');u.className='url';u.textContent=x.url;
-  const cats=document.createElement('td');cats.textContent=(x.categories||[]).map(c=>({movie:'Film',series:'Serial TV',anime:'Anime',drama:'Drama Asia',live:'Live TV',cartoon:'Kartun',adult:'Adult'}[c]||c)).join(', ')||'Website';
+  const cats=document.createElement('td');cats.textContent=(x.categories||[]).map(c=>({website:'Website',movie:'Film',series:'Serial TV',anime:'Anime',drama:'Drama',adult:'Adult'}[c]||'Website')).join(', ')||'Website';
   const a=document.createElement('td'),lab=document.createElement('label'),adult=document.createElement('input');lab.style.cssText='display:flex;align-items:center;gap:6px;margin:0;color:var(--text)';adult.type='checkbox';adult.checked=!!x.adult;adult.style.width='18px';adult.addEventListener('change',()=>{x.adult=adult.checked;if(adult.checked&&!x.categories.includes('adult'))x.categories.push('adult');if(!adult.checked)x.categories=x.categories.filter(c=>c!=='adult')});lab.append(adult,document.createTextNode('Adult'));a.append(lab);
   tr.append(p,n,u,cats,a);body.append(tr);
  });
@@ -358,7 +355,7 @@ async function save(){
    if(!check.ok)throw new Error(meta.message||('GitHub HTTP '+check.status));
    fileSha=meta.sha;
   }
-  sites.forEach((s,i)=>{s.order=i;s.updatedAt=Date.now();if(!s.currentUrl)s.currentUrl=s.url;if(!s.tags)s.tags=['custom'];if(typeof s.visible!=='boolean')s.visible=true;if(typeof s.adult!=='boolean')s.adult=false;if(!Array.isArray(s.categories)||!s.categories.length){s.categories=cloudstreamCategories(s.tvTypes);if(!s.categories.length&&s.category)s.categories=[s.category];}if(!s.category&&s.categories.length)s.category=s.categories[0]});
+  sites.forEach((s,i)=>{s.order=i;s.updatedAt=Date.now();if(!s.currentUrl)s.currentUrl=s.url;if(!s.tags)s.tags=['custom'];if(typeof s.visible!=='boolean')s.visible=true;if(typeof s.adult!=='boolean')s.adult=false;s.categories=normalizeCategories(s.categories&&s.categories.length?s.categories:cloudstreamCategories(s.tvTypes),s.category);if(!s.category&&s.categories.length)s.category=s.categories[0]});
   const content={version:1,updatedAt:Date.now(),app:'StreamHub',sites};
   const bytes=new TextEncoder().encode(JSON.stringify(content,null,2));let binary='';bytes.forEach(b=>binary+=String.fromCharCode(b));
   const r=await fetch(endpoint(),{method:'PUT',headers:apiHeaders(),body:JSON.stringify({message:'Update website list via StreamHub Website Manager',content:btoa(binary),sha:fileSha})});
@@ -368,7 +365,7 @@ async function save(){
  finally{$('save').disabled=false}
 }
 $('load').addEventListener('click',load);$('add').addEventListener('click',add);$('save').addEventListener('click',save);
-$('adultFilter').addEventListener('change',render);$('siteSort').addEventListener('change',render);
+renderCategoryChecks($('categoryChoices'),['website'],()=>{});$('adultFilter').addEventListener('change',render);$('siteSort').addEventListener('change',render);
 $('repoLoad').addEventListener('click',loadRepos);$('repoAdd').addEventListener('click',addRepo);$('repoSave').addEventListener('click',saveRepos);$('addParsed').addEventListener('click',addParsed);
 loadRepos();
 $('url').addEventListener('keydown',e=>{if(e.key==='Enter')add()});
