@@ -31,9 +31,9 @@ button:disabled{opacity:.5;cursor:wait}.hint,.status{color:var(--muted);font-siz
 <div><label>GitHub Personal Access Token</label><input id="token" type="password" autocomplete="off" placeholder="Tempel token GitHub di sini"></div>
 <div><label>Repository tujuan</label><input value="untuksrt5git/streamhub-websites" disabled></div>
 </div>
-<p class="hint">Token hanya dipakai selama tab ini terbuka dan tidak disimpan ke file. Gunakan Fine-grained token dengan akses repo ini saja dan izin Contents: Read and write. Jangan bagikan token.</p>
-<div class="actions"><button id="load">Muat daftar dari GitHub</button></div>
-<div id="status" class="status">Belum terhubung. Masukkan token lalu muat daftar.</div>
+<p class="hint">Repository bersifat publik: daftar dapat dimuat tanpa token. Token diperlukan hanya untuk menyimpan perubahan ke GitHub (Contents: Read and write). Token tidak disimpan ke file dan jangan dibagikan.</p>
+<div class="actions"><button id="load">Muat daftar publik (tanpa token)</button></div>
+<div id="status" class="status">Daftar publik dapat dimuat tanpa token. Token hanya dibutuhkan untuk menyimpan perubahan.</div>
 </section>
 
 <section class="panel">
@@ -66,7 +66,7 @@ let sites=[], fileSha='', loaded=false;
 function status(msg){$('status').textContent=msg}
 function token(){return $('token').value.trim()}
 function apiHeaders(){return {'Accept':'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','Authorization':'Bearer '+token(),'Content-Type':'application/json'}}
-function endpoint(){return 'https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/'+PATH}
+function endpoint(){return 'https://api.github.com/repos/'+OWNER+'/'+REPO+'/contents/'+PATH}\nfunction rawEndpoint(){return 'https://raw.githubusercontent.com/'+OWNER+'/'+REPO+'/main/'+PATH}
 function safeName(url){try{return new URL(url).hostname.replace(/^www\./,'')}catch(e){return 'Website baru'}}
 function validUrl(value){try{const u=new URL(value);return (u.protocol==='http:'||u.protocol==='https:')&&!!u.hostname&&!u.username&&!u.password}catch(e){return false}}
 function makeId(){return 'site-'+Array.from(crypto.getRandomValues(new Uint8Array(8))).map(x=>x.toString(16).padStart(2,'0')).join('')}
@@ -90,16 +90,15 @@ function render(){
  });
 }
 async function load(){
- if(!token()){status('Masukkan token GitHub terlebih dahulu.');return}
- $('load').disabled=true;status('Mengambil websites.json dari GitHub…');
+ $('load').disabled=true;status('Mengambil websites.json dari repository publik…');
  try{
-  const r=await fetch(endpoint(),{headers:apiHeaders()});const data=await r.json();
-  if(!r.ok)throw new Error(data.message||('GitHub HTTP '+r.status));
-  fileSha=data.sha;
-  const raw=atob(data.content.replace(/\s/g,''));const bytes=Uint8Array.from(raw,c=>c.charCodeAt(0));const parsed=JSON.parse(new TextDecoder().decode(bytes));
+  const r=await fetch(rawEndpoint(),{headers:{'Accept':'application/json'}});
+  if(!r.ok)throw new Error('HTTP '+r.status+' saat membaca daftar publik');
+  const parsed=await r.json();
   if(!Array.isArray(parsed.sites))throw new Error('Format file tidak memiliki daftar sites.');
-  sites=parsed.sites.map(x=>({...x}));loaded=true;render();status('Berhasil memuat '+sites.length+' website dari GitHub. Anda bisa menambah, mengubah nama/alamat/kategori, atau menghapus website.');
- }catch(e){status('Gagal memuat: '+e.message+'\nPeriksa token, izin Contents Read and write, dan akses repo Private.')}
+  fileSha='';sites=parsed.sites.map(x=>({...x}));loaded=true;render();
+  status('Berhasil memuat '+sites.length+' website dari GitHub tanpa token. Token hanya dibutuhkan saat menyimpan perubahan.');
+ }catch(e){status('Gagal memuat: '+e.message+'\nPastikan repository public dan websites.json tersedia.')}
  finally{$('load').disabled=false}
 }
 function add(){
@@ -115,17 +114,22 @@ function add(){
  $('url').value='';$('name').value='';render();status('Website ditambahkan ke daftar lokal halaman ini. Tekan Simpan perubahan ke GitHub untuk menyimpannya.');
 }
 async function save(){
- if(!token()){status('Masukkan token GitHub terlebih dahulu.');return}
- if(!loaded||!fileSha){status('Muat daftar dari GitHub terlebih dahulu sebelum menyimpan.');return}
+ if(!token()){status('Untuk menyimpan perubahan, masukkan token GitHub dengan izin Contents: Read and write. Daftar tetap bisa dimuat tanpa token.');return}
+ if(!loaded){status('Muat daftar publik terlebih dahulu sebelum menyimpan.');return}
  $('save').disabled=true;status('Menyimpan daftar ke GitHub…');
  try{
+  if(!fileSha){
+   const check=await fetch(endpoint(),{headers:apiHeaders()});const meta=await check.json();
+   if(!check.ok)throw new Error(meta.message||('GitHub HTTP '+check.status));
+   fileSha=meta.sha;
+  }
   sites.forEach((s,i)=>{s.order=i;s.updatedAt=Date.now();if(!s.currentUrl)s.currentUrl=s.url;if(!s.tags)s.tags=['custom'];if(typeof s.visible!=='boolean')s.visible=true;if(typeof s.adult!=='boolean')s.adult=false});
   const content={version:1,updatedAt:Date.now(),app:'StreamHub',sites};
   const bytes=new TextEncoder().encode(JSON.stringify(content,null,2));let binary='';bytes.forEach(b=>binary+=String.fromCharCode(b));
   const r=await fetch(endpoint(),{method:'PUT',headers:apiHeaders(),body:JSON.stringify({message:'Update website list via StreamHub Website Manager',content:btoa(binary),sha:fileSha})});
   const data=await r.json();if(!r.ok)throw new Error(data.message||('GitHub HTTP '+r.status));
-  fileSha=data.content.sha;status('Berhasil! '+sites.length+' website tersimpan di GitHub. Sekarang buka StreamHub di HP dan pilih Pulihkan GitHub → HP.');
- }catch(e){status('Gagal menyimpan: '+e.message+'\nMuat ulang daftar sebelum mencoba lagi jika ada perubahan dari perangkat lain.')}
+  fileSha=data.content.sha;status('Berhasil! '+sites.length+' website tersimpan di GitHub. StreamHub HP dapat memulihkan daftar tanpa token.');
+ }catch(e){status('Gagal menyimpan: '+e.message+'\nPeriksa token/izin Contents Read and write. Muat ulang daftar sebelum mencoba lagi jika ada perubahan dari perangkat lain.')}
  finally{$('save').disabled=false}
 }
 $('load').addEventListener('click',load);$('add').addEventListener('click',add);$('save').addEventListener('click',save);
