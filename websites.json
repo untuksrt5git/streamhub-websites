@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 1798114151100,
+  "updatedAt": 1798115427687,
   "app": "StreamHub",
   "sites": [
     {
@@ -5562,6 +5562,54 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 1798114146266,
+      "visible": true,
+      "adult": false
+    },
+    {
+      "id": "site-005f7ce3d800e817",
+      "name": "Freedrama",
+      "url": "http:\/\/freedrama.com",
+      "currentUrl": "https:\/\/freedrama.sellfy.store\/",
+      "canonicalUrl": "https:\/\/freedrama.sellfy.store\/",
+      "domainChanged": true,
+      "icon": "https:\/\/media.sellfy.com\/images\/FX0Oh4xX\/fIuy\/freetop2.jpg",
+      "description": "Stage play scripts for drama and theatre. PDF and Word documents you can edit for lesson plans, productions and workshops.",
+      "category": "website",
+      "tags": [
+        "custom"
+      ],
+      "aliases": [],
+      "autoUpdate": true,
+      "metadataFetched": true,
+      "updatedAt": 1798115345244,
+      "indexedPages": 18,
+      "indexedMedia": 0,
+      "indexStatus": "indexed",
+      "lastIndexedAt": 1798115356524,
+      "visible": true,
+      "adult": false
+    },
+    {
+      "id": "site-9d9a0626c1827912",
+      "name": "FreeDrama",
+      "url": "https:\/\/freedrama.site",
+      "currentUrl": "https:\/\/freedrama.site",
+      "canonicalUrl": "https:\/\/freedrama.site",
+      "domainChanged": false,
+      "icon": "https:\/\/freedrama.site\/icon?b1633d106975019a",
+      "description": "Watch the top trending vertical short dramas — ranked daily, sorted by genre, with multi-language subtitles.",
+      "category": "website",
+      "tags": [
+        "custom"
+      ],
+      "aliases": [],
+      "autoUpdate": true,
+      "metadataFetched": true,
+      "updatedAt": 1798115368460,
+      "indexedPages": 18,
+      "indexedMedia": 0,
+      "indexStatus": "indexed",
+      "lastIndexedAt": 1798115375770,
       "visible": true,
       "adult": false
     }
