@@ -1,16 +1,16 @@
 {
   "version": 1,
-  "updatedAt": 1797944738704,
+  "updatedAt": 1798112719391,
   "app": "StreamHub",
   "sites": [
     {
       "id": "site-f0c7d2aa3527e331",
       "name": "supjav.com",
-      "url": "https://supjav.com",
-      "currentUrl": "https://supjav.com",
+      "url": "https:\/\/supjav.com",
+      "currentUrl": "https:\/\/supjav.com",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://supjav.com/favicon.ico",
+      "icon": "https:\/\/supjav.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "tags": [
@@ -24,21 +24,21 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 1796705950984,
-      "visible": true,
-      "adult": true,
-      "order": 0,
       "categories": [
         "adult"
-      ]
+      ],
+      "visible": true,
+      "adult": true,
+      "order": 0
     },
     {
       "id": "site-83ed8c21fd5f5f76",
       "name": "igo-bokep.rest",
-      "url": "https://igo-bokep.rest/",
-      "currentUrl": "https://igo-bokep.rest/",
+      "url": "https:\/\/igo-bokep.rest\/",
+      "currentUrl": "https:\/\/igo-bokep.rest\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://igo-bokep.rest/favicon.ico",
+      "icon": "https:\/\/igo-bokep.rest\/favicon.ico",
       "description": "",
       "category": "adult",
       "tags": [
@@ -52,21 +52,21 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "adult": true,
-      "order": 1,
       "categories": [
         "adult"
-      ]
+      ],
+      "visible": true,
+      "adult": true,
+      "order": 1
     },
     {
       "id": "site-08476460f215b0c1",
       "name": "Pojokan18 JAV Sub Indo",
-      "url": "https://jav6.pojokan18.online/actor/meguri-fujiura/",
-      "currentUrl": "https://jav6.pojokan18.online/actor/meguri-fujiura/",
-      "canonicalUrl": "https://jav6.pojokan18.online/actor/meguri-fujiura/",
+      "url": "https:\/\/jav6.pojokan18.online\/actor\/meguri-fujiura\/",
+      "currentUrl": "https:\/\/jav6.pojokan18.online\/actor\/meguri-fujiura\/",
+      "canonicalUrl": "https:\/\/jav6.pojokan18.online\/actor\/meguri-fujiura\/",
       "domainChanged": false,
-      "icon": "https://jav6.pojokan18.online/wp-content/uploads/2025/12/cropped-jav-removebg-preview-32x32.png",
+      "icon": "https:\/\/jav6.pojokan18.online\/wp-content\/uploads\/2025\/12\/cropped-jav-removebg-preview-32x32.png",
       "description": "Nonton semua video JAV Meguri Fujiura dengan subtitle Indonesia di Pojokan18 JAV Sub Indo: 20 video, lengkap dengan profil dan foto.",
       "category": "adult",
       "tags": [
@@ -80,21 +80,21 @@
       "indexedMedia": 0,
       "indexStatus": "indexed",
       "lastIndexedAt": 1796705959942,
-      "visible": true,
-      "adult": true,
-      "order": 2,
       "categories": [
         "adult"
-      ]
+      ],
+      "visible": true,
+      "adult": true,
+      "order": 2
     },
     {
       "id": "site-016f42442c7d8393",
       "name": "reelall.com",
-      "url": "https://reelall.com/",
-      "currentUrl": "https://reelall.com/",
+      "url": "https:\/\/reelall.com\/",
+      "currentUrl": "https:\/\/reelall.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://reelall.com/favicon.ico",
+      "icon": "https:\/\/reelall.com\/favicon.ico",
       "description": "",
       "category": "drama",
       "tags": [
@@ -108,21 +108,21 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 1796705950977,
-      "visible": true,
-      "adult": false,
-      "order": 3,
       "categories": [
         "drama"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 3
     },
     {
       "id": "site-5883ab06d53703ea",
       "name": "reelfren.com",
-      "url": "https://reelfren.com",
-      "currentUrl": "https://reelfren.com",
+      "url": "https:\/\/reelfren.com",
+      "currentUrl": "https:\/\/reelfren.com",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://reelfren.com/favicon.ico",
+      "icon": "https:\/\/reelfren.com\/favicon.ico",
       "description": "",
       "category": "drama",
       "tags": [
@@ -136,21 +136,21 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 1796705951237,
-      "visible": true,
-      "adult": false,
-      "order": 4,
       "categories": [
         "drama"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 4
     },
     {
       "id": "site-1082d8f102c282bf",
       "name": "Dramix",
-      "url": "https://dramix.tv/en",
-      "currentUrl": "https://dramix.example/en",
-      "canonicalUrl": "https://dramix.example/en",
+      "url": "https:\/\/dramix.tv\/en",
+      "currentUrl": "https:\/\/dramix.example\/en",
+      "canonicalUrl": "https:\/\/dramix.example\/en",
       "domainChanged": true,
-      "icon": "https://dramix.tv/favicon.ico",
+      "icon": "https:\/\/dramix.tv\/favicon.ico",
       "description": "Short stories, big emotions. Enjoy full episodes, discover new vertical series and continue each drama from any device.",
       "category": "drama",
       "tags": [
@@ -164,21 +164,21 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 1796705951394,
-      "visible": true,
-      "adult": false,
-      "order": 5,
       "categories": [
         "drama"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 5
     },
     {
       "id": "site-c49b1b4d290de86b",
       "name": "kisskh",
-      "url": "https://kisskh.co/Drama/Head-2-Head?id=11769",
-      "currentUrl": "https://kisskh.co/Drama/Head-2-Head?id=11769",
+      "url": "https:\/\/kisskh.co\/Drama\/Head-2-Head?id=11769",
+      "currentUrl": "https:\/\/kisskh.co\/Drama\/Head-2-Head?id=11769",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://kisskh.co/assets/icons/icon-192x192.png",
+      "icon": "https:\/\/kisskh.co\/assets\/icons\/icon-192x192.png",
       "description": "Watch drama online in high quality. Free download high quality drama. Various formats from 240p to 720p HD (or even 1080p). Feel Free To Watch!",
       "category": "movie",
       "tags": [
@@ -192,22 +192,22 @@
       "indexedMedia": 0,
       "indexStatus": "indexed",
       "lastIndexedAt": 1796705952590,
-      "visible": true,
-      "adult": false,
-      "order": 6,
       "categories": [
         "movie",
         "series"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 6
     },
     {
       "id": "site-9846eb24913d2b21",
       "name": "EveryDrama",
-      "url": "https://everydrama.com/",
-      "currentUrl": "https://everydrama.com/",
-      "canonicalUrl": "https://everydrama.com/",
+      "url": "https:\/\/everydrama.com\/",
+      "currentUrl": "https:\/\/everydrama.com\/",
+      "canonicalUrl": "https:\/\/everydrama.com\/",
       "domainChanged": false,
-      "icon": "https://everydrama.com/favicon.ico",
+      "icon": "https:\/\/everydrama.com\/favicon.ico",
       "description": "Discover and watch trending short dramas and mini series from top platforms including ReelShort, ShortMax, DramaBox, and more.",
       "category": "drama",
       "tags": [
@@ -221,21 +221,21 @@
       "indexedMedia": 0,
       "indexStatus": "indexed",
       "lastIndexedAt": 1796705952623,
-      "visible": true,
-      "adult": false,
-      "order": 7,
       "categories": [
         "drama"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 7
     },
     {
       "id": "site-e4e8b78cefe77542",
       "name": "IDFLIX",
-      "url": "https://idflix.top/",
-      "currentUrl": "https://idflix.top/",
-      "canonicalUrl": "https://idflix.top/",
+      "url": "https:\/\/idflix.top\/",
+      "currentUrl": "https:\/\/idflix.top\/",
+      "canonicalUrl": "https:\/\/idflix.top\/",
       "domainChanged": false,
-      "icon": "https://idflix.top/wp-content/themes/idflix/assets/favicon.ico",
+      "icon": "https:\/\/idflix.top\/wp-content\/themes\/idflix\/assets\/favicon.ico",
       "description": "Nonton film, TV series, dan drama short subtitle Indonesia gratis di IDFLIX. Koleksi 27,710 film, 4,736 series, dan 0 drama short, diperbarui setiap hari.",
       "category": "movie",
       "tags": [
@@ -249,21 +249,21 @@
       "indexedMedia": 0,
       "indexStatus": "indexed",
       "lastIndexedAt": 1796705953329,
-      "visible": true,
-      "adult": false,
-      "order": 8,
       "categories": [
         "movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 8
     },
     {
       "id": "site-92e2d94ab7116fe0",
       "name": "MFLIX",
-      "url": "https://mamsflix.my.id",
-      "currentUrl": "https://mamsflix.my.id",
-      "canonicalUrl": "https://mamsflix.my.id/",
+      "url": "https:\/\/mamsflix.my.id",
+      "currentUrl": "https:\/\/mamsflix.my.id",
+      "canonicalUrl": "https:\/\/mamsflix.my.id\/",
       "domainChanged": false,
-      "icon": "https://mamsflix.my.id/assets/img/logo-mark.svg",
+      "icon": "https:\/\/mamsflix.my.id\/assets\/img\/logo-mark.svg",
       "description": "Streaming film, serial TV, anime, dan drama Asia dalam kualitas HD dengan subtitle Indonesia.",
       "category": "movie",
       "tags": [
@@ -277,21 +277,21 @@
       "indexedMedia": 0,
       "indexStatus": "indexed",
       "lastIndexedAt": 1796705953388,
-      "visible": true,
-      "adult": false,
-      "order": 9,
       "categories": [
         "movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 9
     },
     {
       "id": "site-c2d6870f5d7e384b",
       "name": "Cinejoy",
-      "url": "https://cinejoy.pk",
-      "currentUrl": "https://cinejoy.pk",
+      "url": "https:\/\/cinejoy.pk",
+      "currentUrl": "https:\/\/cinejoy.pk",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://cinejoy.pk/favicon.ico",
+      "icon": "https:\/\/cinejoy.pk\/favicon.ico",
       "description": "Stream Thousands of Movies & TV Shows Free on Cinejoy.",
       "category": "movie",
       "tags": [
@@ -305,21 +305,21 @@
       "indexedMedia": 0,
       "indexStatus": "indexed",
       "lastIndexedAt": 1796705954107,
-      "visible": true,
-      "adult": false,
-      "order": 10,
       "categories": [
         "movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 10
     },
     {
       "id": "site-643aa450aad83fce",
       "name": "NunoDrama",
-      "url": "https://nunodrama.my.id/",
-      "currentUrl": "https://nunodrama.my.id/",
-      "canonicalUrl": "https://nunodrama.my.id/",
+      "url": "https:\/\/nunodrama.my.id\/",
+      "currentUrl": "https:\/\/nunodrama.my.id\/",
+      "canonicalUrl": "https:\/\/nunodrama.my.id\/",
       "domainChanged": false,
-      "icon": "https://nunodrama.my.id/static/img/cat-favicon.png",
+      "icon": "https:\/\/nunodrama.my.id\/static\/img\/cat-favicon.png",
       "description": "Nonton drama pendek gratis tanpa iklan di NunoDrama. Streaming online kualitas HD. Ribuan drama dari NunoMix, Melolo, DramaVerse, MicroDrama, DramaBox, ReelShort, ShortMax dan lainnya.",
       "category": "drama",
       "tags": [
@@ -333,21 +333,21 @@
       "indexedMedia": 2,
       "indexStatus": "indexed",
       "lastIndexedAt": 1796705956980,
-      "visible": true,
-      "adult": false,
-      "order": 11,
       "categories": [
         "drama"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 11
     },
     {
       "id": "site-36ec83d7d6311dea",
       "name": "frameXTV",
-      "url": "https://framextv.fun/",
-      "currentUrl": "https://framextv.fun/",
-      "canonicalUrl": "https://framextv.fun",
+      "url": "https:\/\/framextv.fun\/",
+      "currentUrl": "https:\/\/framextv.fun\/",
+      "canonicalUrl": "https:\/\/framextv.fun",
       "domainChanged": false,
-      "icon": "https://framextv.fun/favicon.svg",
+      "icon": "https:\/\/framextv.fun\/favicon.svg",
       "description": "",
       "category": "movie",
       "tags": [
@@ -361,21 +361,21 @@
       "indexedMedia": 0,
       "indexStatus": "indexed",
       "lastIndexedAt": 1796705957727,
-      "visible": true,
-      "adult": false,
-      "order": 12,
       "categories": [
         "movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 12
     },
     {
       "id": "site-1d786dd5574d84d8",
       "name": "CineLite",
-      "url": "https://cinelite.xyz",
-      "currentUrl": "https://cinelite.st/",
-      "canonicalUrl": "https://cinelite.xyz",
+      "url": "https:\/\/cinelite.xyz",
+      "currentUrl": "https:\/\/cinelite.st\/",
+      "canonicalUrl": "https:\/\/cinelite.xyz",
       "domainChanged": false,
-      "icon": "https://cinelite.xyz/favicon-96.png",
+      "icon": "https:\/\/cinelite.xyz\/favicon-96.png",
       "description": "Watch free movies and TV shows online in HD on CineLite. Stream the latest films, series, and anime for free on CineLite, no signup required.",
       "category": "movie",
       "tags": [
@@ -389,21 +389,21 @@
       "indexedMedia": 0,
       "indexStatus": "indexed",
       "lastIndexedAt": 1796705959468,
-      "visible": true,
-      "adult": false,
-      "order": 13,
       "categories": [
         "movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 13
     },
     {
       "id": "site-34e00d04179e9ab7",
       "name": "CineLite",
-      "url": "https://cinelite.st/",
-      "currentUrl": "https://cinelite.st/",
-      "canonicalUrl": "https://cinelite.xyz",
+      "url": "https:\/\/cinelite.st\/",
+      "currentUrl": "https:\/\/cinelite.st\/",
+      "canonicalUrl": "https:\/\/cinelite.xyz",
       "domainChanged": true,
-      "icon": "https://cinelite.st/favicon-96.png",
+      "icon": "https:\/\/cinelite.st\/favicon-96.png",
       "description": "Watch free movies and TV shows online in HD on CineLite. Stream the latest films, series, and anime for free on CineLite, no signup required.",
       "category": "movie",
       "tags": [
@@ -417,39 +417,37 @@
       "indexedMedia": 0,
       "indexStatus": "indexed",
       "lastIndexedAt": 1796705959950,
-      "visible": true,
-      "adult": false,
-      "order": 14,
       "categories": [
         "movie"
-      ]
-    },
-    {
-      "url": "https://cinepal.app",
-      "name": "cinepal.app",
-      "id": "site-48a7ac29e54d615c",
+      ],
       "visible": true,
       "adult": false,
-      "order": 15,
+      "order": 14
+    },
+    {
+      "url": "https:\/\/cinepal.app",
+      "name": "cinepal.app",
+      "id": "site-48a7ac29e54d615c",
       "updatedAt": 1797944738704,
-      "currentUrl": "https://cinepal.app",
+      "currentUrl": "https:\/\/cinepal.app",
       "tags": [
         "custom"
       ],
       "categories": [
         "movie"
       ],
-      "category": "movie"
-    },
-    {
-      "url": "https://lk21-layarkaca21.fit/",
-      "name": "lk21-layarkaca21.fit",
-      "id": "site-0d8423e92adaf0be",
+      "category": "movie",
+      "autoUpdate": true,
       "visible": true,
       "adult": false,
-      "order": 16,
+      "order": 15
+    },
+    {
+      "url": "https:\/\/lk21-layarkaca21.fit\/",
+      "name": "lk21-layarkaca21.fit",
+      "id": "site-0d8423e92adaf0be",
       "updatedAt": 1797944738704,
-      "currentUrl": "https://lk21-layarkaca21.fit/",
+      "currentUrl": "https:\/\/lk21-layarkaca21.fit\/",
       "tags": [
         "custom"
       ],
@@ -457,16 +455,20 @@
         "movie",
         "drama"
       ],
-      "category": "movie"
+      "category": "movie",
+      "autoUpdate": true,
+      "visible": true,
+      "adult": false,
+      "order": 16
     },
     {
       "id": "site-369058cdb4c23471",
       "name": "moviesnipipay.me",
-      "url": "https://moviesnipipay.me/",
-      "currentUrl": "https://moviesnipipay.me/",
+      "url": "https:\/\/moviesnipipay.me\/",
+      "currentUrl": "https:\/\/moviesnipipay.me\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://moviesnipipay.me/favicon.ico",
+      "icon": "https:\/\/moviesnipipay.me\/favicon.ico",
       "description": "",
       "category": "movie",
       "tags": [
@@ -480,22 +482,22 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "adult": true,
-      "order": 17,
       "categories": [
         "movie",
         "adult"
-      ]
+      ],
+      "visible": true,
+      "adult": true,
+      "order": 17
     },
     {
       "id": "site-0059f3f52d6ae147",
       "name": "film1k.com",
-      "url": "https://www.film1k.com/",
-      "currentUrl": "https://www.film1k.com/",
+      "url": "https:\/\/www.film1k.com\/",
+      "currentUrl": "https:\/\/www.film1k.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.film1k.com/favicon.ico",
+      "icon": "https:\/\/www.film1k.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "tags": [
@@ -509,21 +511,21 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "adult": true,
-      "order": 18,
       "categories": [
         "adult"
-      ]
+      ],
+      "visible": true,
+      "adult": true,
+      "order": 18
     },
     {
       "id": "site-709020a0ab0f379b",
       "name": "pinayjuicy.com",
-      "url": "https://pinayjuicy.com/",
-      "currentUrl": "https://pinayjuicy.com/",
+      "url": "https:\/\/pinayjuicy.com\/",
+      "currentUrl": "https:\/\/pinayjuicy.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://pinayjuicy.com/favicon.ico",
+      "icon": "https:\/\/pinayjuicy.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "tags": [
@@ -537,21 +539,21 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "adult": true,
-      "order": 19,
       "categories": [
         "adult"
-      ]
+      ],
+      "visible": true,
+      "adult": true,
+      "order": 19
     },
     {
       "id": "site-9be5852164942bd8",
       "name": "hollymoviehd.cc",
-      "url": "https://hollymoviehd.cc/home/",
-      "currentUrl": "https://hollymoviehd.cc/home/",
+      "url": "https:\/\/hollymoviehd.cc\/home\/",
+      "currentUrl": "https:\/\/hollymoviehd.cc\/home\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://hollymoviehd.cc/favicon.ico",
+      "icon": "https:\/\/hollymoviehd.cc\/favicon.ico",
       "description": "",
       "category": "movie",
       "tags": [
@@ -565,21 +567,21 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "adult": false,
-      "order": 20,
       "categories": [
         "movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 20
     },
     {
       "id": "site-e7ddd3390292d809",
       "name": "Indodrama21",
-      "url": "https://89.124.100.143/",
-      "currentUrl": "https://89.124.100.143/",
+      "url": "https:\/\/89.124.100.143\/",
+      "currentUrl": "https:\/\/89.124.100.143\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://89.124.100.143/favicon.ico",
+      "icon": "https:\/\/89.124.100.143\/favicon.ico",
       "description": "",
       "category": "movie",
       "tags": [
@@ -593,23 +595,23 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "adult": true,
-      "order": 21,
       "categories": [
         "movie",
         "drama",
         "adult"
-      ]
+      ],
+      "visible": true,
+      "adult": true,
+      "order": 21
     },
     {
       "id": "site-1b719b2462bc80b7",
       "name": "indoxxidlix.site",
-      "url": "https://indoxxidlix.site/",
-      "currentUrl": "https://indoxxidlix.site/",
+      "url": "https:\/\/indoxxidlix.site\/",
+      "currentUrl": "https:\/\/indoxxidlix.site\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://indoxxidlix.site/favicon.ico",
+      "icon": "https:\/\/indoxxidlix.site\/favicon.ico",
       "description": "",
       "category": "movie",
       "tags": [
@@ -623,26 +625,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "adult": true,
-      "order": 22,
       "categories": [
         "movie",
         "drama",
         "adult"
-      ]
+      ],
+      "visible": true,
+      "adult": true,
+      "order": 22
     },
     {
       "id": "site-4e4dea29db81a9ae",
       "name": "xmovies8.to",
-      "url": "https://xmovies8.to/",
-      "currentUrl": "https://xmovies8.to/",
+      "url": "https:\/\/xmovies8.to\/",
+      "currentUrl": "https:\/\/xmovies8.to\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://xmovies8.to/favicon.ico",
+      "icon": "https:\/\/xmovies8.to\/favicon.ico",
       "description": "",
       "category": "movie",
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -654,23 +655,23 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 23,
       "categories": [
         "movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 23
     },
     {
       "id": "site-40701c1fc5521242",
       "name": "rebahin",
-      "url": "https://154.203.167.113/",
-      "currentUrl": "https://154.203.167.113/",
+      "url": "https:\/\/154.203.167.113\/",
+      "currentUrl": "https:\/\/154.203.167.113\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://154.203.167.113/favicon.ico",
+      "icon": "https:\/\/154.203.167.113\/favicon.ico",
       "description": "",
       "category": "movie",
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -682,26 +683,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 24,
       "categories": [
         "movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 24
     },
     {
       "id": "site-268016fc2a491bda",
       "name": "Anichin",
-      "url": "https://anichin.moe",
-      "currentUrl": "https://anichin.moe",
+      "url": "https:\/\/anichin.moe",
+      "currentUrl": "https:\/\/anichin.moe",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://anichin.moe/favicon.ico",
+      "icon": "https:\/\/anichin.moe\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "anime",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -711,8 +711,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 25,
       "categories": [
         "anime"
       ],
@@ -720,22 +718,23 @@
         "Anime",
         "AnimeMovie",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 25
     },
     {
       "id": "site-c743f83770dda2d5",
       "name": "Animasu",
-      "url": "https://animasu.me",
-      "currentUrl": "https://animasu.me",
+      "url": "https:\/\/animasu.me",
+      "currentUrl": "https:\/\/animasu.me",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://animasu.me/favicon.ico",
+      "icon": "https:\/\/animasu.me\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "anime",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -745,8 +744,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 26,
       "categories": [
         "anime"
       ],
@@ -754,22 +751,23 @@
         "AnimeMovie",
         "OVA",
         "Anime"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 26
     },
     {
       "id": "site-4f407d100216cfe9",
       "name": "AnimeIndo",
-      "url": "https://anime-indo.lol",
-      "currentUrl": "https://anime-indo.lol",
+      "url": "https:\/\/anime-indo.lol",
+      "currentUrl": "https:\/\/anime-indo.lol",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://anime-indo.lol/favicon.ico",
+      "icon": "https:\/\/anime-indo.lol\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "anime",
-      "adult": true,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -779,8 +777,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 27,
       "categories": [
         "anime",
         "adult"
@@ -789,22 +785,23 @@
         "AnimeMovie",
         "OVA",
         "Anime"
-      ]
+      ],
+      "visible": true,
+      "adult": true,
+      "order": 27
     },
     {
       "id": "site-c32f972147e63e59",
       "name": "AnimeSail",
-      "url": "https://anisail.com",
-      "currentUrl": "https://anisail.com",
+      "url": "https:\/\/anisail.com",
+      "currentUrl": "https:\/\/anisail.com",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://anisail.com/favicon.ico",
+      "icon": "https:\/\/anisail.com\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "anime",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -814,8 +811,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 28,
       "categories": [
         "anime"
       ],
@@ -823,22 +818,23 @@
         "AnimeMovie",
         "Anime",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 28
     },
     {
       "id": "site-6eaf58e6cca02b9c",
       "name": "Anoboy",
-      "url": "https://anoboy.lat",
-      "currentUrl": "https://anoboy.lat",
+      "url": "https:\/\/anoboy.lat",
+      "currentUrl": "https:\/\/anoboy.lat",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://anoboy.lat/favicon.ico",
+      "icon": "https:\/\/anoboy.lat\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -848,8 +844,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 29,
       "categories": [
         "website",
         "anime"
@@ -858,22 +852,23 @@
         "AnimeMovie",
         "Anime",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 29
     },
     {
       "id": "site-fb19e784c200e513",
       "name": "DramaQu",
-      "url": "https://dramaqu.ad",
-      "currentUrl": "https://dramaqu.ad",
+      "url": "https:\/\/dramaqu.ad",
+      "currentUrl": "https:\/\/dramaqu.ad",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://dramaqu.ad/favicon.ico",
+      "icon": "https:\/\/dramaqu.ad\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -883,8 +878,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 30,
       "categories": [
         "website",
         "drama",
@@ -893,22 +886,23 @@
       "tvTypes": [
         "AsianDrama",
         "Movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 30
     },
     {
       "id": "site-4527db554bf3cddf",
       "name": "Dubbindo",
-      "url": "https://dubbindo.site",
-      "currentUrl": "https://dubbindo.site",
+      "url": "https:\/\/dubbindo.site",
+      "currentUrl": "https:\/\/dubbindo.site",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://dubbindo.site/favicon.ico",
+      "icon": "https:\/\/dubbindo.site\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -918,27 +912,26 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 31,
       "categories": [
         "website",
         "movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 31
     },
     {
       "id": "site-bec370f19537a570",
       "name": "Dutamovie",
-      "url": "https://dutamovie21.co.im",
-      "currentUrl": "https://dutamovie21.co.im",
+      "url": "https:\/\/dutamovie21.co.im",
+      "currentUrl": "https:\/\/dutamovie21.co.im",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://dutamovie21.co.im/favicon.ico",
+      "icon": "https:\/\/dutamovie21.co.im\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": true,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -948,8 +941,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 32,
       "categories": [
         "website",
         "movie",
@@ -961,22 +952,23 @@
         "AsianDrama",
         "TvSeries",
         "Movie"
-      ]
+      ],
+      "visible": true,
+      "adult": true,
+      "order": 32
     },
     {
       "id": "site-24b046c219566def",
       "name": "Gomunime",
-      "url": "https://gomunime.top",
-      "currentUrl": "https://gomunime.top",
+      "url": "https:\/\/gomunime.top",
+      "currentUrl": "https:\/\/gomunime.top",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://gomunime.top/favicon.ico",
+      "icon": "https:\/\/gomunime.top\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -986,8 +978,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 33,
       "categories": [
         "website",
         "anime"
@@ -996,22 +986,23 @@
         "AnimeMovie",
         "Anime",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 33
     },
     {
       "id": "site-dc2f212bd1af53ca",
       "name": "Kuramanime",
-      "url": "https://kuramanime.ing",
-      "currentUrl": "https://kuramanime.ing",
+      "url": "https:\/\/kuramanime.ing",
+      "currentUrl": "https:\/\/kuramanime.ing",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://kuramanime.ing/favicon.ico",
+      "icon": "https:\/\/kuramanime.ing\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1021,8 +1012,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 34,
       "categories": [
         "website",
         "anime"
@@ -1031,22 +1020,23 @@
         "AnimeMovie",
         "Anime",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 34
     },
     {
       "id": "site-5eec3942c8ece7cb",
       "name": "Kuronime",
-      "url": "https://kuronime.sbs",
-      "currentUrl": "https://kuronime.sbs",
+      "url": "https:\/\/kuronime.sbs",
+      "currentUrl": "https:\/\/kuronime.sbs",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://kuronime.sbs/favicon.ico",
+      "icon": "https:\/\/kuronime.sbs\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1056,8 +1046,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 35,
       "categories": [
         "website",
         "anime"
@@ -1066,22 +1054,23 @@
         "AnimeMovie",
         "Anime",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 35
     },
     {
       "id": "site-5d4f08d5de5b4da6",
       "name": "Layaranime",
-      "url": "https://layaranime.net",
-      "currentUrl": "https://layaranime.net",
+      "url": "https:\/\/layaranime.net",
+      "currentUrl": "https:\/\/layaranime.net",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://layaranime.net/favicon.ico",
+      "icon": "https:\/\/layaranime.net\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1091,8 +1080,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 36,
       "categories": [
         "website",
         "anime"
@@ -1101,22 +1088,23 @@
         "Anime",
         "AnimeMovie",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 36
     },
     {
       "id": "site-ef2f7835266e218d",
       "name": "Minioppai",
-      "url": "https://minioppai.org",
-      "currentUrl": "https://minioppai.org",
+      "url": "https:\/\/minioppai.org",
+      "currentUrl": "https:\/\/minioppai.org",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://minioppai.org/favicon.ico",
+      "icon": "https:\/\/minioppai.org\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "adult",
-      "adult": true,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1126,29 +1114,28 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 37,
       "categories": [
         "adult"
       ],
       "tvTypes": [
         "NSFW"
-      ]
+      ],
+      "visible": true,
+      "adult": true,
+      "order": 37
     },
     {
       "id": "site-7015d1d82173a00f",
       "name": "Nekopoi",
-      "url": "https://nekopoi.care",
-      "currentUrl": "https://nekopoi.care",
+      "url": "https:\/\/nekopoi.care",
+      "currentUrl": "https:\/\/nekopoi.care",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://nekopoi.care/favicon.ico",
+      "icon": "https:\/\/nekopoi.care\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "adult",
-      "adult": true,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1158,30 +1145,29 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 38,
       "categories": [
         "adult"
       ],
       "tvTypes": [
         "NSFW",
         "Anime"
-      ]
+      ],
+      "visible": true,
+      "adult": true,
+      "order": 38
     },
     {
       "id": "site-ad8ea1d1cda7b607",
       "name": "Nimegami",
-      "url": "https://nimegami.id",
-      "currentUrl": "https://nimegami.id",
+      "url": "https:\/\/nimegami.id",
+      "currentUrl": "https:\/\/nimegami.id",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://nimegami.id/favicon.ico",
+      "icon": "https:\/\/nimegami.id\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1191,8 +1177,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 39,
       "categories": [
         "website",
         "anime"
@@ -1201,22 +1185,23 @@
         "AnimeMovie",
         "Anime",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 39
     },
     {
       "id": "site-75179e32f1bd2478",
       "name": "NontonAnimeID",
-      "url": "https://nontonanime.id",
-      "currentUrl": "https://nontonanime.id",
+      "url": "https:\/\/nontonanime.id",
+      "currentUrl": "https:\/\/nontonanime.id",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://nontonanime.id/favicon.ico",
+      "icon": "https:\/\/nontonanime.id\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1226,8 +1211,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 40,
       "categories": [
         "website",
         "anime"
@@ -1236,22 +1219,23 @@
         "AnimeMovie",
         "Anime",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 40
     },
     {
       "id": "site-474eac3b5ffafbe1",
       "name": "Oploverz",
-      "url": "https://oploverz.xin",
-      "currentUrl": "https://oploverz.xin",
+      "url": "https:\/\/oploverz.xin",
+      "currentUrl": "https:\/\/oploverz.xin",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://oploverz.xin/favicon.ico",
+      "icon": "https:\/\/oploverz.xin\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1261,8 +1245,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 41,
       "categories": [
         "website",
         "anime"
@@ -1271,22 +1253,23 @@
         "AnimeMovie",
         "Anime",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 41
     },
     {
       "id": "site-32215599a1c0e7e4",
       "name": "Otakudesu",
-      "url": "https://otakudesu.blog",
-      "currentUrl": "https://otakudesu.blog",
+      "url": "https:\/\/otakudesu.blog",
+      "currentUrl": "https:\/\/otakudesu.blog",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://otakudesu.blog/favicon.ico",
+      "icon": "https:\/\/otakudesu.blog\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1296,8 +1279,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 42,
       "categories": [
         "website",
         "anime"
@@ -1306,22 +1287,23 @@
         "AnimeMovie",
         "Anime",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 42
     },
     {
       "id": "site-11fc60e5025e1124",
       "name": "NontonDrama",
-      "url": "https://tv.nontondrama.vip",
-      "currentUrl": "https://tv.nontondrama.vip",
+      "url": "https:\/\/tv.nontondrama.vip",
+      "currentUrl": "https:\/\/tv.nontondrama.vip",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://tv.nontondrama.vip/favicon.ico",
+      "icon": "https:\/\/tv.nontondrama.vip\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1331,8 +1313,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 43,
       "categories": [
         "website",
         "drama",
@@ -1341,22 +1321,23 @@
       "tvTypes": [
         "AsianDrama",
         "TvSeries"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 43
     },
     {
       "id": "site-d78ba0db9ea84414",
       "name": "Oppadrama",
-      "url": "https://v2.oppadrama.cc",
-      "currentUrl": "https://v2.oppadrama.cc",
+      "url": "https:\/\/v2.oppadrama.cc",
+      "currentUrl": "https:\/\/v2.oppadrama.cc",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://v2.oppadrama.cc/favicon.ico",
+      "icon": "https:\/\/v2.oppadrama.cc\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1366,8 +1347,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 44,
       "categories": [
         "website",
         "drama",
@@ -1376,22 +1355,23 @@
       "tvTypes": [
         "AsianDrama",
         "Movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 44
     },
     {
       "id": "site-87349bfa8c1733f9",
       "name": "Samehadaku",
-      "url": "https://v2.samehadaku.how",
-      "currentUrl": "https://v2.samehadaku.how",
+      "url": "https:\/\/v2.samehadaku.how",
+      "currentUrl": "https:\/\/v2.samehadaku.how",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://v2.samehadaku.how/favicon.ico",
+      "icon": "https:\/\/v2.samehadaku.how\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1401,8 +1381,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 45,
       "categories": [
         "website",
         "anime"
@@ -1411,22 +1389,23 @@
         "AnimeMovie",
         "OVA",
         "Anime"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 45
     },
     {
       "id": "site-cb770c7d5fba8ecf",
       "name": "Pencurimovie",
-      "url": "https://ww44.pencurimovie.baby",
-      "currentUrl": "https://ww44.pencurimovie.baby",
+      "url": "https:\/\/ww44.pencurimovie.baby",
+      "currentUrl": "https:\/\/ww44.pencurimovie.baby",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://ww44.pencurimovie.baby/favicon.ico",
+      "icon": "https:\/\/ww44.pencurimovie.baby\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1436,8 +1415,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 46,
       "categories": [
         "website",
         "movie",
@@ -1449,22 +1426,23 @@
         "TvSeries",
         "Anime",
         "Cartoon"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 46
     },
     {
       "id": "site-b6c39f5b4f67e26b",
       "name": "Idlix",
-      "url": "https://z3.idlixku.com",
-      "currentUrl": "https://z3.idlixku.com",
+      "url": "https:\/\/z3.idlixku.com",
+      "currentUrl": "https:\/\/z3.idlixku.com",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://z3.idlixku.com/favicon.ico",
+      "icon": "https:\/\/z3.idlixku.com\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1474,8 +1452,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 47,
       "categories": [
         "website",
         "series",
@@ -1488,22 +1464,23 @@
         "Movie",
         "Anime",
         "AsianDrama"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 47
     },
     {
       "id": "site-cbade9d7a5c04526",
       "name": "TamilMV",
-      "url": "https://1tamilmv.fr",
-      "currentUrl": "https://1tamilmv.fr",
+      "url": "https:\/\/1tamilmv.fr",
+      "currentUrl": "https:\/\/1tamilmv.fr",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://1tamilmv.fr/favicon.ico",
+      "icon": "https:\/\/1tamilmv.fr\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1513,26 +1490,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 48,
       "categories": [
         "website"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 48
     },
     {
       "id": "site-ea6c7ed5ba4f4a1f",
       "name": "OHLI24",
-      "url": "https://ani.ohli24.com",
-      "currentUrl": "https://ani.ohli24.com",
+      "url": "https:\/\/ani.ohli24.com",
+      "currentUrl": "https:\/\/ani.ohli24.com",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://ani.ohli24.com/favicon.ico",
+      "icon": "https:\/\/ani.ohli24.com\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1542,27 +1518,26 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 49,
       "categories": [
         "website",
         "anime"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 49
     },
     {
       "id": "site-92d945fdae0d9e1a",
       "name": "AniKoto",
-      "url": "https://anikototv.bz",
-      "currentUrl": "https://anikototv.bz",
+      "url": "https:\/\/anikototv.bz",
+      "currentUrl": "https:\/\/anikototv.bz",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://anikototv.bz/favicon.ico",
+      "icon": "https:\/\/anikototv.bz\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "anime",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1572,26 +1547,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 50,
       "categories": [
         "anime"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 50
     },
     {
       "id": "site-a788b3cd84dc2ce9",
       "name": "AnimeDekhoProvider",
-      "url": "https://animedekho.tv",
-      "currentUrl": "https://animedekho.tv",
+      "url": "https:\/\/animedekho.tv",
+      "currentUrl": "https:\/\/animedekho.tv",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://animedekho.tv/favicon.ico",
+      "icon": "https:\/\/animedekho.tv\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "anime",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1601,26 +1575,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 51,
       "categories": [
         "anime"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 51
     },
     {
       "id": "site-294086ef5631aadd",
       "name": "Animedubhindi",
-      "url": "https://animedubhindi.cc",
-      "currentUrl": "https://animedubhindi.cc",
+      "url": "https:\/\/animedubhindi.cc",
+      "currentUrl": "https:\/\/animedubhindi.cc",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://animedubhindi.cc/favicon.ico",
+      "icon": "https:\/\/animedubhindi.cc\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1630,8 +1603,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 52,
       "categories": [
         "website",
         "anime"
@@ -1640,22 +1611,23 @@
         "AnimeMovie",
         "Anime",
         "Cartoon"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 52
     },
     {
       "id": "site-2a758d01281337f3",
       "name": "Animekhor",
-      "url": "https://animekhor.org",
-      "currentUrl": "https://animekhor.org",
+      "url": "https:\/\/animekhor.org",
+      "currentUrl": "https:\/\/animekhor.org",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://animekhor.org/favicon.ico",
+      "icon": "https:\/\/animekhor.org\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1665,8 +1637,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 53,
       "categories": [
         "website",
         "anime"
@@ -1674,22 +1644,23 @@
       "tvTypes": [
         "AnimeMovie",
         "Anime"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 53
     },
     {
       "id": "site-e2dd0db2d6fcf3c8",
       "name": "Animenosub",
-      "url": "https://animenosub.to",
-      "currentUrl": "https://animenosub.to",
+      "url": "https:\/\/animenosub.to",
+      "currentUrl": "https:\/\/animenosub.to",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://animenosub.to/favicon.ico",
+      "icon": "https:\/\/animenosub.to\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1699,8 +1670,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 54,
       "categories": [
         "website",
         "anime"
@@ -1709,22 +1678,23 @@
         "AnimeMovie",
         "Anime",
         "Cartoon"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 54
     },
     {
       "id": "site-55e1fe40ca3416d1",
       "name": "Animesalt",
-      "url": "https://animesalt.ac",
-      "currentUrl": "https://animesalt.ac",
+      "url": "https:\/\/animesalt.ac",
+      "currentUrl": "https:\/\/animesalt.ac",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://animesalt.ac/favicon.ico",
+      "icon": "https:\/\/animesalt.ac\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1734,8 +1704,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 55,
       "categories": [
         "website",
         "anime"
@@ -1744,22 +1712,23 @@
         "AnimeMovie",
         "Anime",
         "Cartoon"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 55
     },
     {
       "id": "site-788ffe49254c070a",
       "name": "AniVortex",
-      "url": "https://anivortex.in",
-      "currentUrl": "https://anivortex.in",
+      "url": "https:\/\/anivortex.in",
+      "currentUrl": "https:\/\/anivortex.in",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://anivortex.in/favicon.ico",
+      "icon": "https:\/\/anivortex.in\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1769,26 +1738,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 56,
       "categories": [
         "website"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 56
     },
     {
       "id": "site-5514a209e47bcbb8",
       "name": "Aniworld",
-      "url": "https://aniworld.to",
-      "currentUrl": "https://aniworld.to",
+      "url": "https:\/\/aniworld.to",
+      "currentUrl": "https:\/\/aniworld.to",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://aniworld.to/favicon.ico",
+      "icon": "https:\/\/aniworld.to\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1798,8 +1766,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 57,
       "categories": [
         "website",
         "anime"
@@ -1808,22 +1774,23 @@
         "AnimeMovie",
         "Anime",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 57
     },
     {
       "id": "site-1f8e5ba3be38aa02",
       "name": "BanglaPlex",
-      "url": "https://banglaplex.click",
-      "currentUrl": "https://banglaplex.click",
+      "url": "https:\/\/banglaplex.click",
+      "currentUrl": "https:\/\/banglaplex.click",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://banglaplex.click/favicon.ico",
+      "icon": "https:\/\/banglaplex.click\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1833,8 +1800,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 58,
       "categories": [
         "website",
         "movie",
@@ -1843,22 +1808,23 @@
       "tvTypes": [
         "Movie",
         "TvSeries"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 58
     },
     {
       "id": "site-3bf3f6be64b44ca6",
       "name": "Netcinez",
-      "url": "https://cdn.bcdn.zip",
-      "currentUrl": "https://cdn.bcdn.zip",
+      "url": "https:\/\/cdn.bcdn.zip",
+      "currentUrl": "https:\/\/cdn.bcdn.zip",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://cdn.bcdn.zip/favicon.ico",
+      "icon": "https:\/\/cdn.bcdn.zip\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1868,26 +1834,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 59,
       "categories": [
         "website"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 59
     },
     {
       "id": "site-330103e614acca1c",
       "name": "Chikianimation",
-      "url": "https://chikianimation.com",
-      "currentUrl": "https://chikianimation.com",
+      "url": "https:\/\/chikianimation.com",
+      "currentUrl": "https:\/\/chikianimation.com",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://chikianimation.com/favicon.ico",
+      "icon": "https:\/\/chikianimation.com\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1897,27 +1862,26 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 60,
       "categories": [
         "website",
         "anime"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 60
     },
     {
       "id": "site-b8dd7ea0974e6b55",
       "name": "Cinemacity",
-      "url": "https://cinemacity.cc",
-      "currentUrl": "https://cinemacity.cc",
+      "url": "https:\/\/cinemacity.cc",
+      "currentUrl": "https:\/\/cinemacity.cc",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://cinemacity.cc/favicon.ico",
+      "icon": "https:\/\/cinemacity.cc\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1927,8 +1891,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 61,
       "categories": [
         "website",
         "movie",
@@ -1937,22 +1899,23 @@
       "tvTypes": [
         "Movie",
         "TvSeries"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 61
     },
     {
       "id": "site-eeaa3ce73f849993",
       "name": "Comix",
-      "url": "https://comix.to",
-      "currentUrl": "https://comix.to",
+      "url": "https:\/\/comix.to",
+      "currentUrl": "https:\/\/comix.to",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://comix.to/favicon.ico",
+      "icon": "https:\/\/comix.to\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1962,26 +1925,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 62,
       "categories": [
         "website"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 62
     },
     {
       "id": "site-e9311acb8370dc28",
       "name": "LayarKacaProvider",
-      "url": "https://d21.team",
-      "currentUrl": "https://d21.team",
+      "url": "https:\/\/d21.team",
+      "currentUrl": "https:\/\/d21.team",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://d21.team/favicon.ico",
+      "icon": "https:\/\/d21.team\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -1991,8 +1953,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 63,
       "categories": [
         "website",
         "drama",
@@ -2003,22 +1963,23 @@
         "AsianDrama",
         "TvSeries",
         "Movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 63
     },
     {
       "id": "site-444cde5aef23a030",
       "name": "Desicinemas",
-      "url": "https://desicinemas.to",
-      "currentUrl": "https://desicinemas.to",
+      "url": "https:\/\/desicinemas.to",
+      "currentUrl": "https:\/\/desicinemas.to",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://desicinemas.to/favicon.ico",
+      "icon": "https:\/\/desicinemas.to\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2028,8 +1989,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 64,
       "categories": [
         "website",
         "movie",
@@ -2038,22 +1997,23 @@
       "tvTypes": [
         "Movie",
         "TvSeries"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 64
     },
     {
       "id": "site-05df50560b745f3d",
       "name": "DoraBash",
-      "url": "https://dorabash.in",
-      "currentUrl": "https://dorabash.in",
+      "url": "https:\/\/dorabash.in",
+      "currentUrl": "https:\/\/dorabash.in",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://dorabash.in/favicon.ico",
+      "icon": "https:\/\/dorabash.in\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2063,8 +2023,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 65,
       "categories": [
         "website",
         "anime"
@@ -2073,22 +2031,23 @@
         "AnimeMovie",
         "Anime",
         "Cartoon"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 65
     },
     {
       "id": "site-e778fbf0437bd08b",
       "name": "Fibwatch",
-      "url": "https://f.pondit.xyz",
-      "currentUrl": "https://f.pondit.xyz",
+      "url": "https:\/\/f.pondit.xyz",
+      "currentUrl": "https:\/\/f.pondit.xyz",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://f.pondit.xyz/favicon.ico",
+      "icon": "https:\/\/f.pondit.xyz\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "movie",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2098,26 +2057,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 66,
       "categories": [
         "movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 66
     },
     {
       "id": "site-e4d4a803a2f0b078",
       "name": "Film4K",
-      "url": "https://fiml4k.fun",
-      "currentUrl": "https://fiml4k.fun",
+      "url": "https:\/\/fiml4k.fun",
+      "currentUrl": "https:\/\/fiml4k.fun",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://fiml4k.fun/favicon.ico",
+      "icon": "https:\/\/fiml4k.fun\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "movie",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2127,26 +2085,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 67,
       "categories": [
         "movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 67
     },
     {
       "id": "site-8acb1375ff12fc9d",
       "name": "Goojara",
-      "url": "https://goojara.to",
-      "currentUrl": "https://goojara.to",
+      "url": "https:\/\/goojara.to",
+      "currentUrl": "https:\/\/goojara.to",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://goojara.to/favicon.ico",
+      "icon": "https:\/\/goojara.to\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "movie",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2156,8 +2113,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 68,
       "categories": [
         "movie",
         "series"
@@ -2165,22 +2120,23 @@
       "tvTypes": [
         "Movie",
         "TvSeries"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 68
     },
     {
       "id": "site-ad21429a0ca502fe",
       "name": "Gotaku",
-      "url": "https://gotaku.to",
-      "currentUrl": "https://gotaku.to",
+      "url": "https:\/\/gotaku.to",
+      "currentUrl": "https:\/\/gotaku.to",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://gotaku.to/favicon.ico",
+      "icon": "https:\/\/gotaku.to\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "anime",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2190,8 +2146,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 69,
       "categories": [
         "anime"
       ],
@@ -2199,22 +2153,23 @@
         "Anime",
         "AnimeMovie",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 69
     },
     {
       "id": "site-2e9d269ae89ef63a",
       "name": "HiAnime",
-      "url": "https://hianime.at",
-      "currentUrl": "https://hianime.at",
+      "url": "https:\/\/hianime.at",
+      "currentUrl": "https:\/\/hianime.at",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://hianime.at/favicon.ico",
+      "icon": "https:\/\/hianime.at\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "anime",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2224,30 +2179,29 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 70,
       "categories": [
         "anime"
       ],
       "tvTypes": [
         "Anime",
         "OVA"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 70
     },
     {
       "id": "site-43be3cf46f201ff7",
       "name": "XDMovies",
-      "url": "https://huh.xdmovies.wtf",
-      "currentUrl": "https://huh.xdmovies.wtf",
+      "url": "https:\/\/huh.xdmovies.wtf",
+      "currentUrl": "https:\/\/huh.xdmovies.wtf",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://huh.xdmovies.wtf/favicon.ico",
+      "icon": "https:\/\/huh.xdmovies.wtf\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "movie",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2257,26 +2211,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 71,
       "categories": [
         "movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 71
     },
     {
       "id": "site-059bbacbd8fd6fdd",
       "name": "Kartoons",
-      "url": "https://kartoons.me",
-      "currentUrl": "https://kartoons.me",
+      "url": "https:\/\/kartoons.me",
+      "currentUrl": "https:\/\/kartoons.me",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://kartoons.me/favicon.ico",
+      "icon": "https:\/\/kartoons.me\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2286,26 +2239,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 72,
       "categories": [
         "website"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 72
     },
     {
       "id": "site-cde078dddd1b7897",
       "name": "Kimera",
-      "url": "https://kimeraweb.com",
-      "currentUrl": "https://kimeraweb.com",
+      "url": "https:\/\/kimeraweb.com",
+      "currentUrl": "https:\/\/kimeraweb.com",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://kimeraweb.com/favicon.ico",
+      "icon": "https:\/\/kimeraweb.com\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2315,8 +2267,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 73,
       "categories": [
         "website",
         "movie",
@@ -2329,22 +2279,23 @@
         "TvSeries",
         "Anime",
         "AsianDrama"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 73
     },
     {
       "id": "site-824c14fce8a3e735",
       "name": "KisskhProvider",
-      "url": "https://kisskh.co",
-      "currentUrl": "https://kisskh.co",
+      "url": "https:\/\/kisskh.co",
+      "currentUrl": "https:\/\/kisskh.co",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://kisskh.co/favicon.ico",
+      "icon": "https:\/\/kisskh.co\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2354,8 +2305,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 74,
       "categories": [
         "website",
         "drama",
@@ -2368,22 +2317,23 @@
         "TvSeries",
         "Anime",
         "Movie"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 74
     },
     {
       "id": "site-31cc80c68c2ab94d",
       "name": "Latanime",
-      "url": "https://latanime.org",
-      "currentUrl": "https://latanime.org",
+      "url": "https:\/\/latanime.org",
+      "currentUrl": "https:\/\/latanime.org",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://latanime.org/favicon.ico",
+      "icon": "https:\/\/latanime.org\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2393,26 +2343,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 75,
       "categories": [
         "website"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 75
     },
     {
       "id": "site-b05d9d3e5e8b831d",
       "name": "MovieNestBD",
-      "url": "https://movienestbd.best",
-      "currentUrl": "https://movienestbd.best",
+      "url": "https:\/\/movienestbd.best",
+      "currentUrl": "https:\/\/movienestbd.best",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://movienestbd.best/favicon.ico",
+      "icon": "https:\/\/movienestbd.best\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2422,8 +2371,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 76,
       "categories": [
         "website",
         "movie",
@@ -2434,22 +2381,23 @@
         "Movie",
         "TvSeries",
         "Anime"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 76
     },
     {
       "id": "site-72bb54a027ea7b9e",
       "name": "ObejrzyjTo",
-      "url": "https://obejrzyj.to",
-      "currentUrl": "https://obejrzyj.to",
+      "url": "https:\/\/obejrzyj.to",
+      "currentUrl": "https:\/\/obejrzyj.to",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://obejrzyj.to/favicon.ico",
+      "icon": "https:\/\/obejrzyj.to\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2459,26 +2407,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 77,
       "categories": [
         "website"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 77
     },
     {
       "id": "site-a4eca732d6cfb158",
       "name": "OneTouchTV",
-      "url": "https://onetouchtv.xyz",
-      "currentUrl": "https://onetouchtv.xyz",
+      "url": "https:\/\/onetouchtv.xyz",
+      "currentUrl": "https:\/\/onetouchtv.xyz",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://onetouchtv.xyz/favicon.ico",
+      "icon": "https:\/\/onetouchtv.xyz\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2488,8 +2435,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 78,
       "categories": [
         "website",
         "movie",
@@ -2499,22 +2444,23 @@
       "tvTypes": [
         "AsianDrama",
         "TvSeries"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 78
     },
     {
       "id": "site-82cea1950b1227da",
       "name": "Pinoymoviepedia",
-      "url": "https://pinoymoviepedia.ru",
-      "currentUrl": "https://pinoymoviepedia.ru",
+      "url": "https:\/\/pinoymoviepedia.ru",
+      "currentUrl": "https:\/\/pinoymoviepedia.ru",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://pinoymoviepedia.ru/favicon.ico",
+      "icon": "https:\/\/pinoymoviepedia.ru\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": true,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2524,8 +2470,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 79,
       "categories": [
         "website",
         "adult"
@@ -2533,22 +2477,23 @@
       "tvTypes": [
         "Movie",
         "TvSeries"
-      ]
+      ],
+      "visible": true,
+      "adult": true,
+      "order": 79
     },
     {
       "id": "site-f6603412d6519d3c",
       "name": "Reanime",
-      "url": "https://reanime.to",
-      "currentUrl": "https://reanime.to",
+      "url": "https:\/\/reanime.to",
+      "currentUrl": "https:\/\/reanime.to",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://reanime.to/favicon.ico",
+      "icon": "https:\/\/reanime.to\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "anime",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2558,26 +2503,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 80,
       "categories": [
         "anime"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 80
     },
     {
       "id": "site-fa169ce2e9041115",
       "name": "SuperStream",
-      "url": "https://showbox.media",
-      "currentUrl": "https://showbox.media",
+      "url": "https:\/\/showbox.media",
+      "currentUrl": "https:\/\/showbox.media",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://showbox.media/favicon.ico",
+      "icon": "https:\/\/showbox.media\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2587,26 +2531,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 81,
       "categories": [
         "website"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 81
     },
     {
       "id": "site-a3b1964c0b849eb1",
       "name": "ToonHub",
-      "url": "https://toonhub4u.co",
-      "currentUrl": "https://toonhub4u.co",
+      "url": "https:\/\/toonhub4u.co",
+      "currentUrl": "https:\/\/toonhub4u.co",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://toonhub4u.co/favicon.ico",
+      "icon": "https:\/\/toonhub4u.co\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2616,26 +2559,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 82,
       "categories": [
         "website"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 82
     },
     {
       "id": "site-cba6f168e8741cf8",
       "name": "ToonTales",
-      "url": "https://toontales.net",
-      "currentUrl": "https://toontales.net",
+      "url": "https:\/\/toontales.net",
+      "currentUrl": "https:\/\/toontales.net",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://toontales.net/favicon.ico",
+      "icon": "https:\/\/toontales.net\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2645,26 +2587,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 83,
       "categories": [
         "website"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 83
     },
     {
       "id": "site-3f64825847fa2800",
       "name": "Topcartoons",
-      "url": "https://topcartoons.tv",
-      "currentUrl": "https://topcartoons.tv",
+      "url": "https:\/\/topcartoons.tv",
+      "currentUrl": "https:\/\/topcartoons.tv",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://topcartoons.tv/favicon.ico",
+      "icon": "https:\/\/topcartoons.tv\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2674,26 +2615,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 84,
       "categories": [
         "website"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 84
     },
     {
       "id": "site-95909c8cd023ea17",
       "name": "Topstreamfilm",
-      "url": "https://topstreamfilm.live",
-      "currentUrl": "https://topstreamfilm.live",
+      "url": "https:\/\/topstreamfilm.live",
+      "currentUrl": "https:\/\/topstreamfilm.live",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://topstreamfilm.live/favicon.ico",
+      "icon": "https:\/\/topstreamfilm.live\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2703,26 +2643,25 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 85,
       "categories": [
         "website"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 85
     },
     {
       "id": "site-145a6917586b1f80",
       "name": "Pencurimovie",
-      "url": "https://ww192.pencurimoviesubmalay.motorcycles",
-      "currentUrl": "https://ww192.pencurimoviesubmalay.motorcycles",
+      "url": "https:\/\/ww192.pencurimoviesubmalay.motorcycles",
+      "currentUrl": "https:\/\/ww192.pencurimoviesubmalay.motorcycles",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://ww192.pencurimoviesubmalay.motorcycles/favicon.ico",
+      "icon": "https:\/\/ww192.pencurimoviesubmalay.motorcycles\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2732,8 +2671,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 86,
       "categories": [
         "website",
         "movie",
@@ -2742,22 +2679,23 @@
       "tvTypes": [
         "Movie",
         "TvSeries"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 86
     },
     {
       "id": "site-f96736163f9f2a61",
       "name": "Pencurimovie",
-      "url": "https://ww21.pencurimovie.sbs",
-      "currentUrl": "https://ww21.pencurimovie.sbs",
+      "url": "https:\/\/ww21.pencurimovie.sbs",
+      "currentUrl": "https:\/\/ww21.pencurimovie.sbs",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://ww21.pencurimovie.sbs/favicon.ico",
+      "icon": "https:\/\/ww21.pencurimovie.sbs\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2767,8 +2705,6 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 87,
       "categories": [
         "website",
         "movie",
@@ -2777,22 +2713,23 @@
       "tvTypes": [
         "Movie",
         "TvSeries"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 87
     },
     {
       "id": "site-5d3ee6992682b059",
       "name": "ZDKSerials",
-      "url": "https://zdkserials.site",
-      "currentUrl": "https://zdkserials.site",
+      "url": "https:\/\/zdkserials.site",
+      "currentUrl": "https:\/\/zdkserials.site",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://zdkserials.site/favicon.ico",
+      "icon": "https:\/\/zdkserials.site\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "website",
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2802,24 +2739,24 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 88,
       "categories": [
         "website",
         "series"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 88
     },
     {
       "id": "site-6598a853467afca6",
       "name": "cgvindo",
-      "url": "https://cgvindo2.cv/",
-      "currentUrl": "https://cgvindo2.cv/",
+      "url": "https:\/\/cgvindo2.cv\/",
+      "currentUrl": "https:\/\/cgvindo2.cv\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://cgvindo2.cv/favicon.ico",
+      "icon": "https:\/\/cgvindo2.cv\/favicon.ico",
       "description": "",
       "category": "movie",
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -2831,21 +2768,22 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
-      "visible": true,
-      "order": 89,
       "categories": [
         "movie",
         "series"
-      ]
+      ],
+      "visible": true,
+      "adult": false,
+      "order": 89
     },
     {
       "id": "site-dfd4cee3ab5f3ec0",
       "name": "Ngefilm",
-      "url": "https://new39.ngefilm.site",
-      "currentUrl": "https://new39.ngefilm.site",
+      "url": "https:\/\/new39.ngefilm.site",
+      "currentUrl": "https:\/\/new39.ngefilm.site",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://new39.ngefilm.site/favicon.ico",
+      "icon": "https:\/\/new39.ngefilm.site\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "drama",
       "categories": [
@@ -2858,10 +2796,8 @@
         "TvSeries",
         "Movie"
       ],
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2872,16 +2808,17 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 90
     },
     {
       "id": "site-987be07e9d0bf135",
       "name": "Dubbindo",
-      "url": "https://www.dubbindo.site",
-      "currentUrl": "https://www.dubbindo.site",
+      "url": "https:\/\/www.dubbindo.site",
+      "currentUrl": "https:\/\/www.dubbindo.site",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.dubbindo.site/favicon.ico",
+      "icon": "https:\/\/www.dubbindo.site\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "series",
       "categories": [
@@ -2896,10 +2833,8 @@
         "Cartoon",
         "Anime"
       ],
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2910,16 +2845,17 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 91
     },
     {
       "id": "site-a0fc3ef8d6323a8d",
       "name": "AniPm",
-      "url": "https://ani.pm/",
-      "currentUrl": "https://ani.pm/",
+      "url": "https:\/\/ani.pm\/",
+      "currentUrl": "https:\/\/ani.pm\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://ani.pm/favicon.ico",
+      "icon": "https:\/\/ani.pm\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "anime",
       "categories": [
@@ -2930,10 +2866,8 @@
         "AnimeMovie",
         "OVA"
       ],
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2944,16 +2878,17 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 92
     },
     {
       "id": "site-295e49e2cd9e3ff0",
       "name": "Anikage",
-      "url": "https://anikage.cc/",
-      "currentUrl": "https://anikage.cc/",
+      "url": "https:\/\/anikage.cc\/",
+      "currentUrl": "https:\/\/anikage.cc\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://anikage.cc/favicon.ico",
+      "icon": "https:\/\/anikage.cc\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "anime",
       "categories": [
@@ -2964,10 +2899,8 @@
         "Anime",
         "OVA"
       ],
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -2978,16 +2911,17 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 93
     },
     {
       "id": "site-c2c1175a91ae0eb9",
       "name": "Animexin",
-      "url": "https://animexin.dev/",
-      "currentUrl": "https://animexin.dev/",
+      "url": "https:\/\/animexin.dev\/",
+      "currentUrl": "https:\/\/animexin.dev\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://animexin.dev/favicon.ico",
+      "icon": "https:\/\/animexin.dev\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "anime",
       "categories": [
@@ -2999,10 +2933,8 @@
         "Anime",
         "Cartoon"
       ],
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -3013,16 +2945,17 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 94
     },
     {
       "id": "site-8272e644b59d542a",
       "name": "AniSnatch",
-      "url": "https://anisnatch.to/",
-      "currentUrl": "https://anisnatch.to/",
+      "url": "https:\/\/anisnatch.to\/",
+      "currentUrl": "https:\/\/anisnatch.to\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://anisnatch.to/favicon.ico",
+      "icon": "https:\/\/anisnatch.to\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "anime",
       "categories": [
@@ -3033,10 +2966,8 @@
         "AnimeMovie",
         "OVA"
       ],
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -3047,16 +2978,17 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 95
     },
     {
       "id": "site-963f5ec4c0d543eb",
       "name": "StreamPlay",
-      "url": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
-      "currentUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
+      "url": "https:\/\/i3.wp.com\/yt3.googleusercontent.com\/ytc\/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
+      "currentUrl": "https:\/\/i3.wp.com\/yt3.googleusercontent.com\/ytc\/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://i3.wp.com/favicon.ico",
+      "icon": "https:\/\/i3.wp.com\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "drama",
       "categories": [
@@ -3074,10 +3006,8 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -3088,16 +3018,17 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 96
     },
     {
       "id": "site-d19fbadf3f85e20d",
       "name": "XonProvider",
-      "url": "https://play-lh.googleusercontent.com/zVq_wAus2snoO-ggyI6IomlsCzfybAozQOGYpBrv71r1--rOYOYWsr_N7DWwVp9t7ro=s248-rw",
-      "currentUrl": "https://play-lh.googleusercontent.com/zVq_wAus2snoO-ggyI6IomlsCzfybAozQOGYpBrv71r1--rOYOYWsr_N7DWwVp9t7ro=s248-rw",
+      "url": "https:\/\/play-lh.googleusercontent.com\/zVq_wAus2snoO-ggyI6IomlsCzfybAozQOGYpBrv71r1--rOYOYWsr_N7DWwVp9t7ro=s248-rw",
+      "currentUrl": "https:\/\/play-lh.googleusercontent.com\/zVq_wAus2snoO-ggyI6IomlsCzfybAozQOGYpBrv71r1--rOYOYWsr_N7DWwVp9t7ro=s248-rw",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://play-lh.googleusercontent.com/favicon.ico",
+      "icon": "https:\/\/play-lh.googleusercontent.com\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "series",
       "categories": [
@@ -3110,10 +3041,8 @@
         "Movie",
         "Anime"
       ],
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -3124,16 +3053,17 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 97
     },
     {
       "id": "site-6ab07905c26ed2f1",
       "name": "SuperStream",
-      "url": "https://www.showbox.media",
-      "currentUrl": "https://www.showbox.media",
+      "url": "https:\/\/www.showbox.media",
+      "currentUrl": "https:\/\/www.showbox.media",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.showbox.media/favicon.ico",
+      "icon": "https:\/\/www.showbox.media\/favicon.ico",
       "description": "Diimpor dari metadata Cloudstream",
       "category": "drama",
       "categories": [
@@ -3151,10 +3081,8 @@
         "Cartoon",
         "AnimeMovie"
       ],
-      "adult": false,
       "tags": [
-        "custom",
-        "cloudstream"
+        "custom · cloudstream"
       ],
       "aliases": [],
       "autoUpdate": true,
@@ -3165,23 +3093,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 98
     },
     {
       "id": "site-61b3fdb7f3e7705d",
       "name": "Filmlokal",
-      "url": "https://94.26.35.65/",
-      "currentUrl": "https://94.26.35.65/",
+      "url": "https:\/\/94.26.35.65\/",
+      "currentUrl": "https:\/\/94.26.35.65\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://94.26.35.65/favicon.ico",
+      "icon": "https:\/\/94.26.35.65\/favicon.ico",
       "description": "",
       "category": "movie",
       "categories": [
         "movie",
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3194,16 +3122,17 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 99
     },
     {
       "id": "site-c9bacc371dc6a430",
       "name": "www.viu.com",
-      "url": "https://www.viu.com/ott/id",
-      "currentUrl": "https://www.viu.com/ott/id",
+      "url": "https:\/\/www.viu.com\/ott\/id",
+      "currentUrl": "https:\/\/www.viu.com\/ott\/id",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.viu.com/favicon.ico",
+      "icon": "https:\/\/www.viu.com\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
@@ -3212,7 +3141,6 @@
         "series",
         "drama"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -3225,23 +3153,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 100
     },
     {
       "id": "site-1d696da5f70b8bb0",
       "name": "erodrama.com",
-      "url": "https://erodrama.com/en/",
-      "currentUrl": "https://erodrama.com/en/",
+      "url": "https:\/\/erodrama.com\/en\/",
+      "currentUrl": "https:\/\/erodrama.com\/en\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://erodrama.com/favicon.ico",
+      "icon": "https:\/\/erodrama.com\/favicon.ico",
       "description": "",
       "category": "drama",
       "categories": [
         "drama",
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3254,23 +3182,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 101
     },
     {
       "id": "site-122aba7854e47b87",
       "name": "shorttv01.com",
-      "url": "https://shorttv01.com/",
-      "currentUrl": "https://shorttv01.com/",
+      "url": "https:\/\/shorttv01.com\/",
+      "currentUrl": "https:\/\/shorttv01.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://shorttv01.com/favicon.ico",
+      "icon": "https:\/\/shorttv01.com\/favicon.ico",
       "description": "",
       "category": "drama",
       "categories": [
         "drama",
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3283,23 +3211,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 102
     },
     {
       "id": "site-968e91e0452c9af9",
       "name": "shorts.red",
-      "url": "https://shorts.red/",
-      "currentUrl": "https://shorts.red/",
+      "url": "https:\/\/shorts.red\/",
+      "currentUrl": "https:\/\/shorts.red\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://shorts.red/favicon.ico",
+      "icon": "https:\/\/shorts.red\/favicon.ico",
       "description": "",
       "category": "drama",
       "categories": [
         "drama",
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3312,22 +3240,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 103
     },
     {
       "id": "site-8f3b894e615e76f6",
       "name": "omg.porn",
-      "url": "https://www.omg.porn/",
-      "currentUrl": "https://www.omg.porn/",
+      "url": "https:\/\/www.omg.porn\/",
+      "currentUrl": "https:\/\/www.omg.porn\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.omg.porn/favicon.ico",
+      "icon": "https:\/\/www.omg.porn\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3340,22 +3268,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 104
     },
     {
       "id": "site-595d0891d2a7dc34",
       "name": "porntasia.app",
-      "url": "https://porntasia.app/videos/list/AI?tag_id=1367",
-      "currentUrl": "https://porntasia.app/videos/list/AI?tag_id=1367",
+      "url": "https:\/\/porntasia.app\/videos\/list\/AI?tag_id=1367",
+      "currentUrl": "https:\/\/porntasia.app\/videos\/list\/AI?tag_id=1367",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://porntasia.app/favicon.ico",
+      "icon": "https:\/\/porntasia.app\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3368,22 +3296,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 105
     },
     {
       "id": "site-6a5fffa5cc69d4ac",
       "name": "huangguoac.com",
-      "url": "https://huangguoac.com/",
-      "currentUrl": "https://huangguoac.com/",
+      "url": "https:\/\/huangguoac.com\/",
+      "currentUrl": "https:\/\/huangguoac.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://huangguoac.com/favicon.ico",
+      "icon": "https:\/\/huangguoac.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3396,22 +3324,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 106
     },
     {
       "id": "site-8297534dfa2f2d3f",
       "name": "aihuangdou.com",
-      "url": "https://aihuangdou.com/",
-      "currentUrl": "https://aihuangdou.com/",
+      "url": "https:\/\/aihuangdou.com\/",
+      "currentUrl": "https:\/\/aihuangdou.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://aihuangdou.com/favicon.ico",
+      "icon": "https:\/\/aihuangdou.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3424,22 +3352,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 107
     },
     {
       "id": "site-1f8cc3f90c476bd3",
       "name": "runkoochina.com",
-      "url": "https://www.runkoochina.com/",
-      "currentUrl": "https://www.runkoochina.com/",
+      "url": "https:\/\/www.runkoochina.com\/",
+      "currentUrl": "https:\/\/www.runkoochina.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.runkoochina.com/favicon.ico",
+      "icon": "https:\/\/www.runkoochina.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3452,22 +3380,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 108
     },
     {
       "id": "site-911f33bd58796e2e",
       "name": "yeguodjw.com",
-      "url": "https://yeguodjw.com/",
-      "currentUrl": "https://yeguodjw.com/",
+      "url": "https:\/\/yeguodjw.com\/",
+      "currentUrl": "https:\/\/yeguodjw.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://yeguodjw.com/favicon.ico",
+      "icon": "https:\/\/yeguodjw.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3480,22 +3408,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 109
     },
     {
       "id": "site-c6bf2a3109a65299",
       "name": "51dj1.net",
-      "url": "https://51dj1.net/",
-      "currentUrl": "https://51dj1.net/",
+      "url": "https:\/\/51dj1.net\/",
+      "currentUrl": "https:\/\/51dj1.net\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://51dj1.net/favicon.ico",
+      "icon": "https:\/\/51dj1.net\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3508,22 +3436,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 110
     },
     {
       "id": "site-abee2a0d530aafe5",
       "name": "huangguomv.com",
-      "url": "https://huangguomv.com/en",
-      "currentUrl": "https://huangguomv.com/en",
+      "url": "https:\/\/huangguomv.com\/en",
+      "currentUrl": "https:\/\/huangguomv.com\/en",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://huangguomv.com/favicon.ico",
+      "icon": "https:\/\/huangguomv.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3536,22 +3464,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 111
     },
     {
       "id": "site-81460205e8fc5d68",
       "name": "lvguodj.com",
-      "url": "https://www.lvguodj.com/",
-      "currentUrl": "https://www.lvguodj.com/",
+      "url": "https:\/\/www.lvguodj.com\/",
+      "currentUrl": "https:\/\/www.lvguodj.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.lvguodj.com/favicon.ico",
+      "icon": "https:\/\/www.lvguodj.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3564,22 +3492,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 112
     },
     {
       "id": "site-39a149c4b9158b75",
       "name": "tangbu.re",
-      "url": "https://tangbu.re/",
-      "currentUrl": "https://tangbu.re/",
+      "url": "https:\/\/tangbu.re\/",
+      "currentUrl": "https:\/\/tangbu.re\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://tangbu.re/favicon.ico",
+      "icon": "https:\/\/tangbu.re\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3592,22 +3520,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 113
     },
     {
       "id": "site-cf5515d304778d81",
       "name": "kongbokep.com",
-      "url": "https://www.kongbokep.com/",
-      "currentUrl": "https://www.kongbokep.com/",
+      "url": "https:\/\/www.kongbokep.com\/",
+      "currentUrl": "https:\/\/www.kongbokep.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.kongbokep.com/favicon.ico",
+      "icon": "https:\/\/www.kongbokep.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3620,22 +3548,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 114
     },
     {
       "id": "site-d706d12cc6e4a46e",
       "name": "bunkr.cr",
-      "url": "https://bunkr.cr/a/BjGYhNtZ",
-      "currentUrl": "https://bunkr.cr/a/BjGYhNtZ",
+      "url": "https:\/\/bunkr.cr\/a\/BjGYhNtZ",
+      "currentUrl": "https:\/\/bunkr.cr\/a\/BjGYhNtZ",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://bunkr.cr/favicon.ico",
+      "icon": "https:\/\/bunkr.cr\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3648,22 +3576,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 115
     },
     {
       "id": "site-d5ed5b8ccfdbcbcd",
       "name": "rajabokep.vu",
-      "url": "https://rajabokep.vu/",
-      "currentUrl": "https://rajabokep.vu/",
+      "url": "https:\/\/rajabokep.vu\/",
+      "currentUrl": "https:\/\/rajabokep.vu\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://rajabokep.vu/favicon.ico",
+      "icon": "https:\/\/rajabokep.vu\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3676,22 +3604,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 116
     },
     {
       "id": "site-5885846538db4ddf",
       "name": "virtuavixen.com",
-      "url": "https://virtuavixen.com/",
-      "currentUrl": "https://virtuavixen.com/",
+      "url": "https:\/\/virtuavixen.com\/",
+      "currentUrl": "https:\/\/virtuavixen.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://virtuavixen.com/favicon.ico",
+      "icon": "https:\/\/virtuavixen.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3704,22 +3632,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 117
     },
     {
       "id": "site-9eb4e1e0cb9ae393",
       "name": "nextporn.com",
-      "url": "https://nextporn.com/id/",
-      "currentUrl": "https://nextporn.com/id/",
+      "url": "https:\/\/nextporn.com\/id\/",
+      "currentUrl": "https:\/\/nextporn.com\/id\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://nextporn.com/favicon.ico",
+      "icon": "https:\/\/nextporn.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3732,22 +3660,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 118
     },
     {
       "id": "site-4b61ab88836ef138",
       "name": "aiobokep.com",
-      "url": "https://aiobokep.com/",
-      "currentUrl": "https://aiobokep.com/",
+      "url": "https:\/\/aiobokep.com\/",
+      "currentUrl": "https:\/\/aiobokep.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://aiobokep.com/favicon.ico",
+      "icon": "https:\/\/aiobokep.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3760,22 +3688,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 119
     },
     {
       "id": "site-c530c358000eba55",
       "name": "sexcelebrity.org",
-      "url": "https://sexcelebrity.org/",
-      "currentUrl": "https://sexcelebrity.org/",
+      "url": "https:\/\/sexcelebrity.org\/",
+      "currentUrl": "https:\/\/sexcelebrity.org\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://sexcelebrity.org/favicon.ico",
+      "icon": "https:\/\/sexcelebrity.org\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3788,22 +3716,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 120
     },
     {
       "id": "site-5152b9b05f2b82b2",
       "name": "justporn.org",
-      "url": "https://justporn.org/",
-      "currentUrl": "https://justporn.org/",
+      "url": "https:\/\/justporn.org\/",
+      "currentUrl": "https:\/\/justporn.org\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://justporn.org/favicon.ico",
+      "icon": "https:\/\/justporn.org\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3816,22 +3744,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 121
     },
     {
       "id": "site-a5188b7ef2dea699",
       "name": "lingbokep.com",
-      "url": "https://lingbokep.com/",
-      "currentUrl": "https://lingbokep.com/",
+      "url": "https:\/\/lingbokep.com\/",
+      "currentUrl": "https:\/\/lingbokep.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://lingbokep.com/favicon.ico",
+      "icon": "https:\/\/lingbokep.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3844,22 +3772,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 122
     },
     {
       "id": "site-4262b250d56d3c7f",
       "name": "pasarbokep.co",
-      "url": "https://pasarbokep.co/",
-      "currentUrl": "https://pasarbokep.co/",
+      "url": "https:\/\/pasarbokep.co\/",
+      "currentUrl": "https:\/\/pasarbokep.co\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://pasarbokep.co/favicon.ico",
+      "icon": "https:\/\/pasarbokep.co\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3872,22 +3800,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 123
     },
     {
       "id": "site-095d9dede8ce6113",
       "name": "en8.pornhd8k.me",
-      "url": "https://en8.pornhd8k.me/",
-      "currentUrl": "https://en8.pornhd8k.me/",
+      "url": "https:\/\/en8.pornhd8k.me\/",
+      "currentUrl": "https:\/\/en8.pornhd8k.me\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://en8.pornhd8k.me/favicon.ico",
+      "icon": "https:\/\/en8.pornhd8k.me\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3900,22 +3828,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 124
     },
     {
       "id": "site-2b39041021916f1d",
       "name": "beeg.com",
-      "url": "https://beeg.com/",
-      "currentUrl": "https://beeg.com/",
+      "url": "https:\/\/beeg.com\/",
+      "currentUrl": "https:\/\/beeg.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://beeg.com/favicon.ico",
+      "icon": "https:\/\/beeg.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3928,22 +3856,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 125
     },
     {
       "id": "site-f4fb66db8b99ceb4",
       "name": "beeg.diy",
-      "url": "https://beeg.diy/",
-      "currentUrl": "https://beeg.diy/",
+      "url": "https:\/\/beeg.diy\/",
+      "currentUrl": "https:\/\/beeg.diy\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://beeg.diy/favicon.ico",
+      "icon": "https:\/\/beeg.diy\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -3956,23 +3884,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 126
     },
     {
       "id": "site-c228ab9ed0300a7c",
       "name": "novahd.cc",
-      "url": "https://novahd.cc/",
-      "currentUrl": "https://novahd.cc/",
+      "url": "https:\/\/novahd.cc\/",
+      "currentUrl": "https:\/\/novahd.cc\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://novahd.cc/favicon.ico",
+      "icon": "https:\/\/novahd.cc\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "movie"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -3985,23 +3913,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 127
     },
     {
       "id": "site-9f59658a4b87f0f0",
       "name": "allflix.org",
-      "url": "https://allflix.org/",
-      "currentUrl": "https://allflix.org/",
+      "url": "https:\/\/allflix.org\/",
+      "currentUrl": "https:\/\/allflix.org\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://allflix.org/favicon.ico",
+      "icon": "https:\/\/allflix.org\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "movie"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4014,23 +3942,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 128
     },
     {
       "id": "site-36f2e48714af5619",
       "name": "fboxtv.bz",
-      "url": "https://fboxtv.bz/",
-      "currentUrl": "https://fboxtv.bz/",
+      "url": "https:\/\/fboxtv.bz\/",
+      "currentUrl": "https:\/\/fboxtv.bz\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://fboxtv.bz/favicon.ico",
+      "icon": "https:\/\/fboxtv.bz\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "movie"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4043,23 +3971,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 129
     },
     {
       "id": "site-66badc5b9267697e",
       "name": "bingebang.watch",
-      "url": "https://bingebang.watch/",
-      "currentUrl": "https://bingebang.watch/",
+      "url": "https:\/\/bingebang.watch\/",
+      "currentUrl": "https:\/\/bingebang.watch\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://bingebang.watch/favicon.ico",
+      "icon": "https:\/\/bingebang.watch\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "movie"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4072,23 +4000,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 130
     },
     {
       "id": "site-5ec5876c15554148",
       "name": "bestfreestreaming.org",
-      "url": "https://www.bestfreestreaming.org/sites/movies",
-      "currentUrl": "https://www.bestfreestreaming.org/sites/movies",
+      "url": "https:\/\/www.bestfreestreaming.org\/sites\/movies",
+      "currentUrl": "https:\/\/www.bestfreestreaming.org\/sites\/movies",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.bestfreestreaming.org/favicon.ico",
+      "icon": "https:\/\/www.bestfreestreaming.org\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "movie"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4101,23 +4029,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 131
     },
     {
       "id": "site-c6bb85b79c2e0c0a",
       "name": "daoban.lol",
-      "url": "https://daoban.lol/",
-      "currentUrl": "https://daoban.lol/",
+      "url": "https:\/\/daoban.lol\/",
+      "currentUrl": "https:\/\/daoban.lol\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://daoban.lol/favicon.ico",
+      "icon": "https:\/\/daoban.lol\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "movie"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4130,23 +4058,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 132
     },
     {
       "id": "site-fcb189ae4f6c89bf",
       "name": "shuttletv.pk",
-      "url": "https://shuttletv.pk/",
-      "currentUrl": "https://shuttletv.pk/",
+      "url": "https:\/\/shuttletv.pk\/",
+      "currentUrl": "https:\/\/shuttletv.pk\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://shuttletv.pk/favicon.ico",
+      "icon": "https:\/\/shuttletv.pk\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "movie"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4159,23 +4087,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 133
     },
     {
       "id": "site-a6cc7eb5444eb693",
       "name": "cno.to",
-      "url": "https://cno.to/",
-      "currentUrl": "https://cno.to/",
+      "url": "https:\/\/cno.to\/",
+      "currentUrl": "https:\/\/cno.to\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://cno.to/favicon.ico",
+      "icon": "https:\/\/cno.to\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "movie"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4188,23 +4116,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 134
     },
     {
       "id": "site-2f0ab3cda18ef247",
       "name": "kissbae.com",
-      "url": "https://kissbae.com/",
-      "currentUrl": "https://kissbae.com/",
+      "url": "https:\/\/kissbae.com\/",
+      "currentUrl": "https:\/\/kissbae.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://kissbae.com/favicon.ico",
+      "icon": "https:\/\/kissbae.com\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "drama"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4217,23 +4145,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 135
     },
     {
       "id": "site-5421f9420b246e94",
       "name": "asianc.id",
-      "url": "https://asianc.id/",
-      "currentUrl": "https://asianc.id/",
+      "url": "https:\/\/asianc.id\/",
+      "currentUrl": "https:\/\/asianc.id\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://asianc.id/favicon.ico",
+      "icon": "https:\/\/asianc.id\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "movie"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4246,23 +4174,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 136
     },
     {
       "id": "site-56a84b882eb89908",
       "name": "goplay.su",
-      "url": "https://goplay.su/",
-      "currentUrl": "https://goplay.su/",
+      "url": "https:\/\/goplay.su\/",
+      "currentUrl": "https:\/\/goplay.su\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://goplay.su/favicon.ico",
+      "icon": "https:\/\/goplay.su\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "movie"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4275,16 +4203,17 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 137
     },
     {
       "id": "site-9618bf4a11929f05",
       "name": "dramahq.tv",
-      "url": "https://dramahq.tv/",
-      "currentUrl": "https://dramahq.tv/",
+      "url": "https:\/\/dramahq.tv\/",
+      "currentUrl": "https:\/\/dramahq.tv\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://dramahq.tv/favicon.ico",
+      "icon": "https:\/\/dramahq.tv\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
@@ -4292,7 +4221,6 @@
         "series",
         "drama"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4305,22 +4233,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 138
     },
     {
       "id": "site-2b72b90ba1338440",
       "name": "javstory1.com",
-      "url": "https://javstory1.com/",
-      "currentUrl": "https://javstory1.com/",
+      "url": "https:\/\/javstory1.com\/",
+      "currentUrl": "https:\/\/javstory1.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://javstory1.com/favicon.ico",
+      "icon": "https:\/\/javstory1.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -4333,22 +4261,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 139
     },
     {
       "id": "site-ea0a164410f9d1b6",
       "name": "eporner.com",
-      "url": "https://www.eporner.com/cat/ai/SORT-top-weekly/",
-      "currentUrl": "https://www.eporner.com/cat/ai/SORT-top-weekly/",
+      "url": "https:\/\/www.eporner.com\/cat\/ai\/SORT-top-weekly\/",
+      "currentUrl": "https:\/\/www.eporner.com\/cat\/ai\/SORT-top-weekly\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.eporner.com/favicon.ico",
+      "icon": "https:\/\/www.eporner.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -4361,22 +4289,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 140
     },
     {
       "id": "site-03cb3cd1e46105f2",
       "name": "tiava.com",
-      "url": "https://www.tiava.com/",
-      "currentUrl": "https://www.tiava.com/",
+      "url": "https:\/\/www.tiava.com\/",
+      "currentUrl": "https:\/\/www.tiava.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.tiava.com/favicon.ico",
+      "icon": "https:\/\/www.tiava.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -4389,22 +4317,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 141
     },
     {
       "id": "site-867831c4e4cf294c",
       "name": "xxdbx.com",
-      "url": "https://xxdbx.com/",
-      "currentUrl": "https://xxdbx.com/",
+      "url": "https:\/\/xxdbx.com\/",
+      "currentUrl": "https:\/\/xxdbx.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://xxdbx.com/favicon.ico",
+      "icon": "https:\/\/xxdbx.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -4417,22 +4345,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 142
     },
     {
       "id": "site-9a3444afa6d745a3",
       "name": "topvid.tv",
-      "url": "https://topvid.tv/",
-      "currentUrl": "https://topvid.tv/",
+      "url": "https:\/\/topvid.tv\/",
+      "currentUrl": "https:\/\/topvid.tv\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://topvid.tv/favicon.ico",
+      "icon": "https:\/\/topvid.tv\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -4445,22 +4373,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 143
     },
     {
       "id": "site-c6cb53ba079f13ef",
       "name": "sxyprn.com",
-      "url": "https://www.sxyprn.com/",
-      "currentUrl": "https://www.sxyprn.com/",
+      "url": "https:\/\/www.sxyprn.com\/",
+      "currentUrl": "https:\/\/www.sxyprn.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.sxyprn.com/favicon.ico",
+      "icon": "https:\/\/www.sxyprn.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -4473,22 +4401,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 144
     },
     {
       "id": "site-7ce6c0941e39ff98",
       "name": "porner.xxx",
-      "url": "https://www.porner.xxx/",
-      "currentUrl": "https://www.porner.xxx/",
+      "url": "https:\/\/www.porner.xxx\/",
+      "currentUrl": "https:\/\/www.porner.xxx\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.porner.xxx/favicon.ico",
+      "icon": "https:\/\/www.porner.xxx\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -4501,22 +4429,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 145
     },
     {
       "id": "site-08b61611804f9b48",
       "name": "hdporner.me",
-      "url": "https://hdporner.me/",
-      "currentUrl": "https://hdporner.me/",
+      "url": "https:\/\/hdporner.me\/",
+      "currentUrl": "https:\/\/hdporner.me\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://hdporner.me/favicon.ico",
+      "icon": "https:\/\/hdporner.me\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -4529,22 +4457,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 146
     },
     {
       "id": "site-45d542e1efe830fb",
       "name": "familypornhd.com",
-      "url": "https://familypornhd.com/",
-      "currentUrl": "https://familypornhd.com/",
+      "url": "https:\/\/familypornhd.com\/",
+      "currentUrl": "https:\/\/familypornhd.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://familypornhd.com/favicon.ico",
+      "icon": "https:\/\/familypornhd.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -4557,22 +4485,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 147
     },
     {
       "id": "site-c5463c1b025f072c",
       "name": "fapgoat.com",
-      "url": "https://fapgoat.com/",
-      "currentUrl": "https://fapgoat.com/",
+      "url": "https:\/\/fapgoat.com\/",
+      "currentUrl": "https:\/\/fapgoat.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://fapgoat.com/favicon.ico",
+      "icon": "https:\/\/fapgoat.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -4585,22 +4513,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 148
     },
     {
       "id": "site-b7216139ca689883",
       "name": "en.paradisehill.cc",
-      "url": "https://en.paradisehill.cc/porn/",
-      "currentUrl": "https://en.paradisehill.cc/porn/",
+      "url": "https:\/\/en.paradisehill.cc\/porn\/",
+      "currentUrl": "https:\/\/en.paradisehill.cc\/porn\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://en.paradisehill.cc/favicon.ico",
+      "icon": "https:\/\/en.paradisehill.cc\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -4613,22 +4541,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 149
     },
     {
       "id": "site-5006817c045b1055",
       "name": "hitprn.net",
-      "url": "https://www.hitprn.net/category/hd-porn-videos/",
-      "currentUrl": "https://www.hitprn.net/category/hd-porn-videos/",
+      "url": "https:\/\/www.hitprn.net\/category\/hd-porn-videos\/",
+      "currentUrl": "https:\/\/www.hitprn.net\/category\/hd-porn-videos\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.hitprn.net/favicon.ico",
+      "icon": "https:\/\/www.hitprn.net\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -4641,22 +4569,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 150
     },
     {
       "id": "site-f21780824c54d616",
       "name": "jav.guru",
-      "url": "https://jav.guru/",
-      "currentUrl": "https://jav.guru/",
+      "url": "https:\/\/jav.guru\/",
+      "currentUrl": "https:\/\/jav.guru\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://jav.guru/favicon.ico",
+      "icon": "https:\/\/jav.guru\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": true,
       "tags": [
         "custom"
       ],
@@ -4669,23 +4597,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": true,
       "order": 151
     },
     {
       "id": "site-bc6062313442dc2d",
       "name": "anyshort.net",
-      "url": "https://anyshort.net/id/",
-      "currentUrl": "https://anyshort.net/id/",
+      "url": "https:\/\/anyshort.net\/id\/",
+      "currentUrl": "https:\/\/anyshort.net\/id\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://anyshort.net/favicon.ico",
+      "icon": "https:\/\/anyshort.net\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "drama"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4698,23 +4626,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 152
     },
     {
       "id": "site-1653230f5cf1d4bd",
       "name": "id.hdrama.net",
-      "url": "https://id.hdrama.net/",
-      "currentUrl": "https://id.hdrama.net/",
+      "url": "https:\/\/id.hdrama.net\/",
+      "currentUrl": "https:\/\/id.hdrama.net\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://id.hdrama.net/favicon.ico",
+      "icon": "https:\/\/id.hdrama.net\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "drama"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4727,23 +4655,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 153
     },
     {
       "id": "site-083ac392869ec308",
       "name": "v2.dramafren.org",
-      "url": "https://v2.dramafren.org/",
-      "currentUrl": "https://v2.dramafren.org/",
+      "url": "https:\/\/v2.dramafren.org\/",
+      "currentUrl": "https:\/\/v2.dramafren.org\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://v2.dramafren.org/favicon.ico",
+      "icon": "https:\/\/v2.dramafren.org\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "drama"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4756,22 +4684,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 154
     },
     {
       "id": "site-a1fb792e6e8ea6bb",
       "name": "xfree.com",
-      "url": "https://www.xfree.com/",
-      "currentUrl": "https://www.xfree.com/",
+      "url": "https:\/\/www.xfree.com\/",
+      "currentUrl": "https:\/\/www.xfree.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.xfree.com/favicon.ico",
+      "icon": "https:\/\/www.xfree.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4784,23 +4712,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 155
     },
     {
       "id": "site-e44e50116e098024",
       "name": "kiss18.vip",
-      "url": "https://kiss18.vip/",
-      "currentUrl": "https://kiss18.vip/",
+      "url": "https:\/\/kiss18.vip\/",
+      "currentUrl": "https:\/\/kiss18.vip\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://kiss18.vip/favicon.ico",
+      "icon": "https:\/\/kiss18.vip\/favicon.ico",
       "description": "",
       "category": "drama",
       "categories": [
         "drama",
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4813,22 +4741,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 156
     },
     {
       "id": "site-ed053c0e4ac3fb22",
       "name": "freedrama.ai",
-      "url": "https://freedrama.ai/en",
-      "currentUrl": "https://freedrama.ai/en",
+      "url": "https:\/\/freedrama.ai\/en",
+      "currentUrl": "https:\/\/freedrama.ai\/en",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://freedrama.ai/favicon.ico",
+      "icon": "https:\/\/freedrama.ai\/favicon.ico",
       "description": "",
       "category": "drama",
       "categories": [
         "drama"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4841,23 +4769,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 157
     },
     {
       "id": "site-061e448c742b2c27",
       "name": "pornsoap.com",
-      "url": "https://pornsoap.com/",
-      "currentUrl": "https://pornsoap.com/",
+      "url": "https:\/\/pornsoap.com\/",
+      "currentUrl": "https:\/\/pornsoap.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://pornsoap.com/favicon.ico",
+      "icon": "https:\/\/pornsoap.com\/favicon.ico",
       "description": "",
       "category": "drama",
       "categories": [
         "drama",
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4870,22 +4798,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 158
     },
     {
       "id": "site-af6dc356bc9d51ba",
       "name": "toonsfree.com",
-      "url": "https://toonsfree.com/space",
-      "currentUrl": "https://toonsfree.com/space",
+      "url": "https:\/\/toonsfree.com\/space",
+      "currentUrl": "https:\/\/toonsfree.com\/space",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://toonsfree.com/favicon.ico",
+      "icon": "https:\/\/toonsfree.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4898,22 +4826,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 159
     },
     {
       "id": "site-7f2c73b33827cf10",
       "name": "verticalshorts.ai",
-      "url": "https://verticalshorts.ai/",
-      "currentUrl": "https://verticalshorts.ai/",
+      "url": "https:\/\/verticalshorts.ai\/",
+      "currentUrl": "https:\/\/verticalshorts.ai\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://verticalshorts.ai/favicon.ico",
+      "icon": "https:\/\/verticalshorts.ai\/favicon.ico",
       "description": "",
       "category": "drama",
       "categories": [
         "drama"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4926,22 +4854,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 160
     },
     {
       "id": "site-8635ba10fd3e3d51",
       "name": "littlepervert.com",
-      "url": "https://littlepervert.com/en/",
-      "currentUrl": "https://littlepervert.com/en/",
+      "url": "https:\/\/littlepervert.com\/en\/",
+      "currentUrl": "https:\/\/littlepervert.com\/en\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://littlepervert.com/favicon.ico",
+      "icon": "https:\/\/littlepervert.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4954,23 +4882,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 161
     },
     {
       "id": "site-0be8ba80458c42f4",
       "name": "en.hdrama.net",
-      "url": "https://en.hdrama.net/",
-      "currentUrl": "https://en.hdrama.net/",
+      "url": "https:\/\/en.hdrama.net\/",
+      "currentUrl": "https:\/\/en.hdrama.net\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://en.hdrama.net/favicon.ico",
+      "icon": "https:\/\/en.hdrama.net\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "drama"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -4983,22 +4911,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 162
     },
     {
       "id": "site-158f10ce7ab50b72",
       "name": "xoxodrama.com",
-      "url": "https://xoxodrama.com/en",
-      "currentUrl": "https://xoxodrama.com/en",
+      "url": "https:\/\/xoxodrama.com\/en",
+      "currentUrl": "https:\/\/xoxodrama.com\/en",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://xoxodrama.com/favicon.ico",
+      "icon": "https:\/\/xoxodrama.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5011,22 +4939,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 163
     },
     {
       "id": "site-08dccad1b885c7c0",
       "name": "xdrama.stream",
-      "url": "https://xdrama.stream/index.php",
-      "currentUrl": "https://xdrama.stream/index.php",
+      "url": "https:\/\/xdrama.stream\/index.php",
+      "currentUrl": "https:\/\/xdrama.stream\/index.php",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://xdrama.stream/favicon.ico",
+      "icon": "https:\/\/xdrama.stream\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5039,22 +4967,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 164
     },
     {
       "id": "site-c640771aed572f8d",
       "name": "freesexempire.com",
-      "url": "https://www.freesexempire.com/en/search/ai",
-      "currentUrl": "https://www.freesexempire.com/en/search/ai",
+      "url": "https:\/\/www.freesexempire.com\/en\/search\/ai",
+      "currentUrl": "https:\/\/www.freesexempire.com\/en\/search\/ai",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.freesexempire.com/favicon.ico",
+      "icon": "https:\/\/www.freesexempire.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5067,22 +4995,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 165
     },
     {
       "id": "site-e19ab41701d4c785",
       "name": "uiporn.com",
-      "url": "https://www.uiporn.com/",
-      "currentUrl": "https://www.uiporn.com/",
+      "url": "https:\/\/www.uiporn.com\/",
+      "currentUrl": "https:\/\/www.uiporn.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.uiporn.com/favicon.ico",
+      "icon": "https:\/\/www.uiporn.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5095,22 +5023,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 166
     },
     {
       "id": "site-d71cdc81a4ca61fa",
       "name": "tvavparadoxlink.xyz",
-      "url": "https://tvavparadoxlink.xyz/",
-      "currentUrl": "https://tvavparadoxlink.xyz/",
+      "url": "https:\/\/tvavparadoxlink.xyz\/",
+      "currentUrl": "https:\/\/tvavparadoxlink.xyz\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://tvavparadoxlink.xyz/favicon.ico",
+      "icon": "https:\/\/tvavparadoxlink.xyz\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5123,23 +5051,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 167
     },
     {
       "id": "site-1f7328cc4f58d330",
       "name": "webdramahub.com",
-      "url": "https://webdramahub.com/",
-      "currentUrl": "https://webdramahub.com/",
+      "url": "https:\/\/webdramahub.com\/",
+      "currentUrl": "https:\/\/webdramahub.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://webdramahub.com/favicon.ico",
+      "icon": "https:\/\/webdramahub.com\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "drama"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5152,23 +5080,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 168
     },
     {
       "id": "site-c35ed37fcda9a740",
       "name": "vidrama.asia",
-      "url": "https://vidrama.asia/en",
-      "currentUrl": "https://vidrama.asia/en",
+      "url": "https:\/\/vidrama.asia\/en",
+      "currentUrl": "https:\/\/vidrama.asia\/en",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://vidrama.asia/favicon.ico",
+      "icon": "https:\/\/vidrama.asia\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "drama"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5181,23 +5109,23 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 169
     },
     {
       "id": "site-195e2420b86b800f",
       "name": "dramakita.id",
-      "url": "https://dramakita.id/",
-      "currentUrl": "https://dramakita.id/",
+      "url": "https:\/\/dramakita.id\/",
+      "currentUrl": "https:\/\/dramakita.id\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://dramakita.id/favicon.ico",
+      "icon": "https:\/\/dramakita.id\/favicon.ico",
       "description": "",
       "category": "website",
       "categories": [
         "website",
         "drama"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5210,22 +5138,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 170
     },
     {
       "id": "site-85fa150fc2184ede",
       "name": "xduanju.net",
-      "url": "https://xduanju.net/",
-      "currentUrl": "https://xduanju.net/",
+      "url": "https:\/\/xduanju.net\/",
+      "currentUrl": "https:\/\/xduanju.net\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://xduanju.net/favicon.ico",
+      "icon": "https:\/\/xduanju.net\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5238,22 +5166,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 171
     },
     {
       "id": "site-af0c99342910b2a1",
       "name": "kuakeduanju.com",
-      "url": "https://kuakeduanju.com/",
-      "currentUrl": "https://kuakeduanju.com/",
+      "url": "https:\/\/kuakeduanju.com\/",
+      "currentUrl": "https:\/\/kuakeduanju.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://kuakeduanju.com/favicon.ico",
+      "icon": "https:\/\/kuakeduanju.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5266,22 +5194,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 172
     },
     {
       "id": "site-64cd5f7b20fcaed0",
       "name": "huangguocctv.com",
-      "url": "https://huangguocctv.com/",
-      "currentUrl": "https://huangguocctv.com/",
+      "url": "https:\/\/huangguocctv.com\/",
+      "currentUrl": "https:\/\/huangguocctv.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://huangguocctv.com/favicon.ico",
+      "icon": "https:\/\/huangguocctv.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5294,22 +5222,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 173
     },
     {
       "id": "site-663194cfbbec7cfd",
       "name": "lustplus.tv",
-      "url": "https://www.lustplus.tv/",
-      "currentUrl": "https://www.lustplus.tv/",
+      "url": "https:\/\/www.lustplus.tv\/",
+      "currentUrl": "https:\/\/www.lustplus.tv\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.lustplus.tv/favicon.ico",
+      "icon": "https:\/\/www.lustplus.tv\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5322,22 +5250,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 174
     },
     {
       "id": "site-0659e7bf61c3616c",
       "name": "idouav.com",
-      "url": "https://www.idouav.com/",
-      "currentUrl": "https://www.idouav.com/",
+      "url": "https:\/\/www.idouav.com\/",
+      "currentUrl": "https:\/\/www.idouav.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.idouav.com/favicon.ico",
+      "icon": "https:\/\/www.idouav.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5350,22 +5278,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 175
     },
     {
       "id": "site-a980274600c3fa81",
       "name": "6m6x.cc",
-      "url": "https://www.6m6x.cc/",
-      "currentUrl": "https://www.6m6x.cc/",
+      "url": "https:\/\/www.6m6x.cc\/",
+      "currentUrl": "https:\/\/www.6m6x.cc\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://www.6m6x.cc/favicon.ico",
+      "icon": "https:\/\/www.6m6x.cc\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5378,22 +5306,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 176
     },
     {
       "id": "site-d449547030baf189",
       "name": "xjduanju.com",
-      "url": "https://xjduanju.com/",
-      "currentUrl": "https://xjduanju.com/",
+      "url": "https:\/\/xjduanju.com\/",
+      "currentUrl": "https:\/\/xjduanju.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://xjduanju.com/favicon.ico",
+      "icon": "https:\/\/xjduanju.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5406,22 +5334,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 177
     },
     {
       "id": "site-c5384bd727bdb6b8",
       "name": "jav.ninja",
-      "url": "https://jav.ninja/",
-      "currentUrl": "https://jav.ninja/",
+      "url": "https:\/\/jav.ninja\/",
+      "currentUrl": "https:\/\/jav.ninja\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://jav.ninja/favicon.ico",
+      "icon": "https:\/\/jav.ninja\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5434,22 +5362,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 178
     },
     {
       "id": "site-7a522fb2e1066fc1",
       "name": "javenglish.tv",
-      "url": "https://javenglish.tv/",
-      "currentUrl": "https://javenglish.tv/",
+      "url": "https:\/\/javenglish.tv\/",
+      "currentUrl": "https:\/\/javenglish.tv\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://javenglish.tv/favicon.ico",
+      "icon": "https:\/\/javenglish.tv\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5462,22 +5390,22 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 179
     },
     {
       "id": "site-c5dc057b952d9af4",
       "name": "submyjav.com",
-      "url": "https://submyjav.com/",
-      "currentUrl": "https://submyjav.com/",
+      "url": "https:\/\/submyjav.com\/",
+      "currentUrl": "https:\/\/submyjav.com\/",
       "canonicalUrl": "",
       "domainChanged": false,
-      "icon": "https://submyjav.com/favicon.ico",
+      "icon": "https:\/\/submyjav.com\/favicon.ico",
       "description": "",
       "category": "adult",
       "categories": [
         "adult"
       ],
-      "adult": false,
       "tags": [
         "custom"
       ],
@@ -5490,7 +5418,32 @@
       "indexStatus": "unavailable",
       "lastIndexedAt": 0,
       "visible": true,
+      "adult": false,
       "order": 180
+    },
+    {
+      "id": "site-0d6d7a04fb79b936",
+      "name": "DramaDev",
+      "url": "http:\/\/dramadev.my.id",
+      "currentUrl": "https:\/\/dramadev.my.id\/",
+      "canonicalUrl": "https:\/\/dramadev.my.id\/",
+      "domainChanged": false,
+      "icon": "https:\/\/dramadev.my.id\/pwa\/apple-touch-icon-180.png?v=20261207",
+      "description": "DramaDev — nonton semua film gratis dengan subtitle Indonesia dari banyak platform, langsung di browser tanpa install.",
+      "category": "website",
+      "tags": [
+        "custom"
+      ],
+      "aliases": [],
+      "autoUpdate": true,
+      "metadataFetched": true,
+      "updatedAt": 1798112658886,
+      "indexedPages": 18,
+      "indexedMedia": 0,
+      "indexStatus": "indexed",
+      "lastIndexedAt": 1798112660899,
+      "visible": true,
+      "adult": false
     }
   ]
 }
