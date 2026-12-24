@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 1798113282738,
+  "updatedAt": 1798113383582,
   "app": "StreamHub",
   "sites": [
     {
@@ -5466,6 +5466,30 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 1798113272564,
+      "visible": true,
+      "adult": false
+    },
+    {
+      "id": "site-315c2ad8faebdfa6",
+      "name": "dramarchive.com",
+      "url": "https:\/\/dramarchive.com\/",
+      "currentUrl": "https:\/\/dramarchive.com\/id",
+      "canonicalUrl": "",
+      "domainChanged": false,
+      "icon": "https:\/\/dramarchive.com\/favicon.ico",
+      "description": "",
+      "category": "website",
+      "tags": [
+        "custom"
+      ],
+      "aliases": [],
+      "autoUpdate": true,
+      "metadataFetched": false,
+      "updatedAt": 1798113381922,
+      "indexedPages": 0,
+      "indexedMedia": 0,
+      "indexStatus": "unavailable",
+      "lastIndexedAt": 1798113382129,
       "visible": true,
       "adult": false
     }
