@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": 1798113383582,
+  "updatedAt": 1798113557247,
   "app": "StreamHub",
   "sites": [
     {
@@ -5490,6 +5490,30 @@
       "indexedMedia": 0,
       "indexStatus": "unavailable",
       "lastIndexedAt": 1798113382129,
+      "visible": true,
+      "adult": false
+    },
+    {
+      "id": "site-d395dbb566de482a",
+      "name": "Loading",
+      "url": "https:\/\/narto-drama.com\/?lang=id-ID&tab-provider=anyreel",
+      "currentUrl": "https:\/\/narto-drama.com\/?lang=id-ID&tab-provider=anyreel",
+      "canonicalUrl": "",
+      "domainChanged": false,
+      "icon": "https:\/\/narto-drama.com\/favicon.ico",
+      "description": "",
+      "category": "website",
+      "tags": [
+        "custom"
+      ],
+      "aliases": [],
+      "autoUpdate": true,
+      "metadataFetched": true,
+      "updatedAt": 1798113549435,
+      "indexedPages": 1,
+      "indexedMedia": 0,
+      "indexStatus": "indexed",
+      "lastIndexedAt": 1798113549724,
       "visible": true,
       "adult": false
     }
